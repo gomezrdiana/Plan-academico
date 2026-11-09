@@ -13,7 +13,10 @@ Producto: semanas de lunes a viernes, 8:00 am a 12:00 m, niños de 7 a 12, en la
 | Semana de 4 mañanas (7 al 11 de diciembre) | $290.000 por niño |
 | Separación de cupo | $100.000; el saldo se paga antes del lunes |
 
-Referencia de mercado (noviembre de 2026): un vacacional local de 4 horas diarias, mismas cuatro semanas, cobra $650.000 la semana, $1.200.000 dos, $1.650.000 tres y $2.000.000 las cuatro, e incluye camiseta, tula, refrigerios, puesto de trabajo con equipo y certificado por semana. Nuestro precio es el 54% de esa referencia, tanto en la semana suelta como en las cuatro.
+Referencias de mercado (noviembre de 2026), las dos en Bucaramanga y su área, mismas fechas y mismo horario de 8 a 12:
+
+- Vacacional tecnológico en aulas, 4 semanas: $650.000 la semana, $1.200.000 dos, $1.650.000 tres y $2.000.000 las cuatro; incluye camiseta, tula, refrigerios, puesto con equipo y certificado por semana. Nuestro precio es el 54% de ese.
+- Vacacional recreativo en inglés en sede campestre, 3 semanas, edades de 3 a 15 juntas: $390.000 la semana, $750.000 dos y $990.000 tres; incluye transporte puerta a puerta, refrigerio, material y dos tutores. El inglés del día son cinco palabras y canciones. Estamos $40.000 por debajo por semana sin transporte ni refrigerio: contra este no se compite por precio sino por lo que el niño hace (habla en inglés en cada escena, grupo de su edad, video del viernes).
 
 Todo se cobra antes de empezar: no hay cartera. Si la semana no abre, se devuelve completo y no se ha incurrido en ningún costo.
 
