@@ -28,6 +28,6 @@
 | Las cuatro semanas | $1.080.000 |
 | Semana del 7 al 11 de diciembre (4 mañanas) | $290.000 |
 
-Separación de cupo $100.000; el saldo se paga antes del lunes. Si el niño sigue en el programa juvenil en febrero, lo pagado se abona a la inicial. Si su grupo no abre esa semana, se le ofrece la semana siguiente o se devuelve completo.
+Separación de cupo $100.000; el saldo se paga antes del lunes.  Si su grupo no abre esa semana, se le ofrece la semana siguiente o se devuelve completo.
 
 **Lo que no es:** en una o dos semanas el niño no sale hablando inglés, y no se lo decimos al papá. Lo que sí: el viernes el papá ve en video a su hijo haciendo las escenas de la semana en inglés. El certificado reconoce la participación; no certifica un nivel. **Línea de la academia:** 317 717 3641

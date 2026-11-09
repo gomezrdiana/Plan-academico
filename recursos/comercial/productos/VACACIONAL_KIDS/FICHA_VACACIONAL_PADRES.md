@@ -19,7 +19,6 @@ Cada mañana es en inglés de principio a fin: una historia que el profesor cuen
 - Video del show de cada viernes y una foto del grupo, por WhatsApp, el mismo día.
 - Nota corta del profesor cada viernes: qué frases ya dice su hijo solo.
 - El viernes su hijo se va con la carpeta de lo que hizo en la semana (su tarjeta de presentación y las tarjetas y dibujos de cada misión) y su certificado de la semana, con las escenas que hizo.
-- Si su hijo sigue en el programa juvenil en febrero, lo pagado se abona a la inicial.
 
 ## Inversión
 

@@ -8,7 +8,7 @@ Hola, ¿cómo estás? Te escribo porque abrimos vacaciones en inglés para niño
 
 ## 2. Respuesta a "¿y sale hablando inglés?"
 
-En una o dos semanas no, y no te lo vamos a decir. Lo que sí: el viernes te llega el video de tu hijo presentándose, pidiendo en un restaurante, jugando al doctor y haciendo el show en inglés. Y si en febrero sigue en el programa juvenil, lo que pagaste se abona.
+En una o dos semanas no, y no te lo vamos a decir. Lo que sí: el viernes te llega el video de tu hijo presentándose, pidiendo en un restaurante, jugando al doctor y haciendo el show en inglés.
 
 ## 3. Respuesta a "¿quién los cuida?"
 
@@ -23,4 +23,4 @@ Siempre hay dos adultos en el salón: el profesor y una auxiliar de la academia.
 
 ## 5. Lo que no se dice
 
-Rápido, fácil, "sale hablando", bilingüe, garantizado, nativo, descuento, nombres de otras academias.
+Rápido, fácil, "sale hablando", bilingüe, garantizado, nativo, descuento, nombres de otras academias. Tampoco se ofrece abono ni bono para la matrícula del próximo año: eso se decide después y se envía a los papás del vacacional en remarketing.

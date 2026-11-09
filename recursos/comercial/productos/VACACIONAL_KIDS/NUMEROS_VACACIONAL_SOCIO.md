@@ -54,7 +54,7 @@ El costo se cubre con 2 niños. El mínimo de 6 por grupo no es financiero: es p
 ## 5. Lo que el socio va a preguntar
 
 - **¿Y si no abre?** Se devuelve completo. El profesor se confirma el jueves anterior; si un grupo no llega a 6 pagados, no se abre, se ofrece la semana siguiente o se devuelve, y no se gasta.
-- **El abono a febrero.** Lo pagado en el vacacional se abona a la inicial del programa juvenil si el niño se matricula en febrero. Es un descuento sobre una venta futura, no caja que salga hoy; solo aplica si matricula.
+- **¿Y la matrícula del próximo año?** No se ofrece nada desde ya. Si se decide un bono para los papás del vacacional que matriculen en 2027, se define en diciembre y se envía en remarketing a esa lista; no va en las piezas de venta.
 - **Menores.** Ficha por niño con autorización de entrega, datos de salud y permiso de imagen. Dos adultos en el salón siempre. Sin salidas ni piscina.
 - **Salón.** Confirmar que el horario de 8 a 12 no choca con los cohortes de la mañana.
 - **Enero.** No se vende hasta confirmar la sede.

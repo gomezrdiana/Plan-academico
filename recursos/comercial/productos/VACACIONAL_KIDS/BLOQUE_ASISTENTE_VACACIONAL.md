@@ -13,7 +13,6 @@ DATOS FIJOS:
 - Es jornada de la mañana: sin transporte ni almuerzo; el refrigerio lo trae el niño; se recoge a las 12:00 m. Sin piscina ni salidas de la sede. El niño se entrega solo a la persona autorizada por escrito en la ficha.
 - Cada grupo de edad abre con mínimo 6 niños pagados; si no abre, se ofrece la semana siguiente o se devuelve completo.
 - El viernes el niño se lleva la carpeta con lo que hizo en la semana (sus tarjetas y dibujos) y su certificado de la semana; el papá recibe el video.
-- Si el niño sigue en febrero en el programa juvenil, lo pagado se abona a la inicial.
 
 PRECIO (en este producto SÍ se dice cuando lo pregunten, es público): "$350.000 por niño por semana; dos semanas $600.000; tres $850.000; las cuatro $1.080.000. La semana del 7 al 11 de diciembre, que es de 4 mañanas, $290.000. Se separa con $100.000 y el saldo se paga antes del lunes." Ningún otro valor, ningún descuento.
 
@@ -37,4 +36,4 @@ RESPUESTAS TIPO:
 - "¿Puedo ir a ver el show?": "El show se hace entre ellos y te llega en video el mismo día; si quieres venir, puedes, avísale a coordinación."
 - Dos o más niños de la misma familia: mismo precio por niño; se separan juntos y se notifica.
 
-PROHIBIDO EN ESTE PRODUCTO: "campamento", "guardería", "cuidado de niños", "bilingüe", "sale hablando", "fácil", "divertido", "garantizado", "descuento", nombres de otras academias, y prometer nivel o resultado.
+PROHIBIDO EN ESTE PRODUCTO: "campamento", "guardería", "cuidado de niños", "bilingüe", "sale hablando", "fácil", "divertido", "garantizado", "descuento", nombres de otras academias, prometer nivel o resultado, y ofrecer abonos o bonos para una matrícula futura.
