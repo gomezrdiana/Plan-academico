@@ -23,19 +23,19 @@ No se usan estas palabras en ningún texto ni variante: campamento, guardería, 
 
 ## 3. Destino
 
-Campaña de mensajes a WhatsApp, línea de la academia 317 717 3641. Responde coordinación el mismo día con el enlace de pago de la separación ($100.000) y la ficha de inscripción. Si esa línea está conectada al asistente, antes de prender la campaña debe estar pegada la sección 10 de la base (vacacional).
+Campaña a WhatsApp optimizada por clientes potenciales dentro de WhatsApp, no por conversaciones (según la investigación del 8 de octubre, 24% menos costo por lead). Línea de la academia 317 717 3641. Responde coordinación el mismo día con el enlace de pago de la separación ($100.000) y la ficha de inscripción. Si esa línea está conectada al asistente, antes de prender la campaña debe estar pegada la sección 10 de la base (vacacional).
 
 ## 4. Público
 
 - Ubicación: Bucaramanga, Floridablanca, Girón y Piedecuesta, más 10 km.
 - Edad: 28 a 50 años.
-- Segmento: padres y madres con hijos de 6 a 12 años (segmentos de Meta de padres con hijos en edad escolar y preadolescentes). Sin intereses adicionales en la primera versión.
+- Segmento: padres y madres con hijos de 6 a 12 años (segmentos de Meta de padres con hijos en edad escolar y preadolescentes). Un solo conjunto con Advantage+, sin intereses elegidos a mano (en octubre fue el conjunto más caro).
 - Ubicaciones: historias, reels y feed de Instagram y Facebook. Sin Audience Network.
 
 ## 5. Presupuesto y fechas (propuesta, gerencia confirma)
 
 - Arranque: martes 10 de noviembre. Primera revisión: jueves 13 con número de conversaciones y costo por conversación. Decisión de seguir o parar: jueves 19.
-- Presupuesto: $25.000 diarios, 10 días, $250.000 en total hasta el 19. Si la semana del 23 abre, se extiende hasta el 11 de diciembre con el mismo diario.
+- Presupuesto: $50.000 diarios, 10 días, $500.000 en total hasta el 19. Base: en octubre la conversación de clic a WhatsApp costó entre $11.000 y $17.000; con este diario se esperan 30 a 40 conversaciones en los 10 días. Si la semana del 23 abre, se extiende hasta el 11 de diciembre con el mismo diario.
 
 ## 6. Reporte
 
