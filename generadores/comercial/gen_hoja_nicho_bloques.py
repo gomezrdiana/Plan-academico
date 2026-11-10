@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Hojas de producto B2B por nicho y bloques (markdown con tablas -> PDF carta).
-Uso: python generadores/comercial/gen_hoja_nicho_bloques.py  (renderiza las hojas listadas en HOJAS)
+Uso: python generadores/comercial/gen_hoja_nicho_bloques.py [NICHO ...]  (sin args renderiza HOJA y MAPA de todos los nichos)
 Soporta: '# ' titulo, '## ' seccion, '**...**' negrita, '- ' viñetas, tablas '| a | b |', parrafos."""
 import os, re, sys
 from reportlab.lib.pagesizes import letter
@@ -75,7 +75,26 @@ def build(md_path, pdf_path):
     doc.build(story)
     print('OK', pdf_path, os.path.getsize(pdf_path))
 
+NICHOS = ['SALUD', 'HOTELERIA', 'RESTAURANTES', 'CALL_CENTER', 'ENTREVISTAS']
+
+def render_nicho(nicho):
+    """Renderiza HOJA y MAPA de recursos/comercial/productos/NICHO_{nicho}/ (si el PDF esta abierto, genera _v2)."""
+    d = os.path.join(ROOT, 'recursos', 'comercial', 'productos', 'NICHO_' + nicho)
+    for n in ['HOJA_%s_A1_3_BLOQUES' % nicho, 'MAPA_%s_A1_3_BLOQUES_INTERNO' % nicho]:
+        md = os.path.join(d, n + '.md')
+        if not os.path.exists(md):
+            print('falta', md); continue
+        pdf = os.path.join(d, n + '.pdf')
+        try:
+            build(md, pdf)
+        except PermissionError:
+            build(md, pdf.replace('.pdf', '_v2.pdf')); print('  (abierto, generado _v2)')
+
 if __name__ == '__main__':
-    names = sys.argv[1:] or HOJAS
-    for n in names:
-        build(os.path.join(D, n + '.md'), os.path.join(D, n + '.pdf'))
+    args = sys.argv[1:]
+    if args and all(a in NICHOS for a in args):
+        for a in args: render_nicho(a)
+    elif args:
+        for n in args: build(os.path.join(D, n + '.md'), os.path.join(D, n + '.pdf'))
+    else:
+        for a in NICHOS: render_nicho(a)
