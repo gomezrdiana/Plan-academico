@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Terminación del contrato del Gerente de Alianzas Empresariales dentro del período de prueba (art. 80 CST; cláusula
-TERCERA del contrato del 20/10/2026). Tres documentos, salida fuera de git (Candidatos/John Hinestroza/):
+TERCERA del contrato del 20/10/2026). Tres documentos, salida fuera de git (Candidatos/John Hinestroza/TERMINACION_2026-11-24/). OJO: los .docx finales fueron editados a mano (Diana + Anexo A de reuniones + hechos de correos): NO volver a correr este generador sobre ellos; es solo el esqueleto inicial.
   contrato/ACTA_CORTE_DIA30_JOHN_2026-11.docx       acta de evaluación del corte día 30 (exigida por la cláusula tercera)
   contrato/CARTA_TERMINACION_PRUEBA_JOHN_2026-11.docx carta de terminación con referencia al acta
   solo diana/PASOS_TERMINACION_PRUEBA_JOHN.docx       hoja de pasos para gerencia (no se entrega)
@@ -116,7 +116,7 @@ P(d, '_' * 74, after=4)
 
 FIRMAS(d, ['EL EMPLEADOR', 'Diana Marcela Gómez Rangel · Representante legal', 'Global Teacher S.A.S. · NIT 900.422.478-2'],
           ['EL TRABAJADOR', TRABAJADOR, 'C.C. ____________________'], after=18)
-guardar(d, BASE + r'\contrato\ACTA_CORTE_DIA30_JOHN_2026-11.docx')
+guardar(d, BASE + r'\TERMINACION_2026-11-24\ACTA_CORTE_DIA30_JOHN_2026-11.docx')
 
 
 # =====================================================================================================================
@@ -168,7 +168,7 @@ P(d, '_________________________________          Fecha: ____ / ____ / 2026     H
 P(d, TRABAJADOR + ' · C.C. ____________________', size=9, after=4)
 P(d, 'Testigos (solo si el trabajador no firma el recibido):', size=8.5, color=GRIS, after=8)
 P(d, 'Testigo 1: ____________________ C.C. ______________        Testigo 2: ____________________ C.C. ______________', size=9, after=0)
-guardar(d, BASE + r'\contrato\CARTA_TERMINACION_PRUEBA_JOHN_2026-11.docx')
+guardar(d, BASE + r'\TERMINACION_2026-11-24\CARTA_TERMINACION_PRUEBA_JOHN_2026-11.docx')
 
 
 # =====================================================================================================================
@@ -195,4 +195,4 @@ NUM(d, 9, 'Reportar la novedad de retiro en la planilla de seguridad social (EPS
 P(d, 'Después', True, 11, after=3)
 NUM(d, 10, 'Pagar la liquidación y entregar la colilla; expedir la certificación laboral si la pide. Archivar contrato, anexo, acta, carta con recibido, examen de egreso y liquidación en la carpeta del trabajador.')
 NUM(d, 11, 'Empresas que él tenía en conversación: gerencia decide si alguien las retoma o se cierran. Son de la academia (anexo cl. 10); él no puede seguir contactándolas en nombre de Heiiu ni usar la base.')
-guardar(d, BASE + r'\solo diana\PASOS_TERMINACION_PRUEBA_JOHN.docx')
+guardar(d, BASE + r'\TERMINACION_2026-11-24\PASOS_TERMINACION_PRUEBA_JOHN_solo_gerencia.docx')
