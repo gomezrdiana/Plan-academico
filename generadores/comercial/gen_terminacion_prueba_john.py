@@ -53,10 +53,15 @@ def TABLA(d, filas, anchos, header=True, size=9.5):
 
 def FIRMAS(d, izq, der, after=26):
     P(d, '', after=after)
-    P(d, '_______________________________                                   _______________________________', after=0)
-    P(d, izq[0] + ' ' * max(1, 66 - len(izq[0])) + der[0], after=0, size=9.5, bold=True)
-    for a, b in zip(izq[1:], der[1:]):
-        P(d, a + ' ' * max(1, 66 - len(a)) + b, after=0, size=9.5)
+    tb = d.add_table(rows=1, cols=2)
+    for j, col in enumerate((izq, der)):
+        c = tb.rows[0].cells[j]; c.width = Cm(8.3)
+        c.paragraphs[0].add_run('_______________________________').font.size = Pt(10)
+        x = c.add_paragraph(); x.paragraph_format.space_after = Pt(0)
+        r = x.add_run(col[0]); r.bold = True; r.font.size = Pt(9.5)
+        for linea in col[1:]:
+            x = c.add_paragraph(); x.paragraph_format.space_after = Pt(0)
+            x.add_run(linea).font.size = Pt(9.5)
 
 
 def guardar(d, out):
@@ -94,17 +99,20 @@ TABLA(d, [
 ], [5.6, 2.8, 6.0, 2.2])
 
 P(d, '2. Observaciones de gerencia', True, 11, after=3)
-P(d, '________________________________________________________________________________________________', after=2)
-P(d, '________________________________________________________________________________________________', after=2)
-P(d, '________________________________________________________________________________________________', after=8)
+P(d, '_' * 74, after=2)
+P(d, '_' * 74, after=2)
+P(d, '_' * 74, after=8)
 
 P(d, '3. Conclusión del corte', True, 11, after=3)
 P(d, 'Al día 30 del contrato no se acreditó el resultado mínimo pactado en la cláusula 9 del ANEXO No. 1 (una venta firmada con pago inicial recibido o una alianza activada). Los demás criterios quedan registrados en la tabla anterior. Conforme a la cláusula TERCERA, este resultado es criterio de evaluación del período de prueba y no una terminación automática; la decisión sobre la continuidad del contrato se comunicará por escrito antes del vencimiento del período de prueba (19 de diciembre de 2026).', justify=True)
 
+d.add_page_break()
 P(d, '4. Comentarios del trabajador (cláusula TERCERA: puede comentar por escrito)', True, 11, after=3)
-P(d, '________________________________________________________________________________________________', after=2)
-P(d, '________________________________________________________________________________________________', after=2)
-P(d, '________________________________________________________________________________________________', after=4)
+P(d, '_' * 74, after=2)
+P(d, '_' * 74, after=2)
+P(d, '_' * 74, after=2)
+P(d, '_' * 74, after=2)
+P(d, '_' * 74, after=4)
 
 FIRMAS(d, ['EL EMPLEADOR', 'Diana Marcela Gómez Rangel · Representante legal', 'Global Teacher S.A.S. · NIT 900.422.478-2'],
           ['EL TRABAJADOR', TRABAJADOR, 'C.C. ____________________'], after=18)
@@ -115,12 +123,22 @@ guardar(d, BASE + r'\contrato\ACTA_CORTE_DIA30_JOHN_2026-11.docx')
 # 2. CARTA DE TERMINACIÓN EN PERÍODO DE PRUEBA
 # =====================================================================================================================
 d = nuevo()
+d.styles['Normal'].font.size = Pt(9.5)
+for s_ in d.sections:
+    s_.top_margin = Cm(1.2); s_.bottom_margin = Cm(1.0); s_.left_margin = Cm(2.0); s_.right_margin = Cm(2.0)
+_P, _NUM = P, NUM
+def P(d, txt, bold=False, size=10, align=None, after=5, color=None, justify=False):
+    return _P(d, txt, bold, 9.5 if size in (10, 10.5) else size, align, after, color, justify)
+def NUM(d, n, cuerpo, after=4):
+    x = d.add_paragraph(); x.paragraph_format.space_after = Pt(after); x.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+    x.paragraph_format.left_indent = Cm(0.6); x.paragraph_format.first_line_indent = Cm(-0.6)
+    r = x.add_run(f'{n}. '); r.bold = True; r.font.size = Pt(9.5)
+    r = x.add_run(cuerpo); r.font.size = Pt(9.5)
 P(d, 'Bucaramanga, ____ de noviembre de 2026', after=10)
 P(d, 'Señor', after=0)
 P(d, TRABAJADOR, True, after=0)
 P(d, 'C.C. No. ____________________', after=0)
-P(d, CARGO, after=0)
-P(d, 'Ciudad', after=10)
+P(d, CARGO, after=8)
 
 P(d, 'Asunto: terminación del contrato de trabajo dentro del período de prueba (artículo 80 del Código Sustantivo del Trabajo y cláusula TERCERA del contrato del 20 de octubre de 2026).', True, after=10, justify=True)
 
@@ -139,26 +157,24 @@ NUM(d, 3, 'Seguridad social. Se reportará la novedad de retiro a la EPS, el fon
 NUM(d, 4, 'Entrega del cargo. El día de la terminación usted entrega a gerencia el tablero de alianzas actualizado, los documentos de convenio y de plan empresa, las bases de prospectos y contactos, el material comercial y los accesos a cuentas y canales de la academia. Conforme a la cláusula OCTAVA, la información comercial, los precios, las bases de datos y los contactos y empresas registrados son propiedad exclusiva de la empresa y la obligación de confidencialidad se mantiene durante dos (2) años.')
 NUM(d, 5, 'Certificación laboral. A su solicitud, la empresa expedirá la certificación de que trata el artículo 57, numeral 7, del Código Sustantivo del Trabajo.', after=8)
 
-P(d, 'Agradecemos el tiempo dedicado a la academia y le deseamos éxito en sus próximos proyectos.', after=14)
-
-P(d, 'Atentamente,', after=28)
+P(d, 'Atentamente,', after=14)
 P(d, '_________________________________', after=0)
 P(d, 'Diana Marcela Gómez Rangel', True, after=0)
 P(d, 'Representante legal · Global Teacher S.A.S. · NIT 900.422.478-2', size=9.5, after=0)
-P(d, 'Heiiu English Academy · Bucaramanga', size=9.5, color=GRIS, after=16)
+P(d, 'Heiiu English Academy · Bucaramanga', size=9, color=GRIS, after=6)
 
-P(d, 'Recibí original de esta comunicación y copia del acta del corte día 30:', size=9.5, after=16)
+P(d, 'Recibí original de esta comunicación y copia del acta del corte día 30:', size=9, after=8)
 P(d, '_________________________________          Fecha: ____ / ____ / 2026     Hora: ________', size=9.5, after=0)
-P(d, TRABAJADOR + ' · C.C. ____________________', size=9.5, after=10)
-P(d, 'Si el trabajador se niega a firmar el recibido, dejan constancia dos testigos:', size=9, color=GRIS, after=12)
-P(d, '_________________________________          _________________________________', size=9.5, after=0)
-P(d, 'Testigo 1 · C.C. ______________                      Testigo 2 · C.C. ______________', size=9.5, after=0)
+P(d, TRABAJADOR + ' · C.C. ____________________', size=9, after=4)
+P(d, 'Testigos (solo si el trabajador no firma el recibido):', size=8.5, color=GRIS, after=8)
+P(d, 'Testigo 1: ____________________ C.C. ______________        Testigo 2: ____________________ C.C. ______________', size=9, after=0)
 guardar(d, BASE + r'\contrato\CARTA_TERMINACION_PRUEBA_JOHN_2026-11.docx')
 
 
 # =====================================================================================================================
 # 3. HOJA DE PASOS · SOLO GERENCIA
 # =====================================================================================================================
+P, NUM = _P, _NUM
 d = nuevo()
 P(d, 'TERMINACIÓN EN PERÍODO DE PRUEBA · PASOS PARA GERENCIA', True, 13, WD_ALIGN_PARAGRAPH.CENTER, 2)
 P(d, 'Gerente de Alianzas Empresariales · contrato del 20/10/2026 · prueba hasta el 19/12/2026 · documento interno, no se entrega', False, 9, WD_ALIGN_PARAGRAPH.CENTER, 10, GRIS)
