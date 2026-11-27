@@ -79,7 +79,7 @@ item('Auxiliar administrativa: lista de leads al día, agenda de citas, respuest
 sec('CALENDARIO')
 t = doc.add_table(rows=4, cols=2); t.style = 'Table Grid'
 filas = [
-    ('Semana 1 · 30/11 al 4/12', 'Lunes: fijar el número y la fecha de arranque de enero; enviar los 6 correos. Miércoles y jueves: llamadas de seguimiento. Viernes: referidos activados con los estudiantes actuales; nombre en Comultrasan o se descarta.'),
+    ('Semana 1 · 30/11 al 4/12', 'Lunes: fijar el número y la fecha de arranque de enero; enviar los 7 correos. Miércoles y jueves: llamadas de seguimiento. Viernes: referidos activados con los estudiantes actuales; nombre en Comultrasan o se descarta.'),
     ('Semana 2 · 7 al 11/12 (martes 8 festivo)', 'Reuniones de 20 minutos con quien respondió. Cartas de postulación firmadas. Primeras matrículas pagadas del grupo de enero.'),
     ('Semana 3 · 14 al 18/12', 'Cierre de matrículas de diciembre. Viernes 18/12: conteo contra la meta y decisión.'),
     ('Seguimiento fijo', 'Reporte diario de 3 líneas a gerencia (contactos, citas, matrículas). Reunión de 30 minutos lunes y jueves; no se cancela.'),
