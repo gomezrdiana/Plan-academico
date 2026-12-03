@@ -204,41 +204,47 @@ ae['A2'] = ('Celdas amarillas = las llena o cambia gerencia. Los fijos de arranq
 ae['A2'].font = Font(italic=True, color='777777')
 
 ae_sec(4, '1. PARÁMETROS')
-ae_row(5, 'Ingreso promedio por suscriptor al mes (ARPU + complementarios)', ['=Tarifas_Unit_Econ!B17+Proyeccion_P_y_L!C8/Tarifas_Unit_Econ!D15'], '"$"#,##0', note='Viene de las hojas del modelo')
+ae_row(5, 'Ingreso promedio por suscriptor al mes en el arranque (60% Beginner + 40% Dreamer)', [355000], '"$"#,##0', inp=True, note='Enero vende solo Beginner y Dreamer. Con los tres planes el modelo da $405.657 (Tarifas_Unit_Econ!B17)')
 ae_row(6, 'Consumo promedio real por suscriptor (h/mes)', ['=Operacion_y_Laboral!B18'], note='52 h en el modelo')
-ae_row(7, 'Estudiantes por salón', [12], inp=True)
+ae_row(7, 'Estudiantes por salón', [16], inp=True, note='Capacidad física de los salones (gerencia 3/12); el modelo original usaba 12')
 ae_row(8, 'Horas-aula que da un docente de planta al mes (6 h × 26 días)', ['=6*Operacion_y_Laboral!B13'])
 ae_row(9, 'Estudiantes que atiende un docente de planta', ['=ROUNDDOWN(B8*B7/B6,0)'], note='≈ 36 con 12 por salón y 52 h/mes')
 ae_row(10, 'Costo empresa docente de planta al mes', ['=Costos_Directos!B7'], '"$"#,##0', note='$2.800.000 × 1,7')
-ae_row(11, 'Tarifa hora cátedra de arranque', [17000], '"$"#,##0', inp=True, note='Tarifa actual de la academia; el modelo traía $22.000. Subida posterior = decisión de gerencia')
-ae_row(12, 'Mes en que sube la hora cátedra (1 = enero)', [13], inp=True, note='13 = no sube en 2027')
-ae_row(13, 'Tarifa hora cátedra después de la subida', [22000], '"$"#,##0', inp=True)
+ae_row(11, 'Tarifa hora cátedra de arranque', [18000], '"$"#,##0', inp=True, note='Desde el 12/01/2027 (antes $17.000); $20.000 el mes en que el docente cumple puntualidad, reportes y promedio de 8 por sesión')
+ae_row(12, 'Mes en que sube la hora cátedra para todos (1 = enero)', [13], inp=True, note='13 = no sube en 2027; el bono a $20.000 es por docente y por mes cumplido')
+ae_row(13, 'Tarifa hora cátedra después de la subida', [20000], '"$"#,##0', inp=True)
 
-ae_sec(15, '2. GASTOS FIJOS DE ARRANQUE AL MES (los llena gerencia; sin docentes)')
-fijos = [('Arriendo sede', 0), ('Nómina administrativa (auxiliar, coordinación, experiencia al cliente)', 0), ('Servicios públicos e internet', 0),
-         ('Pauta digital', 2000000), ('Contador, software, bancos', 0), ('Otros fijos', 0)]
+ae_sec(15, '2. GASTOS FIJOS DE ARRANQUE AL MES (según proyección de pagos a nov-2026 de gerencia; sin docentes, sin deudas atrasadas, sin créditos personales)')
+fijos = [('Arriendo sede (valor vigente; la mora de 2025-2026 va aparte)', 7000000),
+         ('Nómina administrativa + seguridad social', 9320000),
+         ('Celulares e internet', 291000),
+         ('Pauta digital (Meta + gestión de redes)', 2634000),
+         ('Contador (estimado: 1/4 del valor "nov y dic 2025 y 2026"), plataforma de estudiantes, bancos, equipo', 2782000),
+         ('Auditor interno, ICONTEC, Fenalco (anualidades prorrateadas)', 874000)]
 for i, (lab, v) in enumerate(fijos):
     ae_row(16 + i, lab, [v], '"$"#,##0', inp=True)
-ae_row(22, 'TOTAL FIJOS DE ARRANQUE', ['=SUM(B16:B21)'], '"$"#,##0', bold=True, note='Comparar con los $40.000.000 del modelo')
-ae_row(23, 'Margen por estudiante después del docente (solo planta)', ['=B5-B10/B9'], '"$"#,##0')
-ae_row(24, 'Estudiantes para empatar con estos fijos (docentes de planta)', ['=IF(B23>0,ROUNDUP(B22/B23,0),"—")'], bold=True)
+ae_row(22, 'Incremento esperado en enero (%)', [0.10], '0%', inp=True, note='Gerencia 3/12: en enero sube mínimo 10%')
+ae_row(23, 'TOTAL FIJOS DE ARRANQUE (con incremento)', ['=SUM(B16:B21)*(1+B22)'], '"$"#,##0', bold=True, note='Comparar con los $40.000.000 del modelo')
+ae_row(24, 'Margen por estudiante después del docente (solo planta)', ['=B5-B10/B9'], '"$"#,##0')
+ae_row(25, 'Estudiantes para empatar con estos fijos (docentes de planta)', ['=IF(B24>0,ROUNDUP(B23/B24,0),"—")'], bold=True)
+ae_row(26, 'Estudiantes para empatar con la parrilla de enero por hora cátedra (2 docentes, 16 h/día, 22 días)', ['=ROUNDUP((B23+16*22*B11)/B5,0)'], bold=True, note='Parrilla completa abierta; si se cierran sesiones vacías el número baja')
 
-ae_sec(26, '3. RAMPA MES A MES (rampa = supuesto de planeación; cambiar por la meta real)')
 meses = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic']
 ae_row(27, 'Mes 2027', meses + ['TOTAL'], bold=True)
+ae['A27'].value = '3. RAMPA MES A MES (supuesto de planeación; cambiar por la meta real) — Mes 2027'
 for j in range(13):
     ae.cell(row=27, column=2 + j).fill = copy(HFILL); ae.cell(row=27, column=2 + j).font = copy(HFONT)
 rampa = [30, 50, 70, 90, 110, 130, 150, 170, 180, 180, 180, 180]
 ae_row(28, 'Estudiantes activos (SUPUESTO — cambiar)', rampa + ['=AVERAGE(B28:M28)'], inp=True)
 C = 'BCDEFGHIJKLM'
 ae_row(29, 'Factor de operación del mes', [17/26] + [1]*10 + [0.55] + [''], '0.00', note='Enero 17 de 26 días; diciembre 55% por cierre desde el 18')
-ae_row(30, 'Ingresos del mes', [f'={c}28*$B$5' for c in C] + ['=SUM(B30:M30)'], '"$"#,##0')
+ae_row(30, 'Ingresos del mes', [f'={c}28*$B$5' for c in C[:-1]] + ['=M28*$B$5*M29'] + ['=SUM(B30:M30)'], '"$"#,##0', note='Enero factura el mes 1 completo (arranca 12/01); diciembre al 55% porque el cierre no se cobra')
 ae_row(31, 'Docentes de planta necesarios', [f'=ROUNDUP({c}28/$B$9,0)' for c in C] + [''])
 ae_row(32, 'Costo docentes de planta', [f'={c}31*$B$10' for c in C] + ['=SUM(B32:M32)'], '"$"#,##0')
 ae_row(33, 'Horas-aula necesarias si todo fuera hora cátedra', [f'=ROUNDUP({c}28*$B$6/$B$7,0)*{c}29' for c in C] + [''], '#,##0')
 ae_row(34, 'Tarifa hora cátedra vigente', [f'=IF({j+1}>=$B$12,$B$13,$B$11)' for j, c in enumerate(C)] + [''], '"$"#,##0')
 ae_row(35, 'Costo docentes si todo fuera hora cátedra', [f'={c}33*{c}34' for c in C] + ['=SUM(B35:M35)'], '"$"#,##0')
-ae_row(36, 'Fijos de arranque', ['=$B$22'] * 12 + ['=SUM(B36:M36)'], '"$"#,##0')
+ae_row(36, 'Fijos de arranque', ['=$B$23'] * 12 + ['=SUM(B36:M36)'], '"$"#,##0')
 ae_row(38, 'EBITDA del mes — con docentes de planta', [f'={c}30-{c}32-{c}36' for c in C] + ['=SUM(B38:M38)'], '"$"#,##0', bold=True)
 ae_row(39, 'Caja acumulada — con docentes de planta', ['=B38'] + [f'={C[j-1]}39+{c}38' for j, c in enumerate(C) if j > 0] + [''], '"$"#,##0')
 ae_row(40, 'EBITDA del mes — con hora cátedra', [f'={c}30-{c}35-{c}36' for c in C] + ['=SUM(B40:M40)'], '"$"#,##0', bold=True)
