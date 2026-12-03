@@ -171,4 +171,83 @@ r = tabla(r + 2, [
     ['Preventa', 'Eliminada.'],
 ])
 
+# ---------------- Hoja nueva: Arranque_Escalonado (3/12 tarde) ----------------
+# Caja minima real: fijos de arranque (los llena gerencia) + docentes por tramos de estudiantes + rampa editable.
+ae = wb.create_sheet('Arranque_Escalonado')
+for col, w in zip('ABCDEFGHIJKLMN', [46, 16, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 16]):
+    ae.column_dimensions[col].width = w
+INPUT = PatternFill('solid', fgColor='FFF2CC')
+
+
+def ae_tit(r, txt):
+    ae.merge_cells(f'A{r}:N{r}'); c = ae[f'A{r}']; c.value = txt; c.fill = copy(AZUL); c.font = copy(FT)
+
+
+def ae_sec(r, txt):
+    c = ae[f'A{r}']; c.value = txt; c.font = Font(bold=True, size=11)
+
+
+def ae_row(r, label, vals, fmt=None, bold=False, inp=False, note=None):
+    c = ae.cell(row=r, column=1, value=label); c.font = Font(bold=bold); c.border = BORDE
+    for j, v in enumerate(vals):
+        cc = ae.cell(row=r, column=2 + j, value=v); cc.border = BORDE
+        if fmt: cc.number_format = fmt
+        if bold: cc.font = Font(bold=True)
+        if inp: cc.fill = INPUT
+    if note:
+        ae.cell(row=r, column=2 + len(vals), value=note).font = Font(italic=True, color='777777')
+
+
+ae_tit(1, 'ARRANQUE ESCALONADO 2027 — CAJA MÍNIMA REAL CON FIJOS DE ARRANQUE Y DOCENTES POR TRAMOS (v2, 03/12/2026)')
+ae['A2'] = ('Celdas amarillas = las llena o cambia gerencia. Los fijos de arranque NO son los $40 M del modelo: son los que la academia '
+            'carga de verdad en enero. La rampa de estudiantes es un SUPUESTO DE PLANEACIÓN: cambiarla por la meta real.')
+ae['A2'].font = Font(italic=True, color='777777')
+
+ae_sec(4, '1. PARÁMETROS')
+ae_row(5, 'Ingreso promedio por suscriptor al mes (ARPU + complementarios)', ['=Tarifas_Unit_Econ!B17+Proyeccion_P_y_L!C8/Tarifas_Unit_Econ!D15'], '"$"#,##0', note='Viene de las hojas del modelo')
+ae_row(6, 'Consumo promedio real por suscriptor (h/mes)', ['=Operacion_y_Laboral!B18'], note='52 h en el modelo')
+ae_row(7, 'Estudiantes por salón', [12], inp=True)
+ae_row(8, 'Horas-aula que da un docente de planta al mes (6 h × 26 días)', ['=6*Operacion_y_Laboral!B13'])
+ae_row(9, 'Estudiantes que atiende un docente de planta', ['=ROUNDDOWN(B8*B7/B6,0)'], note='≈ 36 con 12 por salón y 52 h/mes')
+ae_row(10, 'Costo empresa docente de planta al mes', ['=Costos_Directos!B7'], '"$"#,##0', note='$2.800.000 × 1,7')
+ae_row(11, 'Tarifa hora cátedra de arranque', [17000], '"$"#,##0', inp=True, note='Tarifa actual de la academia; el modelo traía $22.000. Subida posterior = decisión de gerencia')
+ae_row(12, 'Mes en que sube la hora cátedra (1 = enero)', [13], inp=True, note='13 = no sube en 2027')
+ae_row(13, 'Tarifa hora cátedra después de la subida', [22000], '"$"#,##0', inp=True)
+
+ae_sec(15, '2. GASTOS FIJOS DE ARRANQUE AL MES (los llena gerencia; sin docentes)')
+fijos = [('Arriendo sede', 0), ('Nómina administrativa (auxiliar, coordinación, experiencia al cliente)', 0), ('Servicios públicos e internet', 0),
+         ('Pauta digital', 2000000), ('Contador, software, bancos', 0), ('Otros fijos', 0)]
+for i, (lab, v) in enumerate(fijos):
+    ae_row(16 + i, lab, [v], '"$"#,##0', inp=True)
+ae_row(22, 'TOTAL FIJOS DE ARRANQUE', ['=SUM(B16:B21)'], '"$"#,##0', bold=True, note='Comparar con los $40.000.000 del modelo')
+ae_row(23, 'Margen por estudiante después del docente (solo planta)', ['=B5-B10/B9'], '"$"#,##0')
+ae_row(24, 'Estudiantes para empatar con estos fijos (docentes de planta)', ['=IF(B23>0,ROUNDUP(B22/B23,0),"—")'], bold=True)
+
+ae_sec(26, '3. RAMPA MES A MES (rampa = supuesto de planeación; cambiar por la meta real)')
+meses = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic']
+ae_row(27, 'Mes 2027', meses + ['TOTAL'], bold=True)
+for j in range(13):
+    ae.cell(row=27, column=2 + j).fill = copy(HFILL); ae.cell(row=27, column=2 + j).font = copy(HFONT)
+rampa = [30, 50, 70, 90, 110, 130, 150, 170, 180, 180, 180, 180]
+ae_row(28, 'Estudiantes activos (SUPUESTO — cambiar)', rampa + ['=AVERAGE(B28:M28)'], inp=True)
+C = 'BCDEFGHIJKLM'
+ae_row(29, 'Factor de operación del mes', [17/26] + [1]*10 + [0.55] + [''], '0.00', note='Enero 17 de 26 días; diciembre 55% por cierre desde el 18')
+ae_row(30, 'Ingresos del mes', [f'={c}28*$B$5' for c in C] + ['=SUM(B30:M30)'], '"$"#,##0')
+ae_row(31, 'Docentes de planta necesarios', [f'=ROUNDUP({c}28/$B$9,0)' for c in C] + [''])
+ae_row(32, 'Costo docentes de planta', [f'={c}31*$B$10' for c in C] + ['=SUM(B32:M32)'], '"$"#,##0')
+ae_row(33, 'Horas-aula necesarias si todo fuera hora cátedra', [f'=ROUNDUP({c}28*$B$6/$B$7,0)*{c}29' for c in C] + [''], '#,##0')
+ae_row(34, 'Tarifa hora cátedra vigente', [f'=IF({j+1}>=$B$12,$B$13,$B$11)' for j, c in enumerate(C)] + [''], '"$"#,##0')
+ae_row(35, 'Costo docentes si todo fuera hora cátedra', [f'={c}33*{c}34' for c in C] + ['=SUM(B35:M35)'], '"$"#,##0')
+ae_row(36, 'Fijos de arranque', ['=$B$22'] * 12 + ['=SUM(B36:M36)'], '"$"#,##0')
+ae_row(38, 'EBITDA del mes — con docentes de planta', [f'={c}30-{c}32-{c}36' for c in C] + ['=SUM(B38:M38)'], '"$"#,##0', bold=True)
+ae_row(39, 'Caja acumulada — con docentes de planta', ['=B38'] + [f'={C[j-1]}39+{c}38' for j, c in enumerate(C) if j > 0] + [''], '"$"#,##0')
+ae_row(40, 'EBITDA del mes — con hora cátedra', [f'={c}30-{c}35-{c}36' for c in C] + ['=SUM(B40:M40)'], '"$"#,##0', bold=True)
+ae_row(41, 'Caja acumulada — con hora cátedra', ['=B40'] + [f'={C[j-1]}41+{c}40' for j, c in enumerate(C) if j > 0] + [''], '"$"#,##0')
+ae_row(43, 'CAJA MÍNIMA NECESARIA — con docentes de planta', ['=-MIN(0,MIN(B39:M39))'], '"$"#,##0', bold=True, note='El punto más bajo de la caja acumulada')
+ae_row(44, 'CAJA MÍNIMA NECESARIA — con hora cátedra', ['=-MIN(0,MIN(B41:M41))'], '"$"#,##0', bold=True)
+ae_row(45, 'Mes en que la caja acumulada deja de bajar (planta)', ['=IFERROR(INDEX($B$27:$M$27,MATCH(MIN(B39:M39),B39:M39,0)),"—")'])
+ae['A47'] = ('Lectura: la caja mínima es la plata que hay que tener guardada antes del 12 de enero. Con pocos estudiantes conviene hora cátedra; '
+             'al pasar de unos 36 por docente, la planta sale más barata. Los $40 M del modelo original incluían Student Partners y nómina completa.')
+ae['A47'].font = Font(italic=True, color='777777')
+
 wb.save(OUT); print('OK', OUT)
