@@ -85,8 +85,8 @@ def caja(titulo, lineas):
 # ================= PORTADA CORTA =================
 t('REPORTE EJECUTIVO v2 — PROGRAMA POR SUSCRIPCIÓN', bold=True, size=15, color=NAR, center=True, after=0)
 t('Academia de inglés por escenarios · Heiiu English Academy', size=10, color=GRIS, center=True, after=0)
-t('Documento interno de gerencia · no circula · 3 de diciembre de 2026 · reemplaza al Reporte Ejecutivo v1 de noviembre. '
-  'Inicio de clases: martes 12 de enero de 2027.', size=9, color=GRIS, center=True, after=6)
+t('Documento interno de gerencia · no circula · 3 de diciembre de 2026 (v2.1, tarde) · reemplaza al Reporte Ejecutivo v1 de noviembre. '
+  'Inicio de clases: martes 12 de enero de 2027. En enero se venden Beginner y Dreamer; el Heiiuer es próxima apertura.', size=9, color=GRIS, center=True, after=6)
 
 caja('EN UNA FRASE', [
     'La suscripción da acceso, por 12 meses, a los cuatro programas de inglés registrados (A1, A2, B1, B2; Res. 2253 de 2025), '
@@ -107,7 +107,9 @@ tabla([
     ['Garantía', 'No la mencionaba', 'La suscripción no tiene garantía de aprendizaje; sigue solo en el programa de niveles', 'Decisión de gerencia'],
     ['Permanencia', 'Contrato 12 meses; alternativa +45%', 'Igual, y en retiro se cobra solo el descuento recibido; pagaré solo por lo exigible', 'Ley 1480 art. 41; cláusulas abusivas'],
     ['Pago anual', 'No existía', 'De contado paga 10 meses y recibe 12', 'Decisión de gerencia'],
-    ['Calendario', 'Excel: apertura 19-31/01 (11 días)', 'Inicio 12/01/2027; enero con 17 días hábiles; cierre 18/12 al 11/01 no se cobra', 'Decisión de gerencia'],
+    ['Calendario', 'Excel: apertura 19-31/01 (11 días)', 'Inicio 12/01/2027; cierre 18/12 al 11/01 no se cobra y no cuenta', 'Decisión de gerencia'],
+    ['Unidad de venta', 'Horas por día', 'Sesiones de 2 horas por semana, con tope por día', 'Quien trabaja no tiene 4 horas seguidas; una sesión sí'],
+    ['Operación de arranque', 'L-S 8-6, 5 docentes de planta, 12 por salón', 'L-V 8-12 y 2-6, docentes por hora cátedra, hasta 16 por salón, solo Beginner y Dreamer', 'Los costos van detrás de los estudiantes'],
 ], [2.3, 4.6, 5.6, 5.3])
 
 # ================= 2. PLANES =================
@@ -117,19 +119,21 @@ tabla([
     ['Precio mensual, contrato 12 meses', '$299.000', '$439.000', '$649.000'],
     ['Sin permanencia (+45%)', '$433.550', '$636.550', '$941.050'],
     ['Pago anual de contado (paga 10, recibe 12)', '$2.990.000', '$4.390.000', '$6.490.000'],
-    ['Horas por día', 'hasta 4', 'hasta 4', 'hasta 6'],
-    ['Días por semana', 'hasta 3', 'hasta 5', 'hasta 6'],
+    ['Sesiones de 2 horas por semana', 'hasta 6', 'hasta 10', 'hasta 15'],
+    ['Máximo de sesiones por día', '2', '2', '3'],
     ['Tope de horas al mes', '48', '80', '120 + 4 h de tutoría personal'],
-    ['Mínimo de asistencia (días por semana)', '2 de 3', '4 de 5', '4 de 6'],
+    ['Mínimo de asistencia (sesiones por semana)', '4', '8', '10'],
+    ['Disponible desde', '12/01/2027', '12/01/2027', 'Próxima apertura: cuando la parrilla tenga 3 sesiones por nivel al día'],
     ['Si no cumple el mínimo', 'Aviso', 'El mes no suma horas para el examen', 'El mes no suma horas para el examen'],
     ['Contenido', 'Los 4 niveles, A1 a B2', 'Los 4 niveles, A1 a B2', 'Los 4 niveles, A1 a B2'],
     ['Certificados Heiiu por nivel', 'Hasta 4 (los que apruebe)', 'Hasta 4 (los que apruebe)', 'Hasta 4 (los que apruebe)'],
     ['Diplomas de asistencia (160 h) en 12 meses', 'hasta 3', 'hasta 5', 'hasta 9'],
     ['Examen externo incluido', 'Ninguno ($150.000 aparte)', 'Una presentación del examen A2', 'Una presentación del examen B2'],
-    ['Horario', 'Lunes a sábado, 8:00 a. m. a 6:00 p. m.', 'Lunes a sábado, 8:00 a. m. a 6:00 p. m.', 'Lunes a sábado, 8:00 a. m. a 6:00 p. m.'],
+    ['Horario', 'Lunes a viernes, 8 a 12 y 2 a 6', 'Lunes a viernes, 8 a 12 y 2 a 6', 'Lunes a viernes, 8 a 12 y 2 a 6'],
 ], [5.0, 4.2, 4.3, 4.3], primera_col_bold=True)
-t('Las horas no usadas en el mes no se acumulan, salvo las que la academia no pudo ofrecer (cupo lleno, cancelación, festivo), que se reponen. '
-  'Máximo 12 estudiantes por salón.', size=9, color=GRIS)
+t('El estudiante reserva sus sesiones de la semana hasta el viernes anterior, dentro del tope de su plan; cambios hasta 24 horas antes. Las sesiones no usadas no se acumulan, '
+  'salvo las que la academia no pudo ofrecer (sesión cerrada, cancelación, festivo), que se reponen. Hasta 16 estudiantes por salón. '
+  'Frase del contrato: "hasta 6 sesiones de 2 horas por semana, máximo 2 por día, según la parrilla publicada".', size=9, color=GRIS)
 
 # ================= 3. CERTIFICADOS, DIPLOMAS Y EXAMEN =================
 d.add_page_break()
@@ -161,7 +165,9 @@ for x in [
     'Retracto: 5 días hábiles en compras a distancia o financiadas; devolución en máximo 15 días. La frase va en el contrato y en el mensaje de venta.',
     'Pago anual de contado: paga 10 meses y recibe 12. En retiro, los meses usados se liquidan a tarifa sin permanencia y se devuelve el resto.',
     'Cierre vacacional (18 de diciembre al inicio de clases de enero): no se cobra. Los 12 meses son 12 periodos con servicio.',
-    'Mínimo de asistencia en días por semana, sin cobro. Conteo semanal visible al estudiante.',
+    'Mínimo de asistencia en sesiones por semana, sin cobro. Conteo semanal visible al estudiante.',
+    'La academia puede cerrar una sesión con menos de 4 reservas y reubicar al estudiante en otra del mismo nivel, sin costo; esa sesión se repone.',
+    'Cierre vacacional publicado en el calendario anual: no se prestan clases, no se causan cuotas y el periodo en curso se extiende por los días del cierre.',
     'Horas no usadas no se acumulan, salvo las que la academia no pudo ofrecer, que se reponen.',
     'Prórroga: al vencer los 12 meses, mes a mes sin costo adicional, con cancelación por el mismo canal de la compra.',
     'Menores de edad: firma el representante legal. Cobranza conforme a la Ley 2300 de 2023. PQR con respuesta en 15 días hábiles.',
@@ -186,8 +192,44 @@ tabla([
     ['"Programa de niveles con garantía de aprendizaje por escrito" (solo ese programa)', 'Garantía en la suscripción; resultados prometidos; empleo o visa'],
 ], [8.9, 8.9])
 
-# ================= 6. OPERACION Y FINANZAS =================
-h('6. Operación y finanzas (sin cambios de fondo frente a la v1)')
+# ================= 6. ARRANQUE DE ENERO =================
+h('6. Arranque de enero: parrilla, docentes, comisiones y caja')
+t('Parrilla de lunes a viernes. Cada nivel tiene dos sesiones al día para que un Dreamer pueda usar sus 10 por semana. Son dos docentes por hora cátedra; en enero el de A1/A2 estará lleno y el de B1/B2 solo cobra las sesiones que abren.', after=3)
+tabla([
+    ['Hora', 'Docente 1', 'Docente 2'],
+    ['8 a 10', 'A1', 'B1'], ['10 a 12', 'A2', 'B2'], ['2 a 4', 'A1', 'B1'], ['4 a 6', 'A2', 'B2'],
+], [3.0, 7.4, 7.4])
+tabla([
+    ['Regla de operación', 'Cómo'],
+    ['Sesión que abre', 'Con 4 reservas o más. Con menos, se cierra y los reservados se reubican con aviso el viernes'],
+    ['Sesión que se llena', 'Al pasar de 16 reservados se abre una segunda a la misma hora, en otro salón, con otro docente por hora cátedra. Con 2 estudiantes la sesión ya se paga'],
+    ['Capacidad de la parrilla de enero', 'Unos 80 estudiantes entre Beginner y Dreamer (104 si todos fueran Beginner; 64 si todos fueran Dreamer). Techo físico: 5 salones a la vez'],
+    ['Hora cátedra', '$18.000 desde el 12/01/2027 (antes $17.000). $20.000 en cada mes en que el docente cumpla: cero llegadas tarde (registro de la auxiliar), reportes y asistencia entregados el mismo día, y promedio de 8 o más estudiantes por sesión abierta. Un docente completo, a 40 h/semana, recibe unos $3.100.000 al mes a $18.000'],
+    ['Paso a planta', 'Cuando un docente complete dos meses seguidos con 100 horas abiertas o más'],
+    ['Heiiuer', 'Se abre cuando la parrilla tenga 3 sesiones por nivel al día (tercer docente). Hasta entonces se anuncia como próxima apertura, no se vende'],
+], [4.2, 13.6], primera_col_bold=True)
+
+h('Comisiones de venta (anexo para el abogado)', size=10.5, before=4)
+tabla([
+    ['Quién', 'Comisión', 'Beginner mes a mes', 'Beginner anual de contado'],
+    ['Vendedor sin fijo (contratista)', '10% de cada cuota recaudada, los primeros 6 meses; 10% del pago anual', '$179.400 en 6 meses', '$299.000 una vez'],
+    ['Vendedor con básico', '5% de cada cuota recaudada, los primeros 6 meses; 5% del pago anual. Meta mínima mensual que pague su básico', '$89.700 en 6 meses', '$149.500 una vez'],
+    ['Docente de alianzas (otrosí firmado)', '5% del recaudo durante los 12 meses del contrato del estudiante que llega por un convenio que él abrió, cierre quien cierre', '$179.400 en 12 meses', '$149.500 una vez'],
+], [3.6, 7.6, 3.3, 3.3], primera_col_bold=True)
+t('Reglas: se paga mes vencido contra recaudo y después de los 5 días hábiles de retracto; del mes 7 en adelante no hay comisión; si el estudiante se retira, la comisión para ese mes; '
+  'una venta tiene un solo dueño (el primero que la registró en el tracker); venta con promesa no autorizada no paga comisión; el contador define si la comisión es salario u honorarios según el contrato.', size=9, color=GRIS)
+
+h('Caja: lo que da plata el día de la firma y lo que no', size=10.5, before=4)
+tabla([
+    ['Vía', 'Sirve', 'Por qué'],
+    ['Pago anual de contado (paga 10, recibe 12)', 'Sí', 'Entra el año completo el día 1. Retiro: meses usados a tarifa sin permanencia, se devuelve el resto'],
+    ['Crédito del estudiante con Comultrasan o Cajasan (convenios firmados, tasa preferencial)', 'Sí', 'La academia recibe el año de contado; el riesgo de no pago es de la cooperativa. Hay que activar el procedimiento con cada entidad antes del 12/01'],
+    ['Factura a empresa (plan empresa) descontada en banco', 'Sí', 'Factura electrónica a una empresa con plazo; se descuenta si hace falta caja antes de los 30-60 días'],
+    ['Factoring de facturas de estudiantes', 'No', 'Casi siempre es con recurso: si el estudiante no paga, la academia devuelve la plata y se queda con la cartera. Con retracto o retiro, la factura deja de deberse y el factoring cobra a la academia'],
+], [6.0, 1.6, 10.2], primera_col_bold=True)
+
+# ================= 7. OPERACION Y FINANZAS =================
+h('7. Finanzas: el modelo a régimen y el arranque real')
 t('Operación: lunes a sábado de 8:00 a. m. a 6:00 p. m., 26 días por mes regular; 5 salones en horas pico y 2-3 en franja valle; '
   '12 estudiantes por salón; capacidad de unos 210 suscriptores activos. 5 docentes de planta (salario base $2.800.000, factor 1,7) en dos turnos '
   'de 42 horas semanales sin horas extras, más hora cátedra a $22.000 para relevos y tutorías. Gastos fijos indirectos: $40.000.000 al mes.', after=3)
@@ -199,16 +241,33 @@ fil = [['Rubro (mes regular)', 'Conservador (130 est.)', 'Base (180 est.)', 'Óp
        ['EBITDA mensual'] + [('-' if x < 0 else '') + pesos(abs(x)) for x in EBITDA],
        ['EBITDA anualizado 2027 (10 meses regulares + enero 17/26 + diciembre 55%)'] + [('-' if x < 0 else '') + pesos(abs(x)) for x in ANUAL]]
 tabla(fil, [7.0, 3.6, 3.6, 3.6], primera_col_bold=True)
-t('Punto de equilibrio mensual: 178 suscriptores. Sin preventa no hay caja anticipada: el arranque de enero requiere capital de trabajo para los gastos fijos '
-  'del cierre vacacional. Complementarios: examen externo $150.000, supletorio $110.000, tutoría $50.000 por hora. Detalle en Modelo_Financiero_Academia_Escenarios_2027_v2.xlsx.', size=9, color=GRIS)
+t('Esa tabla es el modelo a régimen (5 docentes de planta, $40 M de fijos, los tres planes): equilibrio en 178 suscriptores. El arranque real se calcula en la hoja '
+  'Arranque_Escalonado del Excel v2 con los fijos de la proyección de pagos de gerencia y docentes por hora cátedra:', size=9, color=GRIS)
+tabla([
+    ['Arranque de enero (hoja Arranque_Escalonado)', 'Valor'],
+    ['Fijos mensuales reales (arriendo, nómina administrativa, pauta, contador y plataformas, anualidades, comunicaciones), con el 10% de enero', '$25,2 M. No incluye la mora acumulada de 2025-2026 ni los créditos personales de la proyección'],
+    ['Parrilla completa de 2 docentes por hora cátedra', '$6,3 M al mes a $18.000 (16 h/día, 22 días)'],
+    ['Ingreso promedio por estudiante (60% Beginner, 40% Dreamer)', '$355.000'],
+    ['Estudiantes para empatar en enero', '89 (antes de restar el aporte neto de los programas de la noche, celda por llenar)'],
+    ['Si el 12/01 arrancan 30 y entran 20 por mes', 'Empata en abril; la caja baja hasta -$30,5 M en marzo'],
+    ['Si arrancan 60 y entran 20 por mes', 'Empata en febrero; la caja baja unos -$10 M'],
+    ['Palanca', 'Cada $1 M menos de fijos, o $1 M más de aporte de la noche, son 3 estudiantes menos para empatar'],
+], [7.2, 10.6], primera_col_bold=True)
+t('Complementarios: examen externo $150.000, supletorio $110.000, tutoría $50.000 por hora. La deuda acumulada de la proyección de pagos no se paga con los márgenes del programa en 2027: es una negociación aparte con el arrendador y el contador.', size=9, color=GRIS)
 
-# ================= 7. PENDIENTES =================
-h('7. Pendientes antes de vender')
+# ================= 8. PENDIENTES =================
+h('8. Qué falta para terminar el documento y arrancar')
 tabla([
     ['Quién', 'Qué', 'Para cuándo'],
+    ['Gerencia', 'Precio desde el 12/01/2027: el de hoy es precio de lanzamiento para contratos firmados hasta el 11/01. Propuesta: $329.000 / $479.000 / $699.000 (+10%); sin permanencia y anual suben igual. Sin decidir', '____ /12'],
+    ['Gerencia', 'Aporte neto mensual de los programas de la noche (recaudo de cuotas menos docentes nocturnos): dato para la hoja Arranque_Escalonado', '____ /12'],
+    ['Gerencia', 'Fijos de enero: cuáles de los tres grandes (arriendo, nómina administrativa, pauta) se tocan y en cuánto', '____ /12'],
     ['Gerencia', 'Libros: se usan como contenido de cada nivel; decidir si se cobran aparte (como hoy) o van incluidos en algún plan', '____ /12'],
     ['Gerencia', 'Quien termina B2 antes del mes 12: cierra el contrato pagando solo los meses usados, o sigue con práctica libre', '____ /12'],
-    ['Gerencia + abogado', 'Documento de condiciones y contrato: fórmula de permanencia, pagaré, prórroga, menores, retracto, texto del diploma', 'antes de la primera firma'],
+    ['Gerencia', 'Calendario 2027 con el cierre vacacional, publicado antes de la primera matrícula', 'antes de vender'],
+    ['Gerencia + docente líder', 'Parrilla de enero firmada: bloques de 2 horas por nivel, mañana y tarde, y qué docente cubre cada bloque', '____ /12'],
+    ['Gerencia', 'Activar con Comultrasan y Cajasan el crédito del estudiante para el programa nuevo (procedimiento, documentos, a quién se envía)', 'antes del 12/01/2027'],
+    ['Gerencia + abogado', 'Documento de condiciones y contrato: sesiones y parrilla, permanencia, pagaré, prórroga, menores, retracto, cierre vacacional, texto del diploma; anexo de comisiones; otrosí de hora cátedra $18.000/$20.000 con sus condiciones', 'antes de la primera firma'],
     ['Gerencia + abogado', 'Consulta escrita a la Secretaría de Educación: escenarios dentro del plan registrado, certificado parcial, jornada sabatina, A1/A2 bajo 160 h', '____ /12'],
     ['Administración', 'Reportar al SIET los costos 2025-2026 y los precios de la suscripción; corregir la dirección de la sede (Res. 2253 vs SIET)', 'antes del 12/01/2027'],
     ['Comercial', 'Sacar de todo material "certificado cada 160 horas", "suficiencia", "homologación" y "Resolución 1581-1131"; poner el pie de la sección 5', 'antes de publicar'],
