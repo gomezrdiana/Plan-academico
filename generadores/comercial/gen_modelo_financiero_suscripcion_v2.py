@@ -217,9 +217,9 @@ ae_row(14, 'Aporte neto mensual de los programas de la noche (recaudo de cuotas 
 
 ae_sec(15, '2. GASTOS FIJOS DE ARRANQUE AL MES (según proyección de pagos a nov-2026 de gerencia; sin docentes, sin deudas atrasadas, sin créditos personales)')
 fijos = [('Arriendo sede (valor vigente; la mora de 2025-2026 va aparte)', 7000000),
-         ('Nómina administrativa + seguridad social', 9320000),
+         ('Nómina administrativa: auxiliar con prestaciones (~$3,0 M) + seguridad social de gerencia (~$1,4 M, estimada de la proyección); el sueldo de gerencia no se paga', 4400000),
          ('Celulares e internet', 291000),
-         ('Pauta digital (Meta + gestión de redes)', 2634000),
+         ('Pauta digital (Meta + gestión de redes), promedio definido por gerencia', 3000000),
          ('Contador (estimado: 1/4 del valor "nov y dic 2025 y 2026"), plataforma de estudiantes, bancos, equipo', 2782000),
          ('Auditor interno, ICONTEC, Fenalco (anualidades prorrateadas)', 874000)]
 for i, (lab, v) in enumerate(fijos):
