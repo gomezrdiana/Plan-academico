@@ -107,6 +107,7 @@ tabla([
     ['Garantía', 'No la mencionaba', 'La suscripción no tiene garantía de aprendizaje; sigue solo en el programa de niveles', 'Decisión de gerencia'],
     ['Permanencia', 'Contrato 12 meses; alternativa +45%', 'Igual, y en retiro se cobra solo el descuento recibido; pagaré solo por lo exigible', 'Ley 1480 art. 41; cláusulas abusivas'],
     ['Pago anual', 'No existía', 'De contado paga 10 meses y recibe 12', 'Decisión de gerencia'],
+    ['Precio de lanzamiento', 'No existía', 'Quien firma hasta el 11/01/2027 paga $299.000 / $439.000 y lo conserva 12 meses; desde el 12/01 rigen $329.000 / $479.000 / $699.000. Próxima revisión: octubre de 2027', 'Decisión de gerencia 3/12; fecha publicada y cumplida, sin cupos limitados'],
     ['Calendario', 'Excel: apertura 19-31/01 (11 días)', 'Inicio 12/01/2027; cierre 18/12 al 11/01 no se cobra y no cuenta', 'Decisión de gerencia'],
     ['Unidad de venta', 'Horas por día', 'Sesiones de 2 horas por semana, con tope por día', 'Quien trabaja no tiene 4 horas seguidas; una sesión sí'],
     ['Operación de arranque', 'L-S 8-6, 5 docentes de planta, 12 por salón', 'L-V 8-12 y 2-6, docentes por hora cátedra, hasta 16 por salón, solo Beginner y Dreamer', 'Los costos van detrás de los estudiantes'],
@@ -116,9 +117,12 @@ tabla([
 h('2. Los tres planes')
 tabla([
     ['', 'Beginner', 'Dreamer', 'Heiiuer'],
-    ['Precio mensual, contrato 12 meses', '$299.000', '$439.000', '$649.000'],
-    ['Sin permanencia (+45%)', '$433.550', '$636.550', '$941.050'],
-    ['Pago anual de contado (paga 10, recibe 12)', '$2.990.000', '$4.390.000', '$6.490.000'],
+    ['Precio de lanzamiento: contrato 12 meses firmado hasta el 11/01/2027', '$299.000', '$439.000', '$649.000'],
+    ['   sin permanencia (+45%)', '$433.550', '$636.550', '$941.050'],
+    ['   pago anual de contado (paga 10, recibe 12)', '$2.990.000', '$4.390.000', '$6.490.000'],
+    ['Precio desde el 12/01/2027: contrato 12 meses', '$329.000', '$479.000', '$699.000'],
+    ['   sin permanencia (+45%)', '$477.050', '$694.550', '$1.013.550'],
+    ['   pago anual de contado', '$3.290.000', '$4.790.000', '$6.990.000'],
     ['Sesiones de 2 horas por semana', 'hasta 6', 'hasta 10', 'hasta 15'],
     ['Máximo de sesiones por día', '2', '2', '3'],
     ['Tope de horas al mes', '48', '80', '120 + 4 h de tutoría personal'],
@@ -206,7 +210,7 @@ tabla([
     ['Capacidad de la parrilla de enero', 'Unos 80 estudiantes entre Beginner y Dreamer (104 si todos fueran Beginner; 64 si todos fueran Dreamer). Techo físico: 5 salones a la vez'],
     ['Hora cátedra', '$18.000 desde el 12/01/2027 (antes $17.000). $20.000 en cada mes en que el docente cumpla: cero llegadas tarde (registro de la auxiliar), reportes y asistencia entregados el mismo día, y promedio de 8 o más estudiantes por sesión abierta. Un docente completo, a 40 h/semana, recibe unos $3.100.000 al mes a $18.000'],
     ['Paso a planta', 'Cuando un docente complete dos meses seguidos con 100 horas abiertas o más'],
-    ['Heiiuer', 'Se abre cuando la parrilla tenga 3 sesiones por nivel al día (tercer docente). Hasta entonces se anuncia como próxima apertura, no se vende'],
+    ['Heiiuer', 'No se vende en enero. Se abre cuando la parrilla tenga 3 sesiones por nivel al día (tercer docente). Hasta entonces se anuncia como próxima apertura, sin precio publicado'],
 ], [4.2, 13.6], primera_col_bold=True)
 
 h('Comisiones de venta (anexo para el abogado)', size=10.5, before=4)
@@ -259,7 +263,7 @@ t('Complementarios: examen externo $150.000, supletorio $110.000, tutoría $50.0
 h('8. Qué falta para terminar el documento y arrancar')
 tabla([
     ['Quién', 'Qué', 'Para cuándo'],
-    ['Gerencia', 'Precio desde el 12/01/2027: el de hoy es precio de lanzamiento para contratos firmados hasta el 11/01. Propuesta: $329.000 / $479.000 / $699.000 (+10%); sin permanencia y anual suben igual. Sin decidir', '____ /12'],
+    ['Gerencia', 'Tarifa sin permanencia: queda en +45% (la revisión SIC la defiende porque cae en el rango del precio histórico por hora). Gerencia mencionó +60%: subirla a $526.400 la saca de ese rango y debilita la defensa. Confirmar 45%', '____ /12'],
     ['Gerencia', 'Aporte neto mensual de los programas de la noche (recaudo de cuotas menos docentes nocturnos): dato para la hoja Arranque_Escalonado', '____ /12'],
     ['Gerencia', 'Fijos de enero: cuáles de los tres grandes (arriendo, nómina administrativa, pauta) se tocan y en cuánto', '____ /12'],
     ['Gerencia', 'Libros: se usan como contenido de cada nivel; decidir si se cobran aparte (como hoy) o van incluidos en algún plan', '____ /12'],

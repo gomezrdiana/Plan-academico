@@ -35,6 +35,19 @@ for r in (6, 7, 8):
     ws[f'H{r}'] = f'=D{r}*10'
     ws[f'H{r}'].number_format = '"$"#,##0'
 ws['A25'] = 'Examen externo de nivel (a quien no lo tiene incluido o lo repite)'
+# precio de lanzamiento (columna D = lo que paga quien firma hasta el 11/01/2027) y precio desde el 12/01/2027
+ws['D5'] = 'Precio de lanzamiento (firmado hasta 11/01/2027)'
+for col, w in zip('IJK', [26, 26, 26]):
+    ws.column_dimensions[col].width = w
+ws['I5'] = 'Precio desde 12/01/2027 (12 meses)'; ws['J5'] = 'Sin permanencia desde 12/01 (+45%)'; ws['K5'] = 'Pago anual de contado desde 12/01'
+for col in 'IJK':
+    ws[f'{col}5']._style = copy(ws['H5']._style)
+for r, v in zip((6, 7, 8), (329000, 479000, 699000)):
+    ws[f'I{r}'] = v; ws[f'J{r}'] = f'=I{r}*1.45'; ws[f'K{r}'] = f'=I{r}*10'
+    for col in 'IJK':
+        ws[f'{col}{r}'].number_format = '"$"#,##0'; ws[f'{col}{r}'].border = copy(ws[f'H{r}'].border)
+ws['A9'] = 'Decisión 3/12/2026: los precios de lanzamiento aplican a contratos firmados hasta el 11/01/2027 y se conservan los 12 meses; desde el 12/01 rigen los de las columnas I-K. El Heiiuer no se vende en enero (próxima apertura). Próxima revisión de precios: octubre de 2027.'
+ws['A9'].font = Font(italic=True, color='777777')
 
 # ---------------- Proyeccion_P_y_L ----------------
 ws = wb['Proyeccion_P_y_L']
@@ -118,9 +131,12 @@ ns['A2'].font = Font(italic=True, color='777777')
 seccion(4, '1. PLANES: PRECIO, INTENSIDAD, MÍNIMO Y RECONOCIMIENTOS')
 r = tabla(5, [
     ['Concepto', 'Beginner', 'Dreamer', 'Heiiuer'],
-    ['Precio mensual (contrato 12 meses)', '=Tarifas_Unit_Econ!D6', '=Tarifas_Unit_Econ!D7', '=Tarifas_Unit_Econ!D8'],
+    ['Precio de lanzamiento, contrato 12 meses (firmado hasta el 11/01/2027)', '=Tarifas_Unit_Econ!D6', '=Tarifas_Unit_Econ!D7', '=Tarifas_Unit_Econ!D8'],
     ['Sin permanencia (+45%)', '=Tarifas_Unit_Econ!G6', '=Tarifas_Unit_Econ!G7', '=Tarifas_Unit_Econ!G8'],
     ['Pago anual de contado (paga 10, recibe 12)', '=Tarifas_Unit_Econ!H6', '=Tarifas_Unit_Econ!H7', '=Tarifas_Unit_Econ!H8'],
+    ['Precio desde el 12/01/2027 (contrato 12 meses)', '=Tarifas_Unit_Econ!I6', '=Tarifas_Unit_Econ!I7', '=Tarifas_Unit_Econ!I8'],
+    ['Sin permanencia desde el 12/01 (+45%)', '=Tarifas_Unit_Econ!J6', '=Tarifas_Unit_Econ!J7', '=Tarifas_Unit_Econ!J8'],
+    ['Pago anual de contado desde el 12/01', '=Tarifas_Unit_Econ!K6', '=Tarifas_Unit_Econ!K7', '=Tarifas_Unit_Econ!K8'],
     ['Horas por día (máx.)', 4, 4, 6],
     ['Días por semana (máx.)', 3, 5, 6],
     ['Tope de horas al mes', 48, 80, '120 + 4 h tutoría personal'],
@@ -134,7 +150,7 @@ r = tabla(5, [
     ['Condición del examen incluido', '—', '200 h asistidas + A2 aprobado en máx. 6 meses', '575 h asistidas + B2 aprobado en máx. 12 meses'],
     ['Garantía de aprendizaje', 'No aplica', 'No aplica', 'No aplica'],
 ])
-for rr in range(6, 9):
+for rr in range(6, 12):
     for col in 'BCD':
         ns[f'{col}{rr}'].number_format = '"$"#,##0'
 
