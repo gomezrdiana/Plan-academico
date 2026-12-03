@@ -213,6 +213,7 @@ ae_row(10, 'Costo empresa docente de planta al mes', ['=Costos_Directos!B7'], '"
 ae_row(11, 'Tarifa hora cátedra de arranque', [18000], '"$"#,##0', inp=True, note='Desde el 12/01/2027 (antes $17.000); $20.000 el mes en que el docente cumple puntualidad, reportes y promedio de 8 por sesión')
 ae_row(12, 'Mes en que sube la hora cátedra para todos (1 = enero)', [13], inp=True, note='13 = no sube en 2027; el bono a $20.000 es por docente y por mes cumplido')
 ae_row(13, 'Tarifa hora cátedra después de la subida', [20000], '"$"#,##0', inp=True)
+ae_row(14, 'Aporte neto mensual de los programas de la noche (recaudo de cuotas menos docentes nocturnos)', [0], '"$"#,##0', inp=True, note='Lo llena gerencia con el recaudo real; reduce los fijos que debe cubrir la suscripción')
 
 ae_sec(15, '2. GASTOS FIJOS DE ARRANQUE AL MES (según proyección de pagos a nov-2026 de gerencia; sin docentes, sin deudas atrasadas, sin créditos personales)')
 fijos = [('Arriendo sede (valor vigente; la mora de 2025-2026 va aparte)', 7000000),
@@ -224,7 +225,7 @@ fijos = [('Arriendo sede (valor vigente; la mora de 2025-2026 va aparte)', 70000
 for i, (lab, v) in enumerate(fijos):
     ae_row(16 + i, lab, [v], '"$"#,##0', inp=True)
 ae_row(22, 'Incremento esperado en enero (%)', [0.10], '0%', inp=True, note='Gerencia 3/12: en enero sube mínimo 10%')
-ae_row(23, 'TOTAL FIJOS DE ARRANQUE (con incremento)', ['=SUM(B16:B21)*(1+B22)'], '"$"#,##0', bold=True, note='Comparar con los $40.000.000 del modelo')
+ae_row(23, 'FIJOS NETOS QUE DEBE CUBRIR LA SUSCRIPCIÓN (con incremento, menos aporte de la noche)', ['=SUM(B16:B21)*(1+B22)-B14'], '"$"#,##0', bold=True, note='Comparar con los $40.000.000 del modelo')
 ae_row(24, 'Margen por estudiante después del docente (solo planta)', ['=B5-B10/B9'], '"$"#,##0')
 ae_row(25, 'Estudiantes para empatar con estos fijos (docentes de planta)', ['=IF(B24>0,ROUNDUP(B23/B24,0),"—")'], bold=True)
 ae_row(26, 'Estudiantes para empatar con la parrilla de enero por hora cátedra (2 docentes, 16 h/día, 22 días)', ['=ROUNDUP((B23+16*22*B11)/B5,0)'], bold=True, note='Parrilla completa abierta; si se cierran sesiones vacías el número baja')
