@@ -55,7 +55,7 @@ El contrato comprende doce (12) periodos mensuales con servicio, contados desde 
 
 ### 4. PLANES, SESIONES Y RESERVAS
 
-**A. Tope del plan.** Cada plan registrado en el ANEXO DE CONDICIONES fija un número máximo de sesiones por semana y por día. Las sesiones no reservadas o no usadas dentro de la semana o del periodo NO se acumulan, no se trasladan ni se compensan en dinero.
+**A. Bandas, nivel asignado y tope del plan.** Las sesiones se programan por BANDAS de niveles: Básica (A1 y A2) y Avanzada (B1 y B2). El ESTUDIANTE asiste a las sesiones de su banda y trabaja en ellas el contenido del nivel que tiene asignado, con el libro de ese nivel; el nivel se asigna al ingreso mediante prueba de ubicación, o es A1 cuando inicia desde cero, y todas las sesiones asistidas cuentan para ese nivel. Cada plan registrado en el ANEXO DE CONDICIONES fija un número máximo de sesiones por semana y por día. Las sesiones no reservadas o no usadas dentro de la semana o del periodo NO se acumulan, no se trasladan ni se compensan en dinero.
 
 **B. Reserva.** El ESTUDIANTE reserva sus sesiones de la semana siguiente hasta el día y la hora de corte que LA ACADEMIA publique, a través del canal que LA ACADEMIA designe. Puede modificar o cancelar una reserva hasta veinticuatro (24) horas antes del inicio de la sesión. La sesión reservada y no asistida, sin cancelación oportuna, se cuenta como SESIÓN USADA del tope del plan y como INASISTENCIA para los efectos de la cláusula 6.
 
@@ -81,7 +81,7 @@ LA ACADEMIA aplica una metodología propia de práctica en situaciones simuladas
 
 ### 9. CERTIFICADOS POR NIVEL, EXÁMENES DE NIVEL Y DIPLOMAS DE ASISTENCIA
 
-**A. Certificado por nivel.** LA ACADEMIA expide el CERTIFICADO DE CONOCIMIENTOS ACADÉMICOS en el área de inglés del nivel correspondiente (A1, A2, B1 o B2), conforme a la reglamentación de la Secretaría de Educación, al ESTUDIANTE que: (i) haya cursado las horas del nivel registradas ante la Secretaría, con asistencia mínima del ochenta por ciento (80%) de esas horas según el registro de la cláusula 6; (ii) haya aprobado el EXAMEN DE NIVEL; y (iii) se encuentre a paz y salvo con LA ACADEMIA. El certificado no tiene costo. Los programas de LA ACADEMIA están referenciados al Marco Común Europeo de Referencia; LA ACADEMIA no certifica niveles de dicho Marco ni aplica exámenes internacionales.
+**A. Certificado por nivel.** LA ACADEMIA expide el CERTIFICADO DE CONOCIMIENTOS ACADÉMICOS en el área de inglés del nivel correspondiente (A1, A2, B1 o B2), conforme a la reglamentación de la Secretaría de Educación, al ESTUDIANTE que: (i) haya cursado las horas del nivel registradas ante la Secretaría, con asistencia mínima del ochenta por ciento (80%) de esas horas según el registro de la cláusula 6; (ii) haya cubierto el contenido del nivel conforme al mapa de escenarios y módulos del nivel publicado por LA ACADEMIA y haya aprobado el EXAMEN DE NIVEL; y (iii) se encuentre a paz y salvo con LA ACADEMIA. El certificado no tiene costo. Los programas de LA ACADEMIA están referenciados al Marco Común Europeo de Referencia; LA ACADEMIA no certifica niveles de dicho Marco ni aplica exámenes internacionales.
 
 **B. Examen de nivel.** Es el examen escrito y oral de cada nivel, elaborado por LA ACADEMIA y aplicado por un evaluador distinto al docente de las sesiones del ESTUDIANTE, en las fechas que LA ACADEMIA programe y comunique. El ESTUDIANTE puede presentar el examen de un nivel al completar las horas de ese nivel, sin que sea requisito haber presentado los exámenes de los niveles anteriores. Los resultados se comunican por escrito, únicamente por la coordinación académica; los docentes no comunican calificaciones ni decisiones. LA ACADEMIA no modifica los criterios ni el estándar de aprobación en ningún caso.
 
@@ -185,7 +185,7 @@ El ESTUDIANTE y EL SUSCRIPTOR declaran que, ANTES DE PAGAR Y DE FIRMAR, recibier
 |---|---|---|
 | 1, 2 | 1, 2 | Mismo esquema; se retira el Anexo de Garantía y el portafolio de video obligatorio; se agrega el Calendario Anual y el Acta de Migración |
 | 3 | 5 | Cohorte fija se reemplaza por doce periodos con servicio; cierre de fin de año extiende; festivos no |
-| 4, 5, 6 | 10, 15 | Nuevas: reservas, no-show, cupo por sesión, sesiones no ofrecidas con reposición acotada a 30 días, mínimo de asistencia SIN cobro |
+| 4, 5, 6 | 10, 15 | Nuevas: bandas de niveles y nivel asignado por prueba de ubicación, reservas, no-show, cupo por sesión, sesiones no ofrecidas con reposición acotada a 30 días, mínimo de asistencia SIN cobro |
 | 7, 8 | 3, 4, 6, 7 | Reutilizadas con ajuste |
 | 9 | 9, 12, 31 | Nueva redacción: certificado por nivel, examen de nivel propio con derecho de examen, diploma de asistencia con advertencia |
 | 10 | 13 | Invertida: aquí NO hay garantía |

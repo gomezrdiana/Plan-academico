@@ -86,7 +86,7 @@ def caja(titulo, lineas):
 t('REPORTE EJECUTIVO v2 — PROGRAMA POR SUSCRIPCIÓN', bold=True, size=15, color=NAR, center=True, after=0)
 t('Academia de inglés por escenarios · Heiiu English Academy', size=10, color=GRIS, center=True, after=0)
 t('Documento interno de gerencia · no circula · 3 de diciembre de 2026 (v2.1, tarde) · reemplaza al Reporte Ejecutivo v1 de noviembre. '
-  'Inicio de clases: martes 12 de enero de 2027. En enero se venden Beginner y Dreamer; el Heiiuer es próxima apertura.', size=9, color=GRIS, center=True, after=6)
+  'Inicio de clases: martes 12 de enero de 2027. Sesiones por bandas (Básica A1-A2, Avanzada B1-B2); se venden los tres planes desde el inicio.', size=9, color=GRIS, center=True, after=6)
 
 caja('EN UNA FRASE', [
     'La suscripción da acceso, por 12 meses, a los cuatro programas de inglés registrados (A1, A2, B1, B2; Res. 2253 de 2025), '
@@ -110,7 +110,7 @@ tabla([
     ['Precio de lanzamiento', 'No existía', 'Quien firma hasta el 11/01/2027 paga $299.000 / $439.000 y lo conserva 12 meses; desde el 12/01 rigen $329.000 / $479.000 / $699.000. Próxima revisión: octubre de 2027', 'Decisión de gerencia 3/12; fecha publicada y cumplida, sin cupos limitados'],
     ['Calendario', 'Excel: apertura 19-31/01 (11 días)', 'Inicio 12/01/2027; cierre 18/12 al 11/01 no se cobra y no cuenta', 'Decisión de gerencia'],
     ['Unidad de venta', 'Horas por día', 'Sesiones de 2 horas por semana, con tope por día', 'Quien trabaja no tiene 4 horas seguidas; una sesión sí'],
-    ['Operación de arranque', 'L-S 8-6, 5 docentes de planta, 12 por salón', 'L-V 8-12 y 2-6, docentes por hora cátedra, hasta 16 por salón, solo Beginner y Dreamer', 'Los costos van detrás de los estudiantes'],
+    ['Operación de arranque', 'L-S 8-6, 5 docentes de planta, 12 por salón', 'L-V 8-12 y 2-6, docentes por hora cátedra, hasta 16 por salón, sesiones por banda de niveles, los tres planes desde el 12/01', 'Los costos van detrás de los estudiantes'],
 ], [2.3, 4.6, 5.6, 5.3])
 
 # ================= 2. PLANES =================
@@ -127,7 +127,7 @@ tabla([
     ['Máximo de sesiones por día', '2', '2', '3'],
     ['Tope de horas al mes', '48', '80', '120 + 4 h de tutoría personal'],
     ['Mínimo de asistencia (sesiones por semana)', '4', '8', '10'],
-    ['Disponible desde', '12/01/2027', '12/01/2027', 'Próxima apertura: cuando la parrilla tenga 3 sesiones por nivel al día'],
+    ['Disponible desde', '12/01/2027', '12/01/2027', '12/01/2027 (usa 3 de las 4 franjas diarias de su banda)'],
     ['Si no cumple el mínimo', 'Aviso', 'El mes no suma horas para el examen', 'El mes no suma horas para el examen'],
     ['Contenido', 'Los 4 niveles, A1 a B2', 'Los 4 niveles, A1 a B2', 'Los 4 niveles, A1 a B2'],
     ['Certificados Heiiu por nivel', 'Hasta 4 (los que apruebe)', 'Hasta 4 (los que apruebe)', 'Hasta 4 (los que apruebe)'],
@@ -205,10 +205,11 @@ tabla([
 
 # ================= 6. ARRANQUE DE ENERO =================
 h('6. Arranque de enero: parrilla, docentes, comisiones y caja')
-t('Parrilla de lunes a viernes. Cada nivel tiene dos sesiones al día para que un Dreamer pueda usar sus 10 por semana. Son dos docentes por hora cátedra; en enero el de A1/A2 estará lleno y el de B1/B2 solo cobra las sesiones que abren.', after=3)
+t('Parrilla de lunes a viernes, por BANDAS (decisión del 4/12 con el docente líder): Básica (A1 y A2) y Avanzada (B1 y B2). El escenario de la semana es el mismo para la banda; dentro de la sesión cada estudiante trabaja el contenido de su nivel con su libro y un rol distinto. '
+  'Cada banda tiene 4 franjas al día, así que un Dreamer usa 2 y un Heiiuer 3. Dos docentes por hora cátedra; el de la banda Avanzada solo cobra las sesiones que abren.', after=3)
 tabla([
-    ['Hora', 'Docente 1', 'Docente 2'],
-    ['8 a 10', 'A1', 'B1'], ['10 a 12', 'A2', 'B2'], ['2 a 4', 'A1', 'B1'], ['4 a 6', 'A2', 'B2'],
+    ['Hora', 'Docente 1 · Banda Básica (A1 y A2)', 'Docente 2 · Banda Avanzada (B1 y B2)'],
+    ['8 a 10', 'Escenario de la semana', 'Escenario de la semana'], ['10 a 12', 'Escenario de la semana', 'Escenario de la semana'], ['2 a 4', 'Escenario de la semana', 'Escenario de la semana'], ['4 a 6', 'Escenario de la semana', 'Escenario de la semana'],
 ], [3.0, 7.4, 7.4])
 tabla([
     ['Regla de operación', 'Cómo'],
@@ -217,7 +218,8 @@ tabla([
     ['Capacidad de la parrilla de enero', 'Unos 80 estudiantes entre Beginner y Dreamer (104 si todos fueran Beginner; 64 si todos fueran Dreamer). Techo físico: 5 salones a la vez'],
     ['Hora cátedra', '$18.000 desde el 12/01/2027 (antes $17.000). $20.000 en cada mes en que el docente cumpla: cero llegadas tarde (registro de la auxiliar), reportes y asistencia entregados el mismo día, y promedio de 8 o más estudiantes por sesión abierta. Un docente completo, a 40 h/semana, recibe unos $3.100.000 al mes a $18.000'],
     ['Paso a planta', 'Cuando un docente complete dos meses seguidos con 100 horas abiertas o más'],
-    ['Heiiuer', 'No se vende en enero. Se abre cuando la parrilla tenga 3 sesiones por nivel al día (tercer docente). Hasta entonces se anuncia como próxima apertura, sin precio publicado'],
+    ['Heiiuer', 'Se vende desde el 12/01: usa 3 de las 4 franjas diarias de su banda. Si una banda se llena, se abre una segunda sesión en la misma franja con otro docente'],
+    ['Nivel y contenido', 'El nivel se asigna al ingreso con prueba de ubicación (A1 si empieza de cero); todas las sesiones del estudiante cuentan para ese nivel. El docente líder entrega antes del 12/01 el mapa escenario → módulos del libro por nivel, para cada banda: sin ese mapa no hay cómo certificar que culminó el programa'],
 ], [4.2, 13.6], primera_col_bold=True)
 
 h('Comisiones de venta (anexo para el abogado)', size=10.5, before=4)
@@ -282,7 +284,8 @@ tabla([
     ['Gerencia + abogado', 'Consulta escrita a la Secretaría de Educación: escenarios dentro del plan de estudios registrado y jornada. (A1/A2 bajo 160 h es de baja prioridad: la propia Secretaría los registró así)', '____ /12'],
     ['Administración', 'Reportar al SIET los costos 2025-2026 y los precios de la suscripción; corregir la dirección de la sede (Res. 2253 vs SIET)', 'antes del 12/01/2027'],
     ['Comercial', 'Corregir en las dos propuestas B2B que citan "Resolución 1581-1131" (es la Res. 2253 de 2025). Todo material nuevo del programa usa solo las frases de la sección 5 y lleva el pie ETDH', 'antes de publicar'],
-    ['Académico', 'Mapa de escenarios por nivel sobre el libro oficial; examen Heiiu por nivel; conteo semanal de horas y días por estudiante', 'antes del 12/01/2027'],
+    ['Docente líder', 'Mapa escenario → módulos del libro por nivel para las dos bandas; rol o franja de arranque para el A1 que empieza de cero; prueba de ubicación', 'antes del 12/01/2027'],
+    ['Académico', 'Examen Heiiu por nivel con su rúbrica; conteo semanal de sesiones y horas por estudiante', 'antes del 12/01/2027'],
 ], [3.0, 11.3, 3.5])
 
 d.save(OUT); print('OK', OUT)

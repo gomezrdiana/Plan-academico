@@ -46,7 +46,7 @@ for r, v in zip((6, 7, 8), (329000, 479000, 699000)):
     ws[f'I{r}'] = v; ws[f'J{r}'] = f'=I{r}*1.45'; ws[f'K{r}'] = f'=I{r}*10'
     for col in 'IJK':
         ws[f'{col}{r}'].number_format = '"$"#,##0'; ws[f'{col}{r}'].border = copy(ws[f'H{r}'].border)
-ws['A9'] = 'Decisión 3/12/2026: los precios de lanzamiento aplican a contratos firmados hasta el 11/01/2027 y se conservan los 12 meses; desde el 12/01 rigen los de las columnas I-K. El Heiiuer no se vende en enero (próxima apertura). Próxima revisión de precios: octubre de 2027.'
+ws['A9'] = 'Decisión 3/12/2026: los precios de lanzamiento aplican a contratos firmados hasta el 11/01/2027 y se conservan los 12 meses; desde el 12/01 rigen los de las columnas I-K. Sesiones por bandas (Básica A1-A2, Avanzada B1-B2): los tres planes se venden desde el 12/01. Próxima revisión de precios: octubre de 2027.'
 ws['A9'].font = Font(italic=True, color='777777')
 
 # ---------------- Proyeccion_P_y_L ----------------

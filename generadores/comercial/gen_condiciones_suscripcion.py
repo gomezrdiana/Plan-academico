@@ -87,19 +87,19 @@ D.h('1. Qué es el programa')
 D.t('Es un programa presencial de inglés con contrato a 12 meses, en el que usted reserva cada semana sus sesiones de práctica de 2 horas. '
     'El contenido corresponde a los programas de inglés Nivel A1, A2, B1 y B2 registrados ante la Secretaría de Educación de Bucaramanga (Res. 2253 de 2025). '
     'Cada sesión se desarrolla como una situación real simulada (una entrevista, un hotel, una reunión de trabajo) en la que se practica el contenido del nivel. '
-    'Las clases se dictan en la sede, de lunes a viernes, de 8:00 a. m. a 12:00 m. y de 2:00 p. m. a 6:00 p. m. Inicio de clases: 12 de enero de 2027.')
+    'Las sesiones se organizan en dos bandas: Básica (niveles A1 y A2) y Avanzada (niveles B1 y B2). El escenario de la semana es el mismo para la banda y cada estudiante trabaja el contenido de su nivel con su libro. '
+    'Su nivel se asigna al ingreso con una prueba de ubicación. Las clases se dictan en la sede, de lunes a viernes, de 8:00 a. m. a 12:00 m. y de 2:00 p. m. a 6:00 p. m. Inicio de clases: 12 de enero de 2027.')
 
 D.h('2. Los planes')
 D.tabla([
-    ['', 'Beginner', 'Dreamer'],
-    ['Sesiones de 2 horas por semana', 'hasta 6', 'hasta 10'],
-    ['Máximo de sesiones por día', '2', '2'],
-    ['Horas de clase al mes', 'hasta 48', 'hasta 80'],
-    ['Mínimo de asistencia por semana', '4 sesiones', '8 sesiones'],
-    ['Examen de nivel incluido (ver punto 5)', 'Ninguno', 'El examen del nivel A2'],
-    ['Diplomas de asistencia por cada 160 horas', 'hasta 3 en el año', 'hasta 5 en el año'],
-], [6.6, 5.3, 5.3], bold_first_col=True)
-D.t('El plan Heiiuer (hasta 15 sesiones por semana y tutoría personal) es una próxima apertura y no está disponible para matrícula en este momento.', size=9, color=GRIS)
+    ['', 'Beginner', 'Dreamer', 'Heiiuer'],
+    ['Sesiones de 2 horas por semana', 'hasta 6', 'hasta 10', 'hasta 15'],
+    ['Máximo de sesiones por día', '2', '2', '3'],
+    ['Horas de clase al mes', 'hasta 48', 'hasta 80', 'hasta 120, más 4 horas de tutoría personal'],
+    ['Mínimo de asistencia por semana', '4 sesiones', '8 sesiones', '10 sesiones'],
+    ['Examen de nivel incluido (ver punto 5)', 'Ninguno', 'El examen del nivel A2', 'El examen del nivel B2'],
+    ['Diplomas de asistencia por cada 160 horas', 'hasta 3 en el año', 'hasta 5 en el año', 'hasta 9 en el año'],
+], [5.4, 3.6, 3.8, 4.4], bold_first_col=True)
 
 D.h('3. Precios: usted elige entre dos tarifas')
 D.t('La tarifa con contrato a 12 meses es una tarifa preferencial. La tarifa sin permanencia le permite retirarse en cualquier momento sin liquidación. Las dos se ofrecen por igual.', after=3)
@@ -108,12 +108,14 @@ D.tabla([
     ['Plan', 'Contrato a 12 meses (mensual)', 'Sin permanencia (mensual)', 'Pago anual de contado (paga 10 meses, recibe 12)'],
     ['Beginner', '$299.000', '$433.550', '$2.990.000'],
     ['Dreamer', '$439.000', '$636.550', '$4.390.000'],
+    ['Heiiuer', '$649.000', '$941.050', '$6.490.000'],
 ], [2.6, 4.6, 4.6, 5.4], bold_first_col=True)
 D.t('Para contratos firmados desde el 12 de enero de 2027:', bold=True, after=1)
 D.tabla([
     ['Plan', 'Contrato a 12 meses (mensual)', 'Sin permanencia (mensual)', 'Pago anual de contado (paga 10 meses, recibe 12)'],
     ['Beginner', '$329.000', '$477.050', '$3.290.000'],
     ['Dreamer', '$479.000', '$694.550', '$4.790.000'],
+    ['Heiiuer', '$699.000', '$1.013.550', '$6.990.000'],
 ], [2.6, 4.6, 4.6, 5.4], bold_first_col=True)
 D.t('Los valores no incluyen los libros (punto 6) ni los exámenes de nivel que no estén incluidos en su plan (punto 5). Se aceptan transferencia, tarjeta débito y crédito sin recargo, y crédito educativo con las entidades aliadas.', size=9, color=GRIS)
 
@@ -122,7 +124,7 @@ D.n(1, 'El contrato comprende doce periodos mensuales con servicio. Cada periodo
 D.n(2, 'Usted reserva sus sesiones de la semana siguiente hasta el viernes anterior, dentro del tope de su plan y según la parrilla publicada. Puede cambiar una reserva hasta 24 horas antes de la sesión. La sesión reservada y no asistida cuenta como sesión usada y como inasistencia.')
 D.n(3, 'Las sesiones no usadas en la semana o en el mes no se acumulan. Si la academia no puede ofrecer una sesión reservada (por ejemplo, porque se cierra una sesión con menos de 4 participantes), usted es reubicado sin costo en otra sesión del mismo nivel y esa sesión se repone.')
 D.n(4, 'Cada sesión admite hasta 16 participantes.')
-D.n(5, 'Mínimo de asistencia: el plan tiene un mínimo de sesiones por semana (punto 2). No cumplirlo no genera ningún cobro. En el plan Dreamer, el mes en que no se cumple el mínimo no suma horas para el examen de nivel incluido. Usted puede ver su conteo semanal de sesiones y horas.')
+D.n(5, 'Mínimo de asistencia: el plan tiene un mínimo de sesiones por semana (punto 2). No cumplirlo no genera ningún cobro. En los planes Dreamer y Heiiuer, el mes en que no se cumple el mínimo no suma horas para el examen de nivel incluido. Usted puede ver su conteo semanal de sesiones y horas.')
 D.n(6, 'Cierre de fin de año: la academia cierra del 18 de diciembre hasta el inicio de clases de enero, según el calendario publicado. Durante el cierre no se prestan clases, no se causan cuotas y el periodo en curso se extiende por el número de días del cierre. Los días festivos no hay clase; usted reserva otro día de esa misma semana dentro de su tope. Semana Santa y mitad de año la academia opera con normalidad.')
 D.n(7, 'Cambio de plan: puede subir de plan en cualquier momento, pagando la diferencia desde ese periodo y conservando su fecha de inicio. Puede bajar de plan al cumplir los 12 meses.')
 D.n(8, 'Al vencer los 12 meses, el contrato continúa mes a mes al mismo valor, sin costo adicional, y usted puede cancelarlo en cualquier momento por el mismo canal por el que contrató.')
@@ -133,7 +135,7 @@ D.tabla([
     ['', 'Certificado Heiiu por nivel', 'Diploma de asistencia', 'Examen de nivel'],
     ['Qué es', 'Certificado de conocimientos académicos en el área de inglés del nivel cursado (A1, A2, B1 o B2), programa registrado mediante Res. 2253 de 2025', 'Reconocimiento interno de asistencia por cada 160 horas de práctica cumplidas', 'Examen escrito y oral del nivel, aplicado por un evaluador distinto al docente de sus sesiones. Decide la obtención del certificado'],
     ['Cómo se obtiene', 'Cursando las horas del nivel con asistencia mínima del 80% y aprobando el examen de nivel', 'Sumando 160 horas asistidas', 'Se puede presentar al completar las horas del nivel correspondiente, sin que sea obligatorio haber presentado los niveles anteriores'],
-    ['Costo', 'Sin costo', 'Sin costo', 'Incluido en el plan Dreamer el examen del nivel A2, si completa 200 horas asistidas y cursa el nivel en máximo 6 meses desde el inicio. En los demás casos: A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000'],
+    ['Costo', 'Sin costo', 'Sin costo', 'Incluido en el plan Dreamer el examen del nivel A2 (200 horas asistidas y nivel cursado en máximo 6 meses desde el inicio) y en el plan Heiiuer el examen del nivel B2 (575 horas asistidas en máximo 12 meses). En los demás casos: A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000'],
 ], [2.4, 5.2, 4.2, 5.4], bold_first_col=True, size=9)
 D.t('El resultado del examen depende del desempeño del estudiante. Quien no lo presente en la fecha programada puede solicitar supletorio ($110.000); quien no lo apruebe puede acogerse a la política de recuperación vigente. '
     'El diploma de asistencia es un reconocimiento interno: no es un certificado de aptitud ocupacional ni acredita nivel de inglés. La academia no certifica niveles del Marco Común Europeo; sus programas están referenciados a él.', size=9, color=GRIS)

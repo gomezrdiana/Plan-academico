@@ -33,9 +33,10 @@ r = p.add_run('Decisiones de gerencia del 3 y 4 de diciembre de 2026 · Document
 SECCIONES = [
     ('LOS PLANES', [
         ('Qué se vende', 'Acceso por 12 meses a sesiones presenciales de 2 horas, reservadas cada semana. Contenido: los 4 programas registrados (A1, A2, B1, B2). Los escenarios son la forma de dar la clase.'),
+        ('Bandas', 'Las sesiones son por banda, no por nivel: Básica (A1 y A2) y Avanzada (B1 y B2). El escenario de la semana es el mismo para la banda; cada estudiante trabaja el contenido de su nivel con su libro. El nivel se asigna con prueba de ubicación y todas sus sesiones cuentan para ese nivel.'),
         ('Beginner', '$299.000 al mes · hasta 6 sesiones por semana, máximo 2 por día (48 h al mes) · mínimo 4 sesiones por semana · sin examen incluido · hasta 3 diplomas al año'),
         ('Dreamer', '$439.000 al mes · hasta 10 sesiones por semana, máximo 2 por día (80 h) · mínimo 8 por semana · incluye el examen de A2 · hasta 5 diplomas'),
-        ('Heiiuer', '$649.000 al mes · hasta 15 sesiones, máximo 3 por día (120 h + 4 h de tutoría) · mínimo 10 por semana · incluye el examen de B2 · hasta 9 diplomas. NO se vende en enero: próxima apertura, sin precio publicado'),
+        ('Heiiuer', '$649.000 al mes · hasta 15 sesiones, máximo 3 por día (120 h + 4 h de tutoría) · mínimo 10 por semana · incluye el examen de B2 · hasta 9 diplomas. Se vende desde el 12 de enero: cada banda tiene 4 sesiones al día'),
         ('Horario y sede', 'Lunes a viernes, 8 a 12 y 2 a 6, en la sede. Hasta 16 estudiantes por sesión. Sin sábados en enero.'),
         ('Precio de lanzamiento', 'Quien firma hasta el 11 de enero de 2027 paga $299.000 / $439.000 y conserva el precio 12 meses. Desde el 12 de enero: $329.000 / $479.000 / $699.000.'),
         ('Sin permanencia', '+45% sobre la tarifa mensual ($433.550 / $636.550; desde el 12/01 $477.050 / $694.550). Se ofrece con el mismo tamaño que la otra y se vende de verdad.'),
@@ -68,7 +69,8 @@ SECCIONES = [
         ('Contrato', 'Contrato propio de 26 cláusulas (borrador para el abogado). El de 34 cláusulas queda para el programa de niveles. Intransferible; menores firman con representante legal.'),
     ]),
     ('OPERACIÓN DE ENERO', [
-        ('Qué se abre', 'Solo Beginner y Dreamer. Parrilla de dos docentes: uno A1/A2 (8-10, 10-12, 2-4, 4-6) y otro B1/B2 igual.'),
+        ('Qué se abre', 'Los tres planes. Parrilla de dos docentes: uno con la banda Básica (A1 y A2) en 4 franjas (8-10, 10-12, 2-4, 4-6) y otro con la banda Avanzada (B1 y B2) en las mismas 4 franjas.'),
+        ('Mapa de contenidos', 'El docente líder entrega antes del 12 de enero el mapa escenario → módulos del libro por nivel, para cada banda. Es lo que sostiene el certificado. Pendiente suyo: rol o franja de arranque para el A1 que empieza de cero.'),
         ('Docentes', 'Hora cátedra por prestación de servicios: $18.000 desde el 12 de enero (antes $17.000). $20.000 el mes en que cumpla las tres: cero llegadas tarde, reportes y asistencia el mismo día, promedio de 8 o más por sesión. Pasa a planta con dos meses seguidos de 100 horas abiertas.'),
         ('Quién aplica el examen', 'La auxiliar administrativa por ahora; después se evalúa pagarlo por hora cátedra.'),
         ('Herramienta', 'Reservas, asistencia y conteo con una herramienta nueva, lista el 12 de enero. Respaldo: formulario y hoja de la auxiliar.'),
@@ -81,7 +83,7 @@ SECCIONES = [
     ]),
     ('NÚMEROS Y META', [
         ('Fijos de enero', '$20,2 M al mes (arriendo corriente $7,0 M, auxiliar y seguridad social $4,4 M, pauta $3,0 M, contador y plataformas $2,8 M, anualidades y comunicaciones $1,2 M, con el 10% de enero). El sueldo de gerencia no se paga. Falta el básico de la asesora.'),
-        ('Equilibrio', '79 estudiantes entre Beginner y Dreamer, con comisiones incluidas.'),
+        ('Equilibrio', '79 estudiantes con mezcla Beginner y Dreamer, comisiones incluidas. Cada Heiiuer vendido lo baja.'),
         ('Meta', '60 matrículas pagadas para el 12 de enero. Mínimo para abrir el 12: 30 pagadas al 11 de enero; si no, se abre el 18 con lo que haya y se sigue vendiendo.'),
         ('El 18 de diciembre', 'Ya no es fecha de cierre de la empresa. "No se va a cerrar; debemos ser capaces de vender esto, de contado o a cuotas."'),
         ('La noche', 'El programa de niveles nocturno paga la mora de arriendo (unos $15 M al mes hasta abril), no los fijos de la suscripción.'),
