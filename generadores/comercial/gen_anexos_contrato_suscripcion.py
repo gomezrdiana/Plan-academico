@@ -111,7 +111,7 @@ D.tabla([
     ['Noviembre', 'Lunes 1 (Todos los Santos) · Lunes 15 (Independencia de Cartagena)'],
     ['Diciembre', 'Miércoles 8 (Inmaculada Concepción)'],
 ], [3.0, 14.4], bold_first=True)
-D.t('El 1 de mayo, el 7 de agosto y el 25 de diciembre de 2027 caen en sábado y no afectan las sesiones. Semana de 5 festivos consecutivos no hay; la semana con más festivos es la del 22 al 26 de marzo (3 días sin sesión).', size=9, color=GRIS)
+D.t('El 1 de mayo, el 7 de agosto y el 25 de diciembre de 2027 caen en sábado y no afectan las sesiones. La semana con más días sin sesión es la del 22 al 26 de marzo (3 festivos).', size=9, color=GRIS)
 
 D.h('3. Cómo se cuenta un contrato que empieza el 12 de enero de 2027')
 D.tabla([
