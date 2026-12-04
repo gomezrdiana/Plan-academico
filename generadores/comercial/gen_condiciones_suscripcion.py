@@ -1,0 +1,209 @@
+# -*- coding: utf-8 -*-
+"""Documento de condiciones del programa por suscripcion (4/12/2026).
+
+Dos salidas en recursos/comercial/productos/PROGRAMA SUBSCRIPCION/:
+ 1. CONDICIONES_SUSCRIPCION_HOJA_ESTUDIANTE_v1.docx  -> la hoja que lee y firma el estudiante (externa; usted;
+    las dos tarifas con el mismo tamano; casilla de eleccion; pie ETDH). Sin corchetes: rayas ____.
+ 2. CONDICIONES_SUSCRIPCION_NOTAS_ABOGADO_v1.docx    -> texto base y puntos a validar para el contrato propio (interno).
+Fuente: DECISIONES_GERENCIA_2026-12-03.md (32 decisiones). PDF con Word.
+"""
+from docx import Document
+from docx.shared import Pt, RGBColor, Cm
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml.ns import qn
+from docx.oxml import OxmlElement
+
+NAR = RGBColor(0xE5, 0x4C, 0x09); GRIS = RGBColor(0x77, 0x77, 0x77); CREMA = 'FFF8E7'
+BASE = r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos\PROGRAMA SUBSCRIPCION'
+PIE_ETDH = ('Global Teacher S.A.S. – Heiiu English Academy. Institución de educación para el trabajo y el desarrollo humano. '
+            'Licencia de funcionamiento Res. 1683 de 2012. Programas de inglés Nivel A1, A2, B1 y B2 registrados mediante Res. 2253 del 26/08/2025 '
+            'de la Secretaría de Educación de Bucaramanga. Certificado de conocimientos académicos en el área de inglés por nivel. '
+            'Institución sujeta a inspección y vigilancia de la Secretaría de Educación de Bucaramanga. '
+            'Carrera 27 # 48-49, segundo piso, Bucaramanga · 317 717 3641 · heiiu.com')
+
+
+def shd(cell, color):
+    tcPr = cell._tc.get_or_add_tcPr(); el = OxmlElement('w:shd')
+    el.set(qn('w:val'), 'clear'); el.set(qn('w:color'), 'auto'); el.set(qn('w:fill'), color); tcPr.append(el)
+
+
+class Doc:
+    def __init__(self, size=10):
+        self.d = Document()
+        for s in self.d.sections:
+            s.top_margin = Cm(1.3); s.bottom_margin = Cm(1.1); s.left_margin = Cm(1.8); s.right_margin = Cm(1.8)
+        self.d.styles['Normal'].font.name = 'Calibri'; self.d.styles['Normal'].font.size = Pt(size)
+        self.size = size
+
+    def h(self, txt, size=12, before=7):
+        p = self.d.add_paragraph(); p.paragraph_format.space_before = Pt(before); p.paragraph_format.space_after = Pt(2)
+        r = p.add_run(txt); r.bold = True; r.font.size = Pt(size); r.font.color.rgb = NAR
+
+    def t(self, txt, bold=False, after=3, size=None, color=None, center=False):
+        p = self.d.add_paragraph(); p.paragraph_format.space_after = Pt(after)
+        if center: p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        r = p.add_run(txt); r.bold = bold; r.font.size = Pt(size or self.size)
+        if color: r.font.color.rgb = color
+        return p
+
+    def n(self, num, txt, after=2):
+        p = self.d.add_paragraph(); p.paragraph_format.space_after = Pt(after); p.paragraph_format.left_indent = Cm(0.6)
+        p.paragraph_format.first_line_indent = Cm(-0.6)
+        r = p.add_run(f'{num}. '); r.bold = True; r.font.size = Pt(self.size)
+        r = p.add_run(txt); r.font.size = Pt(self.size)
+
+    def tabla(self, filas, anchos, size=None, bold_first_col=False, header=True):
+        tb = self.d.add_table(rows=len(filas), cols=len(filas[0])); tb.style = 'Table Grid'
+        for i, fila in enumerate(filas):
+            for j, txt in enumerate(fila):
+                c = tb.rows[i].cells[j]; c.width = Cm(anchos[j]); p = c.paragraphs[0]; p.paragraph_format.space_after = Pt(0)
+                r = p.add_run(txt); r.font.size = Pt(size or self.size - 0.5)
+                if header and i == 0: r.bold = True; shd(c, CREMA)
+                elif j == 0 and bold_first_col: r.bold = True
+        self.d.add_paragraph().paragraph_format.space_after = Pt(1)
+        return tb
+
+    def caja(self, titulo, lineas, size=None):
+        tb = self.d.add_table(rows=1, cols=1); tb.style = 'Table Grid'
+        c = tb.rows[0].cells[0]; shd(c, CREMA)
+        p = c.paragraphs[0]; r = p.add_run(titulo); r.bold = True; r.font.size = Pt(size or self.size)
+        for x in lineas:
+            pp = c.add_paragraph(); pp.paragraph_format.space_after = Pt(0); rr = pp.add_run(x); rr.font.size = Pt(size or self.size)
+        self.d.add_paragraph().paragraph_format.space_after = Pt(1)
+
+
+# =====================================================================
+# 1. HOJA DEL ESTUDIANTE
+# =====================================================================
+D = Doc(9.5); d = D.d
+for _s in d.sections:
+    _s.top_margin = Cm(1.0); _s.bottom_margin = Cm(0.9); _s.left_margin = Cm(1.6); _s.right_margin = Cm(1.6)
+D.t('heiiu', bold=True, size=18, color=NAR, center=True, after=0)
+D.t('· english academy ·', size=9, color=GRIS, center=True, after=4)
+D.t('CONDICIONES DEL PROGRAMA DE INGLÉS POR SUSCRIPCIÓN', bold=True, size=13, color=NAR, center=True, after=0)
+D.t('Versión 1 · vigente desde el 4 de diciembre de 2026 · Este documento resume las condiciones del programa y hace parte del contrato de suscripción. Léalo completo antes de firmar.', size=9, color=GRIS, center=True, after=6)
+
+D.h('1. Qué es el programa')
+D.t('Es un programa presencial de inglés con contrato a 12 meses, en el que usted reserva cada semana sus sesiones de práctica de 2 horas. '
+    'El contenido corresponde a los programas de inglés Nivel A1, A2, B1 y B2 registrados ante la Secretaría de Educación de Bucaramanga (Res. 2253 de 2025). '
+    'Cada sesión se desarrolla como una situación real simulada (una entrevista, un hotel, una reunión de trabajo) en la que se practica el contenido del nivel. '
+    'Las clases se dictan en la sede, de lunes a viernes, de 8:00 a. m. a 12:00 m. y de 2:00 p. m. a 6:00 p. m. Inicio de clases: 12 de enero de 2027.')
+
+D.h('2. Los planes')
+D.tabla([
+    ['', 'Beginner', 'Dreamer'],
+    ['Sesiones de 2 horas por semana', 'hasta 6', 'hasta 10'],
+    ['Máximo de sesiones por día', '2', '2'],
+    ['Horas de clase al mes', 'hasta 48', 'hasta 80'],
+    ['Mínimo de asistencia por semana', '4 sesiones', '8 sesiones'],
+    ['Examen de nivel incluido (ver punto 5)', 'Ninguno', 'El examen del nivel A2'],
+    ['Diplomas de asistencia por cada 160 horas', 'hasta 3 en el año', 'hasta 5 en el año'],
+], [6.6, 5.3, 5.3], bold_first_col=True)
+D.t('El plan Heiiuer (hasta 15 sesiones por semana y tutoría personal) es una próxima apertura y no está disponible para matrícula en este momento.', size=9, color=GRIS)
+
+D.h('3. Precios: usted elige entre dos tarifas')
+D.t('La tarifa con contrato a 12 meses es una tarifa preferencial. La tarifa sin permanencia le permite retirarse en cualquier momento sin liquidación. Las dos se ofrecen por igual.', after=3)
+D.t('Para contratos firmados hasta el 11 de enero de 2027 (precio de lanzamiento, que se conserva durante los 12 meses):', bold=True, after=1)
+D.tabla([
+    ['Plan', 'Contrato a 12 meses (mensual)', 'Sin permanencia (mensual)', 'Pago anual de contado (paga 10 meses, recibe 12)'],
+    ['Beginner', '$299.000', '$433.550', '$2.990.000'],
+    ['Dreamer', '$439.000', '$636.550', '$4.390.000'],
+], [2.6, 4.6, 4.6, 5.4], bold_first_col=True)
+D.t('Para contratos firmados desde el 12 de enero de 2027:', bold=True, after=1)
+D.tabla([
+    ['Plan', 'Contrato a 12 meses (mensual)', 'Sin permanencia (mensual)', 'Pago anual de contado (paga 10 meses, recibe 12)'],
+    ['Beginner', '$329.000', '$477.050', '$3.290.000'],
+    ['Dreamer', '$479.000', '$694.550', '$4.790.000'],
+], [2.6, 4.6, 4.6, 5.4], bold_first_col=True)
+D.t('Los valores no incluyen los libros (punto 6) ni los exámenes de nivel que no estén incluidos en su plan (punto 5). Se aceptan transferencia, tarjeta débito y crédito sin recargo, y crédito educativo con las entidades aliadas.', size=9, color=GRIS)
+
+D.h('4. Cómo funciona mes a mes')
+D.n(1, 'El contrato comprende doce periodos mensuales con servicio. Cada periodo se paga por adelantado, al inicio del periodo. Sin el pago del periodo no es posible reservar sesiones.')
+D.n(2, 'Usted reserva sus sesiones de la semana siguiente hasta el viernes anterior, dentro del tope de su plan y según la parrilla publicada. Puede cambiar una reserva hasta 24 horas antes de la sesión. La sesión reservada y no asistida cuenta como sesión usada y como inasistencia.')
+D.n(3, 'Las sesiones no usadas en la semana o en el mes no se acumulan. Si la academia no puede ofrecer una sesión reservada (por ejemplo, porque se cierra una sesión con menos de 4 participantes), usted es reubicado sin costo en otra sesión del mismo nivel y esa sesión se repone.')
+D.n(4, 'Cada sesión admite hasta 16 participantes.')
+D.n(5, 'Mínimo de asistencia: el plan tiene un mínimo de sesiones por semana (punto 2). No cumplirlo no genera ningún cobro. En el plan Dreamer, el mes en que no se cumple el mínimo no suma horas para el examen de nivel incluido. Usted puede ver su conteo semanal de sesiones y horas.')
+D.n(6, 'Cierre de fin de año: la academia cierra del 18 de diciembre hasta el inicio de clases de enero, según el calendario publicado. Durante el cierre no se prestan clases, no se causan cuotas y el periodo en curso se extiende por el número de días del cierre. Los días festivos no hay clase; usted reserva otro día de esa misma semana dentro de su tope. Semana Santa y mitad de año la academia opera con normalidad.')
+D.n(7, 'Cambio de plan: puede subir de plan en cualquier momento, pagando la diferencia desde ese periodo y conservando su fecha de inicio. Puede bajar de plan al cumplir los 12 meses.')
+D.n(8, 'Al vencer los 12 meses, el contrato continúa mes a mes al mismo valor, sin costo adicional, y usted puede cancelarlo en cualquier momento por el mismo canal por el que contrató.')
+D.n(9, 'El contrato es personal e intransferible. Si el estudiante es menor de edad, firma su representante legal.')
+
+D.h('5. Certificados, diplomas y exámenes de nivel')
+D.tabla([
+    ['', 'Certificado Heiiu por nivel', 'Diploma de asistencia', 'Examen de nivel'],
+    ['Qué es', 'Certificado de conocimientos académicos en el área de inglés del nivel cursado (A1, A2, B1 o B2), programa registrado mediante Res. 2253 de 2025', 'Reconocimiento interno de asistencia por cada 160 horas de práctica cumplidas', 'Examen escrito y oral del nivel, aplicado por un evaluador distinto al docente de sus sesiones. Decide la obtención del certificado'],
+    ['Cómo se obtiene', 'Cursando las horas del nivel con asistencia mínima del 80% y aprobando el examen de nivel', 'Sumando 160 horas asistidas', 'Se puede presentar al completar las horas del nivel correspondiente, sin que sea obligatorio haber presentado los niveles anteriores'],
+    ['Costo', 'Sin costo', 'Sin costo', 'Incluido en el plan Dreamer el examen del nivel A2, si completa 200 horas asistidas y cursa el nivel en máximo 6 meses desde el inicio. En los demás casos: A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000'],
+], [2.4, 5.2, 4.2, 5.4], bold_first_col=True, size=9)
+D.t('El resultado del examen depende del desempeño del estudiante. Quien no lo presente en la fecha programada puede solicitar supletorio ($110.000); quien no lo apruebe puede acogerse a la política de recuperación vigente. '
+    'El diploma de asistencia es un reconocimiento interno: no es un certificado de aptitud ocupacional ni acredita nivel de inglés. La academia no certifica niveles del Marco Común Europeo; sus programas están referenciados a él.', size=9, color=GRIS)
+
+D.h('6. Libros')
+D.t('El libro de cada nivel se adquiere al iniciar el nivel, al precio vigente informado en la sede. Existe la opción de adquirir los libros de los cuatro niveles juntos a un mejor valor.')
+
+D.h('7. Retiro, retracto y permanencia')
+D.n(1, 'Retracto: si contrató a distancia o con financiación, puede retractarse dentro de los 5 días hábiles siguientes a la firma, y la academia devuelve lo pagado en un plazo máximo de 15 días.')
+D.n(2, 'Contrato a 12 meses: si se retira antes de cumplirlos, se liquida únicamente el valor del beneficio recibido por la tarifa preferencial en los meses cursados, según la fórmula del contrato. Nunca se cobran las cuotas que faltan.')
+D.n(3, 'Sin permanencia: puede retirarse en cualquier momento avisando por escrito; no hay liquidación.')
+D.n(4, 'Pago anual: en caso de retiro, los meses cursados se liquidan a la tarifa sin permanencia y se devuelve el saldo.')
+D.n(5, 'Toda solicitud se presenta por escrito al correo de Experiencia al Cliente y se responde en un plazo máximo de 15 días hábiles.')
+
+D.h('8. Su elección (marque una opción)')
+D.tabla([
+    ['☐  Contrato a 12 meses', 'Plan: ____________   Valor mensual: $______________'],
+    ['☐  Sin permanencia', 'Plan: ____________   Valor mensual: $______________'],
+    ['☐  Pago anual de contado', 'Plan: ____________   Valor total: $______________'],
+], [5.0, 12.2], header=False)
+D.t('Declaro que recibí y leí estas condiciones, que se me presentaron las dos tarifas (con y sin permanencia) con las mismas condiciones de visibilidad y que elegí libremente la opción marcada.', after=6)
+D.t('Estudiante: _______________________________   C.C. ____________________   Fecha: ____ / ____ / ________', after=4)
+D.t('Representante legal (si aplica): _______________________________   C.C. ____________________', after=4)
+D.t('Por la academia: _______________________________', after=6)
+D.t(PIE_ETDH, size=7.5, color=GRIS, center=True)
+d.save(BASE + r'\CONDICIONES_SUSCRIPCION_HOJA_ESTUDIANTE_v1.docx'); print('OK hoja estudiante')
+
+# =====================================================================
+# 2. NOTAS PARA EL ABOGADO
+# =====================================================================
+D = Doc(10); d = D.d
+D.t('CONDICIONES DEL PROGRAMA POR SUSCRIPCIÓN — TEXTO BASE Y PUNTOS A VALIDAR PARA EL CONTRATO', bold=True, size=13, color=NAR, center=True, after=0)
+D.t('Documento interno para el abogado · 4 de diciembre de 2026 · Acompaña a CONDICIONES_SUSCRIPCION_HOJA_ESTUDIANTE_v1. '
+    'Se necesita un contrato propio para este programa; el contrato de matrícula de 34 cláusulas sigue para el programa de niveles.', size=9, color=GRIS, center=True, after=6)
+
+D.h('1. Lo que ya decidió gerencia y debe quedar en el contrato (no se negocia con el estudiante)')
+D.tabla([
+    ['Tema', 'Decisión', 'Lo que el abogado valida o redacta'],
+    ['Objeto', 'Suscripción a 12 periodos mensuales con servicio para los programas registrados A1-B2 (Res. 2253 de 2025); sesiones de 2 h reservadas semanalmente según parrilla publicada; hasta 16 por sesión.', 'Redacción del objeto sin prometer nivel, resultado ni fecha de certificación.'],
+    ['Permanencia', 'Contrato a 12 meses con tarifa preferencial o alternativa sin permanencia al +45%. En retiro anticipado solo se cobra el beneficio recibido; nunca cuotas faltantes.', 'Fórmula de liquidación (Ley 1480 art. 41). Lectura recomendada en la revisión SIC: descuento mensual × meses cursados × (meses faltantes ÷ 12). Formato de elección con ambas tarifas a la vista.'],
+    ['Pagaré', 'Solo por lo exigible (cuotas vencidas y liquidación), con carta de instrucciones y copia al estudiante. Nunca en blanco por 12 meses.', 'Texto del pagaré y carta de instrucciones.'],
+    ['Retracto', '5 días hábiles en compra a distancia o financiada; devolución en 15 días.', 'Cláusula y aviso en el mensaje de venta (Ley 1480 art. 47; Ley 2439 de 2024).'],
+    ['Pago anual', 'Paga 10 meses, recibe 12. Retiro: meses cursados a tarifa sin permanencia, se devuelve el resto.', 'Cláusula de liquidación del anual; tratamiento como ingreso diferido lo define el contador.'],
+    ['Cobro y reservas', 'Periodo pagado por adelantado; sin pago no hay reserva. Reserva hasta el viernes anterior; cambio hasta 24 h antes; no-show cuenta como sesión usada e inasistencia.', 'Que el bloqueo de reservas por no pago no se lea como sanción; es condición de acceso al servicio.'],
+    ['Sesiones no ofrecidas', 'Sesión con menos de 4 reservas se cierra con aviso; reubicación sin costo y reposición.', 'Cláusula de reposición: evitar un pasivo abierto (plazo para usar la reposición).'],
+    ['Cierre y festivos', 'Cierre solo diciembre (18/12 a inicio de enero): no se cobra, el periodo se extiende. Festivos: sin clase, reserva otro día de la semana, sin extensión.', 'Calendario anual como anexo del contrato.'],
+    ['Prórroga', 'Al vencer los 12 meses, mes a mes sin costo adicional; cancelación por el mismo canal.', 'Ley 1480 art. 43 num. 14 (renovación automática).'],
+    ['Cambio de plan', 'Subir en cualquier momento pagando la diferencia; bajar al cumplir 12 meses.', 'Redacción.'],
+    ['Certificados y exámenes', 'Certificado de conocimientos académicos por nivel (80% asistencia + examen aprobado), sin costo. Examen de nivel propio de Heiiu aplicado por evaluador distinto al docente; incluido A2 en Dreamer (200 h, 6 meses) y B2 en Heiiuer (575 h, 12 meses); en los demás casos A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000. Diploma interno de 160 h sin costo.', 'Que el contrato no use "externo", "homologación", "suficiencia" ni "MCER certificado". Reporte de estos valores al SIET como costos de certificación antes del 12/01/2027.'],
+    ['Sin garantía', 'La suscripción no tiene garantía de aprendizaje.', 'Que ningún texto del contrato ni del anexo de garantía del programa de niveles se aplique por remisión.'],
+    ['Libros', 'Aparte, al precio vigente; opción de paquete.', 'Otros cobros al SIET.'],
+    ['Menores', 'Firma el representante legal.', 'Cláusula.'],
+    ['Datos personales', 'Reservas, asistencia y conteos son datos personales.', 'Autorización de tratamiento y finalidades (reservas, certificación, cobranza).'],
+    ['PQR y cobranza', 'Respuesta en 15 días hábiles; cobranza conforme a la Ley 2300 de 2023.', 'Cláusulas.'],
+    ['Migración desde el programa de niveles', 'Lo pagado y no cursado se abona a mensualidades; lo pendiente se paga primero; el contrato anterior se cierra a paz y salvo con el certificado del nivel aprobado.', 'Otrosí o acta de terminación del contrato anterior + contrato nuevo.'],
+], [3.0, 7.6, 6.6], size=8.5, bold_first_col=True)
+
+D.h('2. Puntos abiertos que el abogado debe resolver antes de la primera firma')
+for x in [
+    'Fórmula de permanencia definitiva y texto del formato de elección (las dos tarifas con igual visibilidad; el estudiante marca).',
+    'Docentes de la parrilla fija por prestación de servicios: riesgo de relación laboral (horario fijo de lunes a viernes). Concepto y, si aplica, forma de contrato alternativa.',
+    'Anexo de comisiones de venta: 10% de cada cuota recaudada durante 6 meses (vendedor sin fijo) o 5% (con básico); 10%/5% del pago anual; pago contra recaudo después del retracto; naturaleza salarial u honorarios según contrato.',
+    'Otrosí de hora cátedra: $18.000 desde el 12/01/2027; $20.000 el mes en que el docente cumpla puntualidad, reportes y promedio de 8 por sesión; condiciones medibles y no discrecionales.',
+    'Texto del diploma de 160 horas con su pie: "Reconocimiento interno de asistencia. No es un certificado de aptitud ocupacional ni acredita nivel de inglés."',
+    'Retracto y tasa efectiva anual en el programa financiado actual (contratos vigentes del programa de niveles).',
+    'Consulta escrita a la Secretaría de Educación: organización por escenarios dentro del plan de estudios registrado y jornada.',
+]:
+    p = d.add_paragraph(style='List Bullet'); p.paragraph_format.space_after = Pt(1.5); r = p.add_run(x); r.font.size = Pt(10)
+
+D.h('3. Lo que el contrato no puede decir')
+D.t('"Certificado cada 160 horas" · "examen externo" · "homologación MCER" · "examen de suficiencia" · "A2 en 6 meses" o "B2 en 12 meses" · "sin intereses" · "cupos limitados" · "clase de prueba" · recargo por tarjeta · '
+    'cualquier promesa de nivel, empleo, visa o resultado · la palabra "descuento" (hay precio de lanzamiento y pago anual, no descuentos).')
+d.save(BASE + r'\CONDICIONES_SUSCRIPCION_NOTAS_ABOGADO_v1.docx'); print('OK notas abogado')

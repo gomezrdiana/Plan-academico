@@ -64,4 +64,6 @@ Fuente de datos: Reporte Ejecutivo v1, Business Model Canvas y Modelo_Financiero
 - Secretaría de Educación (consulta escrita): escenarios dentro del plan de estudios registrado y jornada (A1/A2 bajo 160 h: baja prioridad). Reportar al SIET costos 2025-2026, tarifas de la suscripción, exámenes y libros antes del 12/01/2027. Corregir dirección de la sede (Res. 2253 vs SIET).
 
 ## Siguiente entregable
-**Documento de condiciones del programa** (hoja que firma el estudiante con las dos tarifas a la vista + texto base para el abogado), a partir de este documento y del Reporte Ejecutivo v2.1. Antes: corregir en reporte, Excel y banco de preguntas la palabra "externo" por "examen de nivel" y los precios escalonados.
+**Hecho el 4/12:** CONDICIONES_SUSCRIPCION_HOJA_ESTUDIANTE_v1 (hoja que firma el estudiante, dos tarifas a la vista, casilla de elección, pie ETDH) y CONDICIONES_SUSCRIPCION_NOTAS_ABOGADO_v1 (texto base y puntos a validar). **Siguiente:** contrato propio con el abogado a partir de esas dos piezas; antes de la primera firma, resolver los puntos abiertos de las notas.
+
+Referencia anterior: **Documento de condiciones del programa** (hoja que firma el estudiante con las dos tarifas a la vista + texto base para el abogado), a partir de este documento y del Reporte Ejecutivo v2.1. Antes: corregir en reporte, Excel y banco de preguntas la palabra "externo" por "examen de nivel" y los precios escalonados.
