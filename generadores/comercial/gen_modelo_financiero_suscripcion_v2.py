@@ -6,9 +6,9 @@ de DECISIONES_GERENCIA_2026-12-03.md:
 - sin preventa (columna H pasa a 'Pago anual de contado: paga 10, recibe 12'; ventas 2027 sin los 30 cupos);
 - Heiiuer tope 120 h/mes + 4 h tutoria; descripciones con dias maximos y diplomas de 160 h;
 - inicio de clases 12/01/2027: enero con 17 dias habiles (12 al 31, lun-sab), cierre 18/12 al 11/01;
-- 'Examenes Homologacion MCER' -> 'Examen externo de nivel';
+- 'Examenes Homologacion MCER' -> 'Examen de nivel';
 - EBITDA anualizado por formula (10 meses regulares + enero 17/26 + diciembre 55%) en vez de numeros pegados;
-- hoja nueva 'Condiciones_y_Rutas' con planes, minimos, examen externo y escalera de certificados.
+- hoja nueva 'Condiciones_y_Rutas' con planes, minimos, examen de nivel y escalera de certificados.
 Las formulas quedan sin cache: Excel recalcula al abrir (fullCalcOnLoad).
 Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/Modelo_Financiero_Academia_Escenarios_2027_v2.xlsx
 """
@@ -27,14 +27,14 @@ wb.calculation.fullCalcOnLoad = True
 ws = wb['Tarifas_Unit_Econ']
 ws['A2'] = 'Suscripción Anual (12 meses) vs. Alternativa Sin Permanencia (Ley 1480/2011) y Pago Anual de Contado | v2 03/12/2026: sin preventa'
 ws['B6'] = '4 h/día, hasta 3 días/sem (mín. 2 días) · hasta 3 diplomas de 160 h'
-ws['B7'] = '4 h/día, hasta 5 días/sem (mín. 4 días) · hasta 5 diplomas · examen externo A2 incl.'
-ws['B8'] = '6 h/día, hasta 6 días/sem (mín. 4 días) · tope 120 h + 4 h tutoría · hasta 9 diplomas · examen externo B2 incl.'
+ws['B7'] = '4 h/día, hasta 5 días/sem (mín. 4 días) · hasta 5 diplomas · examen de nivel A2 incl.'
+ws['B8'] = '6 h/día, hasta 6 días/sem (mín. 4 días) · tope 120 h + 4 h tutoría · hasta 9 diplomas · examen de nivel B2 incl.'
 ws['C8'] = 120
 ws['H5'] = 'Pago Anual de Contado (paga 10, recibe 12)'
 for r in (6, 7, 8):
     ws[f'H{r}'] = f'=D{r}*10'
     ws[f'H{r}'].number_format = '"$"#,##0'
-ws['A25'] = 'Examen externo de nivel (a quien no lo tiene incluido o lo repite)'
+ws['A25'] = 'Exámenes de nivel, derecho de examen (A1 $150.000 · A2 $150.000 · B1 $200.000 · B2 $300.000; el modelo usa $150.000 como promedio conservador)'
 # precio de lanzamiento (columna D = lo que paga quien firma hasta el 11/01/2027) y precio desde el 12/01/2027
 ws['D5'] = 'Precio de lanzamiento (firmado hasta 11/01/2027)'
 for col, w in zip('IJK', [26, 26, 26]):
@@ -51,8 +51,8 @@ ws['A9'].font = Font(italic=True, color='777777')
 
 # ---------------- Proyeccion_P_y_L ----------------
 ws = wb['Proyeccion_P_y_L']
-ws['A9'] = '   • Examen externo de nivel'
-ws['E9'] = '$150.000 COP/examen (incluido 1 vez en Dreamer A2 y Heiiuer B2)'
+ws['A9'] = '   • Examen de nivel'
+ws['E9'] = 'A1/A2 $150.000, B1 $200.000, B2 $300.000; incluido A2 en Dreamer y B2 en Heiiuer. Examen propio de Heiiu, sin costo externo'
 ws['E23'] = 'Fórmula v2: 10 meses regulares + enero (ingreso 17/26, costo completo) + diciembre (ingreso 55%, costo completo)'
 for col in 'BCD':
     ws[f'{col}23'] = f'={col}21*10 + ({col}13*17/26 + {col}14 + {col}19) + ({col}13*0.55 + {col}14 + {col}19)'
@@ -142,11 +142,11 @@ r = tabla(5, [
     ['Tope de horas al mes', 48, 80, '120 + 4 h tutoría personal'],
     ['Mínimo de asistencia (días por semana)', '2 de 3', '4 de 5', '4 de 6'],
     ['Horas al mes con la asistencia mínima', 32, 64, 80],
-    ['Si no cumple el mínimo', 'Aviso', 'El mes no suma horas para el examen externo', 'El mes no suma horas para el examen externo'],
+    ['Si no cumple el mínimo', 'Aviso', 'El mes no suma horas para el examen de nivel', 'El mes no suma horas para el examen de nivel'],
     ['Contenido', 'Niveles A1 a B2', 'Niveles A1 a B2', 'Niveles A1 a B2'],
     ['Certificados Heiiu por nivel (incluidos)', 'Hasta 4, los que apruebe', 'Hasta 4, los que apruebe', 'Hasta 4, los que apruebe'],
     ['Diplomas de asistencia de 160 h en 12 meses (incluidos)', 3, 5, 9],
-    ['Examen externo de nivel incluido', 'Ninguno ($150.000 aparte)', 'Una presentación del examen A2', 'Una presentación del examen B2'],
+    ['Examen de nivel incluido', 'Ninguno (paga A1/A2 $150.000, B1 $200.000, B2 $300.000)', 'El examen de A2', 'El examen de B2'],
     ['Condición del examen incluido', '—', '200 h asistidas + A2 aprobado en máx. 6 meses', '575 h asistidas + B2 aprobado en máx. 12 meses'],
     ['Garantía de aprendizaje', 'No aplica', 'No aplica', 'No aplica'],
 ])
@@ -167,9 +167,9 @@ ns[f'A{r}'].font = Font(italic=True, color='777777')
 
 seccion(r + 2, '3. TRES RECONOCIMIENTOS DISTINTOS')
 r = tabla(r + 3, [
-    ['', 'Certificado Heiiu por nivel', 'Diploma de 160 horas', 'Examen externo de nivel'],
-    ['Qué es', 'Certificado de conocimientos académicos del programa registrado (Res. 2253 de 2025)', 'Reconocimiento interno de asistencia por cada 160 h de práctica en escenarios', 'Examen estandarizado de un evaluador externo; acredita el nivel MCER'],
-    ['Costo', 'Incluido, sin derecho de certificación', 'Incluido', 'Una presentación incluida en Dreamer (A2) y Heiiuer (B2); $150.000 en los demás casos'],
+    ['', 'Certificado Heiiu por nivel', 'Diploma de 160 horas', 'Examen de nivel'],
+    ['Qué es', 'Certificado de conocimientos académicos del programa registrado (Res. 2253 de 2025)', 'Reconocimiento interno de asistencia por cada 160 h de práctica en escenarios', 'Examen estandarizado de un evaluador distinto al docente del grupo; acredita el nivel MCER'],
+    ['Costo', 'El certificado no se cobra; se cobra el derecho de examen cuando no está incluido', 'Incluido', 'A2 incluido en Dreamer, B2 en Heiiuer; para los demás A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000'],
     ['No se puede decir', '"Cada 160 horas"; nivel MCER certificado por Heiiu', '"Certificado"; nivel A2/B2', '"Homologación", "suficiencia", "A2 en 6 meses"'],
 ])
 
@@ -185,6 +185,9 @@ r = tabla(r + 2, [
     ['Horas no usadas', 'No se acumulan, salvo las que la academia no pudo ofrecer, que se reponen.'],
     ['Prórroga', 'Al vencer los 12 meses, mes a mes sin costo adicional; cancelación por el mismo canal de la compra.'],
     ['Preventa', 'Eliminada.'],
+    ['Cobro', 'Por adelantado al inicio de cada periodo; sin pago no hay reserva. No-show cuenta como sesión usada e inasistencia.'],
+    ['Mínimo para abrir', '30 pagadas al 11/01/2027; si no, se abre el 18/01 con lo que haya. El 18/12 no es fecha de cierre.'],
+    ['Becas', 'El Fondo de Becas no aplica a la suscripción en 2027.'],
 ])
 
 # ---------------- Hoja nueva: Arranque_Escalonado (3/12 tarde) ----------------

@@ -3,7 +3,7 @@
 
 Reemplaza al 'Reporte Ejecutivo - Academia de Ingles por Escenarios (2).pdf' (v1, noviembre) aplicando las
 decisiones de gerencia de DECISIONES_GERENCIA_2026-12-03.md (sin preventa, inicio 12/01/2027, Heiiuer 120 h,
-certificado por nivel + diploma de 160 h, examen externo incluido, minimo en dias sin cobro, sin garantia,
+certificado por nivel + diploma de 160 h, examen de nivel incluido, minimo en dias sin cobro, sin garantia,
 pago anual 10x12, cierre vacacional no cobrado, pie de publicidad ETDH).
 Documento INTERNO de gerencia: por roles, no circula. Los originales de gerencia (v1) no se tocan.
 Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/REPORTE_EJECUTIVO_SUSCRIPCION_v2.docx (PDF con Word).
@@ -91,8 +91,8 @@ t('Documento interno de gerencia · no circula · 3 de diciembre de 2026 (v2.1, 
 caja('EN UNA FRASE', [
     'La suscripción da acceso, por 12 meses, a los cuatro programas de inglés registrados (A1, A2, B1, B2; Res. 2253 de 2025), '
     'dictados con la metodología de escenarios prácticos, en tres planes que se diferencian por velocidad (horas y días por semana) '
-    'y por el examen externo incluido. El estudiante recibe un certificado Heiiu al terminar cada nivel y un diploma de asistencia '
-    'por cada 160 horas de práctica. El nivel de inglés lo acredita solo el examen externo.',
+    'y por el examen de nivel incluido. El estudiante recibe un certificado Heiiu al terminar cada nivel y un diploma de asistencia '
+    'por cada 160 horas de práctica. El examen de nivel es el propio de Heiiu, aplicado por un evaluador distinto al docente; la academia no certifica nivel MCER.',
 ])
 
 # ================= 1. QUE CAMBIA =================
@@ -101,7 +101,7 @@ tabla([
     ['Tema', 'Decía la v1', 'Queda en la v2', 'Por qué'],
     ['Preventa', '30 cupos a $179.000 / $259.000 / $389.000', 'Eliminada', 'Decisión de gerencia; evita precio con fecha y cupo (riesgo SIC)'],
     ['Certificados', '"Certificado de conocimiento académico cada 160 h por escenario" (3 / 5 / 9)', 'Certificado Heiiu por nivel (4, para todo plan) + diploma de asistencia cada 160 h (3 / 5 / 9)', 'El certificado legal sale al culminar un programa registrado; los escenarios no están registrados'],
-    ['Examen', '"Homologación MCER", "examen de suficiencia"', 'Examen externo de nivel incluido (Dreamer A2, Heiiuer B2) si cumple horas, nivel y plazo', 'La academia no certifica nivel MCER; lo hace el evaluador externo'],
+    ['Examen', '"Homologación MCER", "examen de suficiencia", $150.000 plano', 'Examen de nivel propio de Heiiu (evaluador distinto al docente). Incluido: Dreamer A2, Heiiuer B2, si cumple horas y plazo. Para los demás: A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000. Se puede presentar cualquier nivel al completar sus horas', 'La academia no certifica nivel MCER (reversado en la entrevista del 3/12 noche)'],
     ['Heiiuer', '124 h/mes (120 + 4 tutoría); "acceso total 6h/6d"', '6 h/día, hasta 6 días/sem, tope 120 h/mes + 4 h tutoría', 'Decisión de gerencia 3/12'],
     ['Asistencia', 'Sin mínimo', 'Mínimo en días por semana, sin cobro; el mes incumplido no suma para el examen', 'Un recargo sería cláusula abusiva (Ley 1480 arts. 42-43)'],
     ['Garantía', 'No la mencionaba', 'La suscripción no tiene garantía de aprendizaje; sigue solo en el programa de niveles', 'Decisión de gerencia'],
@@ -132,7 +132,7 @@ tabla([
     ['Contenido', 'Los 4 niveles, A1 a B2', 'Los 4 niveles, A1 a B2', 'Los 4 niveles, A1 a B2'],
     ['Certificados Heiiu por nivel', 'Hasta 4 (los que apruebe)', 'Hasta 4 (los que apruebe)', 'Hasta 4 (los que apruebe)'],
     ['Diplomas de asistencia (160 h) en 12 meses', 'hasta 3', 'hasta 5', 'hasta 9'],
-    ['Examen externo incluido', 'Ninguno ($150.000 aparte)', 'Una presentación del examen A2', 'Una presentación del examen B2'],
+    ['Examen de nivel incluido', 'Ninguno: paga cada examen (A1 y A2 $150.000, B1 $200.000, B2 $300.000)', 'El examen de A2; los demás los paga', 'El examen de B2; los demás los paga'],
     ['Horario', 'Lunes a viernes, 8 a 12 y 2 a 6', 'Lunes a viernes, 8 a 12 y 2 a 6', 'Lunes a viernes, 8 a 12 y 2 a 6'],
 ], [5.0, 4.2, 4.3, 4.3], primera_col_bold=True)
 t('El estudiante reserva sus sesiones de la semana hasta el viernes anterior, dentro del tope de su plan; cambios hasta 24 horas antes. Las sesiones no usadas no se acumulan, '
@@ -141,12 +141,12 @@ t('El estudiante reserva sus sesiones de la semana hasta el viernes anterior, de
 
 # ================= 3. CERTIFICADOS, DIPLOMAS Y EXAMEN =================
 d.add_page_break()
-h('3. Certificados, diplomas y examen externo: tres cosas distintas', before=0)
+h('3. Certificados, diplomas y examen de nivel: tres cosas distintas', before=0)
 tabla([
-    ['', 'Certificado Heiiu por nivel', 'Diploma de 160 horas', 'Examen externo de nivel'],
-    ['Qué es', 'Certificado de conocimientos académicos del programa registrado (A1 90 h, A2 110 h, B1 175 h, B2 200 h; Res. 2253 de 2025)', 'Reconocimiento interno de asistencia por cada 160 horas de práctica en escenarios', 'Examen estandarizado aplicado por un evaluador externo; su resultado dice el nivel MCER'],
+    ['', 'Certificado Heiiu por nivel', 'Diploma de 160 horas', 'Examen de nivel'],
+    ['Qué es', 'Certificado de conocimientos académicos del programa registrado (A1 90 h, A2 110 h, B1 175 h, B2 200 h; Res. 2253 de 2025)', 'Reconocimiento interno de asistencia por cada 160 horas de práctica en escenarios', 'Examen estandarizado aplicado por un evaluador distinto al docente del grupo; su resultado dice el nivel MCER'],
     ['Cómo se obtiene', 'Cursar las horas del nivel con asistencia mínima del 80% y aprobar el examen Heiiu del nivel', 'Sumar 160 horas asistidas (no pagadas)', 'Dreamer: 200 h asistidas + A2 aprobado en máx. 6 meses. Heiiuer: 575 h + B2 aprobado en máx. 12 meses'],
-    ['Costo', 'Incluido, sin derecho de certificación', 'Incluido', 'Una presentación incluida en Dreamer y Heiiuer; $150.000 en los demás casos y para repetir'],
+    ['Costo', 'El certificado no se cobra; se cobra el derecho de examen cuando no está incluido', 'Incluido', 'Incluido: A2 en Dreamer, B2 en Heiiuer (con horas y plazo). Para los demás: A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000. Repetir: política de recuperación ($300.000); supletorio $110.000'],
     ['Qué NO puede decir', '"Cada 160 horas", nivel MCER certificado', '"Certificado", nivel A2/B2', '"Homologación", "suficiencia", "A2 en 6 meses"'],
 ], [2.6, 5.4, 4.6, 5.2], primera_col_bold=True)
 t('Pie obligatorio del diploma: "Reconocimiento interno de asistencia. No es un certificado de aptitud ocupacional ni acredita nivel de inglés."', size=9, color=GRIS)
@@ -176,6 +176,9 @@ for x in [
     'Prórroga: al vencer los 12 meses, mes a mes sin costo adicional, con cancelación por el mismo canal de la compra.',
     'Menores de edad: firma el representante legal. Cobranza conforme a la Ley 2300 de 2023. PQR con respuesta en 15 días hábiles.',
     'Sin garantía de aprendizaje. La garantía por escrito sigue solo en el programa de niveles.',
+    'Cobro: cada periodo se paga por adelantado; sin pago no hay reserva de sesiones. Sesión reservada y no asistida cuenta como usada y como inasistencia (cancelación libre hasta 24 h antes).',
+    'Cambio de plan: subir en cualquier momento pagando la diferencia; bajar solo al cumplir los 12 meses. Festivos: no hay clase y el estudiante reserva otro día de esa semana.',
+    'El Fondo de Becas no aplica a la suscripción en 2027. Migración desde el programa de niveles: lo pagado y no cursado se abona a mensualidades, lo pendiente se paga primero, el contrato anterior cierra a paz y salvo.',
     'Libros: aparte, al precio vigente. Se compra el del nivel al iniciarlo; opción de llevar los cuatro juntos a mejor valor. Se reportan al SIET como otros cobros.',
     'Quien termina B2 antes del mes 12 sigue en sesiones de práctica de su nivel hasta completar los 12 periodos. El contrato es por 12 meses.',
     'Cierre vacacional: solo diciembre (del 18 de diciembre al inicio de clases de enero). Semana Santa y mitad de año la academia opera con normalidad.',
@@ -195,7 +198,7 @@ tabla([
     ['"Programa por escenarios prácticos: cada clase es una situación real simulada"', '"Inmersión en escenarios reales", "aprende rápido / fácil", "nativos"'],
     ['"Certificado Heiiu al terminar cada nivel (A1, A2, B1, B2)"', '"Certificado cada 160 horas", "certificamos A2 / B2"'],
     ['"Diploma de asistencia por cada 160 horas de práctica"', '"Certificado" para el diploma'],
-    ['"Incluye una presentación del examen externo de nivel A2 (Dreamer) o B2 (Heiiuer) si cumple las condiciones; el resultado depende del examen"', '"Homologación MCER", "examen de suficiencia", "A2 en 6 meses", "B2 en 12 meses"'],
+    ['"Incluye una presentación del examen de nivel A2 (Dreamer) o B2 (Heiiuer) si cumple las condiciones; el resultado depende del examen"', '"Homologación MCER", "examen de suficiencia", "A2 en 6 meses", "B2 en 12 meses"'],
     ['"Tarifa preferencial con contrato a 12 meses, o sin permanencia al +45%"', '"Sin intereses", precios con fecha límite o cupos limitados'],
     ['"Programa de niveles con garantía de aprendizaje por escrito" (solo ese programa)', 'Garantía en la suscripción; resultados prometidos; empleo o visa'],
 ], [8.9, 8.9])
@@ -259,9 +262,9 @@ tabla([
     ['Estudiantes para empatar en enero', '89 (antes de restar el aporte neto de los programas de la noche, celda por llenar)'],
     ['Si el 12/01 arrancan 30 y entran 20 por mes', 'Empata en abril; la caja baja hasta -$30,5 M en marzo'],
     ['Si arrancan 60 y entran 20 por mes', 'Empata en febrero; la caja baja unos -$10 M'],
-    ['Meta del 18/12/2026 (decisión de gerencia)', '60 matrículas pagadas para el 12 de enero. La noche va a la mora de arriendo (~$15 M/mes hasta abril), no a los fijos de la suscripción'],
+    ['Meta y mínimo (decisión de gerencia, reversada el 3/12 noche)', 'Meta: 60 matrículas pagadas para el 12/01. El 18/12 ya no es fecha de cierre de la empresa: se sigue vendiendo en diciembre y enero. Mínimo para abrir el 12/01: 30 pagadas al 11/01; si no, se abre el 18/01 con lo que haya. La noche va a la mora de arriendo, no a los fijos. Fuente de la caja si enero arranca corto: sin identificar'],
 ], [7.2, 10.6], primera_col_bold=True)
-t('Complementarios: examen externo $150.000, supletorio $110.000, tutoría $50.000 por hora. La deuda acumulada de la proyección de pagos no se paga con los márgenes del programa en 2027: es una negociación aparte con el arrendador y el contador.', size=9, color=GRIS)
+t('Complementarios: exámenes de nivel $150.000 / $150.000 / $200.000 / $300.000, supletorio $110.000, tutoría $50.000 por hora. La deuda acumulada de la proyección de pagos no se paga con los márgenes del programa en 2027: es una negociación aparte con el arrendador y el contador.', size=9, color=GRIS)
 
 # ================= 8. PENDIENTES =================
 h('8. Qué falta para terminar el documento y arrancar')
@@ -270,7 +273,8 @@ tabla([
     ['Gerencia', 'Tarifa sin permanencia: queda en +45% (la revisión SIC la defiende porque cae en el rango del precio histórico por hora). Gerencia mencionó +60%: subirla a $526.400 la saca de ese rango y debilita la defensa. Confirmar 45%', '____ /12'],
     ['Gerencia', 'Aporte neto mensual de los programas de la noche (recaudo de cuotas menos docentes nocturnos): dato para la hoja Arranque_Escalonado', '____ /12'],
     ['Gerencia', 'Fijos de enero: cuáles de los tres grandes (arriendo, nómina administrativa, pauta) se tocan y en cuánto', '____ /12'],
-    ['Gerencia', 'Precio de venta de los libros por nivel y del paquete de los cuatro', '____ /12'],
+    ['Gerencia', 'Precio de venta de los libros por nivel y del paquete de los cuatro; básico de la asesora comercial para los fijos; fuente de la caja si enero arranca con menos de 60', '____ /12'],
+    ['Gerencia', 'Herramienta nueva de reservas, asistencia y conteo funcionando el 12/01; mientras tanto, formulario y hoja de la auxiliar', 'antes del 12/01/2027'],
     ['Gerencia', 'Calendario 2027 publicado antes de la primera matrícula: cierre del 18/12/2027 al inicio de clases de enero de 2028; festivos sin clase', 'antes de vender'],
     ['Gerencia + docente líder', 'Parrilla de enero firmada: bloques de 2 horas por nivel, mañana y tarde, y qué docente cubre cada bloque', '____ /12'],
     ['Gerencia', 'Activar con Comultrasan y Cajasan el crédito del estudiante para el programa nuevo (procedimiento, documentos, a quién se envía)', 'antes del 12/01/2027'],
