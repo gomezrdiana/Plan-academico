@@ -176,6 +176,10 @@ for x in [
     'Prórroga: al vencer los 12 meses, mes a mes sin costo adicional, con cancelación por el mismo canal de la compra.',
     'Menores de edad: firma el representante legal. Cobranza conforme a la Ley 2300 de 2023. PQR con respuesta en 15 días hábiles.',
     'Sin garantía de aprendizaje. La garantía por escrito sigue solo en el programa de niveles.',
+    'Libros: aparte, al precio vigente. Se compra el del nivel al iniciarlo; opción de llevar los cuatro juntos a mejor valor. Se reportan al SIET como otros cobros.',
+    'Quien termina B2 antes del mes 12 sigue en sesiones de práctica de su nivel hasta completar los 12 periodos. El contrato es por 12 meses.',
+    'Cierre vacacional: solo diciembre (del 18 de diciembre al inicio de clases de enero). Semana Santa y mitad de año la academia opera con normalidad.',
+    'Contrato propio para este programa, construido por el abogado a partir de este documento. El contrato de 34 cláusulas sigue siendo el del programa de niveles.',
 ]:
     b(x)
 
@@ -255,7 +259,7 @@ tabla([
     ['Estudiantes para empatar en enero', '89 (antes de restar el aporte neto de los programas de la noche, celda por llenar)'],
     ['Si el 12/01 arrancan 30 y entran 20 por mes', 'Empata en abril; la caja baja hasta -$30,5 M en marzo'],
     ['Si arrancan 60 y entran 20 por mes', 'Empata en febrero; la caja baja unos -$10 M'],
-    ['Palanca', 'Cada $1 M menos de fijos, o $1 M más de aporte de la noche, son 3 estudiantes menos para empatar'],
+    ['Meta del 18/12/2026 (decisión de gerencia)', '60 matrículas pagadas para el 12 de enero. La noche va a la mora de arriendo (~$15 M/mes hasta abril), no a los fijos de la suscripción'],
 ], [7.2, 10.6], primera_col_bold=True)
 t('Complementarios: examen externo $150.000, supletorio $110.000, tutoría $50.000 por hora. La deuda acumulada de la proyección de pagos no se paga con los márgenes del programa en 2027: es una negociación aparte con el arrendador y el contador.', size=9, color=GRIS)
 
@@ -266,15 +270,14 @@ tabla([
     ['Gerencia', 'Tarifa sin permanencia: queda en +45% (la revisión SIC la defiende porque cae en el rango del precio histórico por hora). Gerencia mencionó +60%: subirla a $526.400 la saca de ese rango y debilita la defensa. Confirmar 45%', '____ /12'],
     ['Gerencia', 'Aporte neto mensual de los programas de la noche (recaudo de cuotas menos docentes nocturnos): dato para la hoja Arranque_Escalonado', '____ /12'],
     ['Gerencia', 'Fijos de enero: cuáles de los tres grandes (arriendo, nómina administrativa, pauta) se tocan y en cuánto', '____ /12'],
-    ['Gerencia', 'Libros: se usan como contenido de cada nivel; decidir si se cobran aparte (como hoy) o van incluidos en algún plan', '____ /12'],
-    ['Gerencia', 'Quien termina B2 antes del mes 12: cierra el contrato pagando solo los meses usados, o sigue con práctica libre', '____ /12'],
-    ['Gerencia', 'Calendario 2027 con el cierre vacacional, publicado antes de la primera matrícula', 'antes de vender'],
+    ['Gerencia', 'Precio de venta de los libros por nivel y del paquete de los cuatro', '____ /12'],
+    ['Gerencia', 'Calendario 2027 publicado antes de la primera matrícula: cierre del 18/12/2027 al inicio de clases de enero de 2028; festivos sin clase', 'antes de vender'],
     ['Gerencia + docente líder', 'Parrilla de enero firmada: bloques de 2 horas por nivel, mañana y tarde, y qué docente cubre cada bloque', '____ /12'],
     ['Gerencia', 'Activar con Comultrasan y Cajasan el crédito del estudiante para el programa nuevo (procedimiento, documentos, a quién se envía)', 'antes del 12/01/2027'],
     ['Gerencia + abogado', 'Documento de condiciones y contrato: sesiones y parrilla, permanencia, pagaré, prórroga, menores, retracto, cierre vacacional, texto del diploma; anexo de comisiones; otrosí de hora cátedra $18.000/$20.000 con sus condiciones', 'antes de la primera firma'],
-    ['Gerencia + abogado', 'Consulta escrita a la Secretaría de Educación: escenarios dentro del plan registrado, certificado parcial, jornada sabatina, A1/A2 bajo 160 h', '____ /12'],
+    ['Gerencia + abogado', 'Consulta escrita a la Secretaría de Educación: escenarios dentro del plan de estudios registrado y jornada. (A1/A2 bajo 160 h es de baja prioridad: la propia Secretaría los registró así)', '____ /12'],
     ['Administración', 'Reportar al SIET los costos 2025-2026 y los precios de la suscripción; corregir la dirección de la sede (Res. 2253 vs SIET)', 'antes del 12/01/2027'],
-    ['Comercial', 'Sacar de todo material "certificado cada 160 horas", "suficiencia", "homologación" y "Resolución 1581-1131"; poner el pie de la sección 5', 'antes de publicar'],
+    ['Comercial', 'Corregir en las dos propuestas B2B que citan "Resolución 1581-1131" (es la Res. 2253 de 2025). Todo material nuevo del programa usa solo las frases de la sección 5 y lleva el pie ETDH', 'antes de publicar'],
     ['Académico', 'Mapa de escenarios por nivel sobre el libro oficial; examen Heiiu por nivel; conteo semanal de horas y días por estudiante', 'antes del 12/01/2027'],
 ], [3.0, 11.3, 3.5])
 

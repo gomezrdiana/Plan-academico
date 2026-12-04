@@ -35,10 +35,17 @@ Fuente de datos: Reporte Ejecutivo v1, Business Model Canvas y Modelo_Financiero
 23. **Precio de lanzamiento y precio regular (3/12 tarde):** quien firma hasta el 11/01/2027 paga $299.000 / $439.000 (Heiiuer $649.000 cuando abra) y conserva el precio 12 meses. Desde el 12/01/2027: $329.000 / $479.000 / $699.000; sin permanencia +45% ($477.050 / $694.550 / $1.013.550); anual de contado $3.290.000 / $4.790.000 / $6.990.000. Fecha publicada y cumplida; sin "cupos limitados". Próxima revisión de precios: octubre de 2027 para 2028. **Heiiuer no se vende en enero** ni se publica su precio.
 24. **Fijos de enero cerrados (3/12 tarde): $20,2 M** (arriendo corriente $7,0 M; auxiliar con prestaciones ~$3,0 M + seguridad social de gerencia ~$1,4 M; pauta $3,0 M; contador, plataforma, bancos y equipo $2,8 M; anualidades $0,9 M; comunicaciones $0,3 M; +10%). El sueldo de gerencia no se paga (contador: sacarlo de nómina o registrarlo como pasivo). La mora de arriendo (~$15 M/mes hasta abril) la paga la noche, no la suscripción. Equilibrio de la suscripción: **75 estudiantes**; con 60 el 12/01 y +20/mes no necesita caja; con 30, caja mínima $16 M hasta mayo. **Recomendación: meta del 18/12 = 60 matrículas pagadas.**
 25. **Sin permanencia queda en +45%** (3/12 tarde). Gerencia verificó en el SIET el costo registrado del programa: **$8.696.000 por 575 h en los 4 cursos ($15.123/h)**; ese es el ancla oficial para defender tanto la permanencia como la beca. Se revisa en octubre de 2027 si se sube a 60% con contratos sin permanencia reales en la mano. Las tarifas de la suscripción (con y sin permanencia, anual) se reportan al SIET antes del 12/01/2027.
+26. **Libros (3/12 tarde): aparte, al precio vigente.** Se compra el del nivel al iniciarlo; opción de los cuatro juntos a mejor valor (precio por definir). Se reportan al SIET como otros cobros.
+27. **Quien termina B2 antes del mes 12 sigue** en sesiones de práctica de su nivel; el contrato es por 12 meses, sin cierre anticipado.
+28. **Cierre: solo diciembre** (18/12 al inicio de clases de enero). Semana Santa y mitad de año la academia opera. No hay vacacional.
+29. **Meta del 18/12/2026: 60 matrículas pagadas** para el 12/01/2027.
+30. **Contrato propio** para la suscripción, lo construye el abogado desde el documento de condiciones; el de 34 cláusulas queda para el programa de niveles.
+31. Aclaración: la frase "certificado cada 160 horas" solo existía en el reporte v1 (interno); no hay material publicado que recoger. Lo único que se corrige afuera son las dos propuestas B2B con "Resolución 1581-1131". El diploma de 160 h y la condición de 200 h para el examen externo son independientes y quedan como están.
 
 ## Pendiente de gerencia
+- Precio de venta de los libros por nivel y del paquete de los cuatro.
 - **Recaudo mensual de la noche y costo de sus docentes:** para saber si cubre los ~$15 M/mes de la mora de arriendo hasta abril.
-- Calendario 2027 con cierre vacacional, publicado antes de vender. Parrilla de enero firmada con el docente líder. Activar crédito del estudiante con Comultrasan y Cajasan.
+- Calendario 2027 publicado antes de vender (cierre 18/12/2027 a enero 2028; festivos). Parrilla de enero firmada con el docente líder. Activar crédito del estudiante con Comultrasan y Cajasan.
 - **Libros:** se usan como contenido de cada nivel (el plan de estudios registrado sigue el libro oficial; el escenario es la forma de la clase). Falta decidir si el libro se cobra aparte como hoy o va incluido en algún plan. Recomendación: aparte, al precio actual, en los tres planes; incluido solo si se quiere como gancho del Heiiuer.
 - Quien termina B2 antes de los 12 meses: ¿cierra el contrato pagando solo los meses usados o sigue con práctica libre hasta el mes 12? (propuesta: cierra sin cobro de permanencia; sin decidir).
 
@@ -47,4 +54,4 @@ Fuente de datos: Reporte Ejecutivo v1, Business Model Canvas y Modelo_Financiero
 - Secretaría de Educación (consulta escrita, 4 preguntas): escenarios dentro del plan de estudios registrado; certificado parcial por módulo; jornada sabatina; A1 90 h y A2 110 h frente al mínimo de 160 h. Reportar costos 2025-2026 y precios de la suscripción al SIET antes del 12/01/2027. Corregir dirección de la sede (Res. 2253 vs SIET).
 
 ## Siguiente entregable
-Documento de condiciones del programa (base del contrato) a partir del Reporte Ejecutivo v2, sección "Reglas del contrato". Luego contrato con el abogado.
+**Documento de condiciones del programa** (hoja que firma el estudiante con las dos tarifas a la vista + texto base para el abogado), a partir del Reporte Ejecutivo v2.1, secciones 2, 3, 4 y 6. Luego contrato propio con el abogado.
