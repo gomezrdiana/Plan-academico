@@ -256,12 +256,12 @@ t('Esa tabla es el modelo a régimen (5 docentes de planta, $40 M de fijos, los 
   'Arranque_Escalonado del Excel v2 con los fijos de la proyección de pagos de gerencia y docentes por hora cátedra:', size=9, color=GRIS)
 tabla([
     ['Arranque de enero (hoja Arranque_Escalonado)', 'Valor'],
-    ['Fijos mensuales reales (arriendo, nómina administrativa, pauta, contador y plataformas, anualidades, comunicaciones), con el 10% de enero', '$25,2 M. No incluye la mora acumulada de 2025-2026 ni los créditos personales de la proyección'],
+    ['Fijos mensuales reales (arriendo $7,0 M, auxiliar y seguridad social $4,4 M, pauta $3,0 M, contador y plataformas $2,8 M, anualidades y comunicaciones $1,2 M), con el 10% de enero', '$20,2 M. No incluye la mora acumulada de 2025-2026, los créditos personales de la proyección ni el básico de la asesora'],
     ['Parrilla completa de 2 docentes por hora cátedra', '$6,3 M al mes a $18.000 (16 h/día, 22 días)'],
     ['Ingreso promedio por estudiante (60% Beginner, 40% Dreamer)', '$355.000'],
-    ['Estudiantes para empatar en enero', '89 (antes de restar el aporte neto de los programas de la noche, celda por llenar)'],
-    ['Si el 12/01 arrancan 30 y entran 20 por mes', 'Empata en abril; la caja baja hasta -$30,5 M en marzo'],
-    ['Si arrancan 60 y entran 20 por mes', 'Empata en febrero; la caja baja unos -$10 M'],
+    ['Estudiantes para empatar en enero', '79, ya descontadas las comisiones de venta del 5% (sin ellas, 75). Falta sumar el básico de la asesora, celda por llenar'],
+    ['Si el 12/01 arrancan 30 y entran 20 por mes', 'Empata en mayo; la caja baja hasta -$18 M'],
+    ['Si arrancan 60 y entran 20 por mes', 'Empata en febrero; la caja baja menos de $3 M'],
     ['Meta y mínimo (decisión de gerencia, reversada el 3/12 noche)', 'Meta: 60 matrículas pagadas para el 12/01. El 18/12 ya no es fecha de cierre de la empresa: se sigue vendiendo en diciembre y enero. Mínimo para abrir el 12/01: 30 pagadas al 11/01; si no, se abre el 18/01 con lo que haya. La noche va a la mora de arriendo, no a los fijos. Fuente de la caja si enero arranca corto: sin identificar'],
 ], [7.2, 10.6], primera_col_bold=True)
 t('Complementarios: exámenes de nivel $150.000 / $150.000 / $200.000 / $300.000, supletorio $110.000, tutoría $50.000 por hora. La deuda acumulada de la proyección de pagos no se paga con los márgenes del programa en 2027: es una negociación aparte con el arrendador y el contador.', size=9, color=GRIS)
