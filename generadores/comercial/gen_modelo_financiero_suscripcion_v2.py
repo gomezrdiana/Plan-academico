@@ -277,4 +277,78 @@ ae['A47'] = ('Lectura: la caja mínima es la plata que hay que tener guardada an
              'al pasar de unos 36 por docente, la planta sale más barata. Los $40 M del modelo original incluían Student Partners y nómina completa.')
 ae['A47'].font = Font(italic=True, color='777777')
 
+# ---------------- Hoja nueva: Fijos_Mensuales_2027 (4/12) ----------------
+# Proyeccion mes a mes de los fijos, rubro por rubro, enlazada a los parametros de Arranque_Escalonado.
+fm = wb.create_sheet('Fijos_Mensuales_2027')
+for col, w in zip('ABCDEFGHIJKLMNO', [52, 14, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 15, 40]):
+    fm.column_dimensions[col].width = w
+fm.merge_cells('A1:O1'); c = fm['A1']; c.value = 'PROYECCIÓN MENSUAL DE GASTOS FIJOS 2027 — RUBRO POR RUBRO (v2, 04/12/2026)'; c.fill = copy(AZUL); c.font = copy(FT)
+fm['A2'] = ('Los valores de enero salen de las celdas amarillas de Arranque_Escalonado (sección 2) con el incremento de enero. Cada mes es editable: si un rubro cambia en un mes, '
+            'se escribe encima. Sin docentes por hora cátedra (están en Arranque_Escalonado) y sin créditos personales.')
+fm['A2'].font = Font(italic=True, color='777777')
+hdr = ['Rubro fijo'] + meses + ['TOTAL 2027', 'Nota']
+for j, v in enumerate(hdr):
+    cc = fm.cell(row=4, column=1 + j, value=v); cc.fill = copy(HFILL); cc.font = copy(HFONT); cc.border = BORDE
+rubros = [
+    ('Arriendo sede (corriente)', 'Arranque_Escalonado!$B$16', 'Valor vigente; la mora va aparte'),
+    ('Nómina administrativa: auxiliar con prestaciones + seguridad social de gerencia', 'Arranque_Escalonado!$B$17', 'El sueldo de gerencia no se paga'),
+    ('Básico de la asesora comercial', 'Arranque_Escalonado!$B$18', 'POR DEFINIR (hoy 0)'),
+    ('Pauta digital (Meta + gestión de redes)', 'Arranque_Escalonado!$B$19', 'Promedio definido por gerencia'),
+    ('Contador, plataforma de estudiantes, bancos, equipo', 'Arranque_Escalonado!$B$20', 'Contador estimado'),
+    ('Anualidades prorrateadas (auditor, ICONTEC, Fenalco) + celulares e internet', 'Arranque_Escalonado!$B$21', ''),
+]
+r = 5
+for lab, ref, nota in rubros:
+    fm.cell(row=r, column=1, value=lab).border = BORDE
+    for j, cl in enumerate(C):
+        cc = fm.cell(row=r, column=2 + j, value=f'={ref}*(1+Arranque_Escalonado!$B$22)'); cc.number_format = '"$"#,##0'; cc.border = BORDE
+    cc = fm.cell(row=r, column=14, value=f'=SUM(B{r}:M{r})'); cc.number_format = '"$"#,##0'; cc.border = BORDE; cc.font = Font(bold=True)
+    fm.cell(row=r, column=15, value=nota).font = Font(italic=True, color='777777')
+    r += 1
+# docente lider de planta (decision pendiente): interruptor
+fm.cell(row=r, column=1, value='Docente líder de planta (salario base × factor prestacional) — solo si gerencia lo decide').border = BORDE
+fm.cell(row=r, column=15, value='Interruptor en O{0}: 1 = sí, 0 = no. Base en O{1}'.format(r + 1, r + 2)).font = Font(italic=True, color='777777')
+sw_row, base_row = r + 1, r + 2
+for j, cl in enumerate(C):
+    cc = fm.cell(row=r, column=2 + j, value=f'=$O${sw_row}*$O${base_row}*Costos_Directos!$B$6'); cc.number_format = '"$"#,##0'; cc.border = BORDE
+cc = fm.cell(row=r, column=14, value=f'=SUM(B{r}:M{r})'); cc.number_format = '"$"#,##0'; cc.border = BORDE; cc.font = Font(bold=True)
+fm.cell(row=sw_row, column=1, value='   ¿Docente líder de planta? (1 = sí, 0 = no)'); cc = fm.cell(row=sw_row, column=15, value=0); cc.fill = INPUT; cc.border = BORDE
+fm.cell(row=base_row, column=1, value='   Salario base mensual del docente líder'); cc = fm.cell(row=base_row, column=15, value=2800000); cc.fill = INPUT; cc.number_format = '"$"#,##0'; cc.border = BORDE
+tot_row = base_row + 2
+fm.cell(row=tot_row, column=1, value='TOTAL FIJOS DEL MES (sin docentes por hora cátedra)').font = Font(bold=True)
+fm.cell(row=tot_row, column=1).border = BORDE
+for j, cl in enumerate(C):
+    cc = fm.cell(row=tot_row, column=2 + j, value=f'=SUM({cl}5:{cl}{r})'); cc.number_format = '"$"#,##0'; cc.font = Font(bold=True); cc.border = BORDE; cc.fill = copy(HFILL)
+cc = fm.cell(row=tot_row, column=14, value=f'=SUM(B{tot_row}:M{tot_row})'); cc.number_format = '"$"#,##0'; cc.font = Font(bold=True); cc.border = BORDE
+# lo que paga la noche
+nr = tot_row + 2
+fm.cell(row=nr, column=1, value='PAGOS QUE CUBRE EL PROGRAMA DE LA NOCHE (no entran a los fijos de la suscripción)').font = Font(bold=True, size=11)
+fm.cell(row=nr + 1, column=1, value='Abono mensual a la mora de arriendo 2025-2026 (compromiso a abril)').border = BORDE
+for j, cl in enumerate(C):
+    cc = fm.cell(row=nr + 1, column=2 + j, value=15000000 if j < 4 else 0); cc.number_format = '"$"#,##0'; cc.fill = INPUT; cc.border = BORDE
+cc = fm.cell(row=nr + 1, column=14, value=f'=SUM(B{nr+1}:M{nr+1})'); cc.number_format = '"$"#,##0'; cc.border = BORDE; cc.font = Font(bold=True)
+fm.cell(row=nr + 1, column=15, value='Gerencia 3/12: ~$15 M/mes hasta abril; lo paga el recaudo de la noche').font = Font(italic=True, color='777777')
+fm.cell(row=nr + 2, column=1, value='Recaudo neto de la noche (cuotas menos docentes nocturnos) — DATO PENDIENTE').border = BORDE
+for j, cl in enumerate(C):
+    cc = fm.cell(row=nr + 2, column=2 + j, value=0); cc.number_format = '"$"#,##0'; cc.fill = INPUT; cc.border = BORDE
+fm.cell(row=nr + 3, column=1, value='Diferencia (si es negativa, la mora cae sobre la caja de la suscripción)').font = Font(bold=True)
+for j, cl in enumerate(C):
+    cc = fm.cell(row=nr + 3, column=2 + j, value=f'={cl}{nr+2}-{cl}{nr+1}'); cc.number_format = '"$"#,##0'; cc.border = BORDE; cc.font = Font(bold=True)
+# deudas acumuladas
+dr = nr + 5
+fm.cell(row=dr, column=1, value='DEUDAS ACUMULADAS A NOV-2026 (columna "por pagar" de la proyección de pagos de gerencia; sin créditos personales)').font = Font(bold=True, size=11)
+deudas = [('Arriendo 2025 y 2026', 94700000), ('Contador (nov-dic 2025 y 2026)', 9370064), ('Auditor interno 2026', 4485150), ('ICONTEC 2026', 4802046),
+          ('Plataforma de estudiantes 2026', 2474000), ('Seguridad social sep y oct 2026', 4019800), ('Pauta y gestión de redes', 2634105),
+          ('Retenciones (retefuente, reteica)', 1097000), ('Otros (libros, copias, Fenalco, IPS, equipo, volantes, bancos, celulares)', 1737049)]
+for k, (lab, v) in enumerate(deudas):
+    fm.cell(row=dr + 1 + k, column=1, value=lab).border = BORDE
+    cc = fm.cell(row=dr + 1 + k, column=2, value=v); cc.number_format = '"$"#,##0'; cc.fill = INPUT; cc.border = BORDE
+fm.cell(row=dr + 1 + len(deudas), column=1, value='TOTAL DEUDAS ACUMULADAS').font = Font(bold=True)
+cc = fm.cell(row=dr + 1 + len(deudas), column=2, value=f'=SUM(B{dr+1}:B{dr+len(deudas)})'); cc.number_format = '"$"#,##0'; cc.font = Font(bold=True); cc.border = BORDE
+fm.cell(row=dr + 2 + len(deudas), column=1, value='Ningún escenario de la suscripción paga esto en 2027: es plan aparte (noche + negociación con el arrendador y el contador).').font = Font(italic=True, color='777777')
+# Arranque_Escalonado toma los fijos mes a mes de esta hoja
+for j, cl in enumerate(C):
+    ae[f'{cl}36'] = f'=Fijos_Mensuales_2027!{cl}{tot_row}'
+ae['A36'] = 'Fijos de arranque (mes a mes, hoja Fijos_Mensuales_2027)'
+
 wb.save(OUT); print('OK', OUT)
