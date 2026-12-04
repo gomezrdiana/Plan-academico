@@ -141,7 +141,8 @@ D.t('El resultado del examen depende del desempeño del estudiante. Quien no lo 
 D.h('6. Libros')
 D.t('El libro de cada nivel se adquiere al iniciar el nivel, al precio vigente informado en la sede. Existe la opción de adquirir los libros de los cuatro niveles juntos a un mejor valor.')
 
-D.h('7. Retiro, retracto y permanencia')
+d.add_page_break()
+D.h('7. Retiro, retracto y permanencia', before=0)
 D.n(1, 'Retracto: si contrató a distancia o con financiación, puede retractarse dentro de los 5 días hábiles siguientes a la firma, y la academia devuelve lo pagado en un plazo máximo de 15 días.')
 D.n(2, 'Contrato a 12 meses: si se retira antes de cumplirlos, se liquida únicamente el valor del beneficio recibido por la tarifa preferencial en los meses cursados, según la fórmula del contrato. Nunca se cobran las cuotas que faltan.')
 D.n(3, 'Sin permanencia: puede retirarse en cualquier momento avisando por escrito; no hay liquidación.')
