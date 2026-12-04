@@ -237,17 +237,17 @@ ae_row(14, 'Aporte neto mensual de los programas de la noche (recaudo de cuotas 
 ae_sec(15, '2. GASTOS FIJOS DE ARRANQUE AL MES (según proyección de pagos a nov-2026 de gerencia; sin docentes, sin deudas atrasadas, sin créditos personales)')
 fijos = [('Arriendo sede (valor vigente; la mora de 2025-2026 va aparte)', 7000000),
          ('Nómina administrativa: auxiliar con prestaciones (~$3,0 M) + seguridad social de gerencia (~$1,4 M, estimada de la proyección); el sueldo de gerencia no se paga', 4400000),
-         ('Celulares e internet', 291000),
+         ('Básico de la asesora comercial (POR DEFINIR por gerencia; 0 hasta entonces)', 0),
          ('Pauta digital (Meta + gestión de redes), promedio definido por gerencia', 3000000),
          ('Contador (estimado: 1/4 del valor "nov y dic 2025 y 2026"), plataforma de estudiantes, bancos, equipo', 2782000),
-         ('Auditor interno, ICONTEC, Fenalco (anualidades prorrateadas)', 874000)]
+         ('Auditor interno, ICONTEC, Fenalco (anualidades prorrateadas) + celulares e internet', 1165000)]
 for i, (lab, v) in enumerate(fijos):
     ae_row(16 + i, lab, [v], '"$"#,##0', inp=True)
 ae_row(22, 'Incremento esperado en enero (%)', [0.10], '0%', inp=True, note='Gerencia 3/12: en enero sube mínimo 10%')
 ae_row(23, 'FIJOS NETOS QUE DEBE CUBRIR LA SUSCRIPCIÓN (con incremento, menos aporte de la noche)', ['=SUM(B16:B21)*(1+B22)-B14'], '"$"#,##0', bold=True, note='Comparar con los $40.000.000 del modelo')
 ae_row(24, 'Margen por estudiante después del docente (solo planta)', ['=B5-B10/B9'], '"$"#,##0')
 ae_row(25, 'Estudiantes para empatar con estos fijos (docentes de planta)', ['=IF(B24>0,ROUNDUP(B23/B24,0),"—")'], bold=True)
-ae_row(26, 'Estudiantes para empatar con la parrilla de enero por hora cátedra (2 docentes, 16 h/día, 22 días)', ['=ROUNDUP((B23+16*22*B11)/B5,0)'], bold=True, note='Parrilla completa abierta; si se cierran sesiones vacías el número baja')
+ae_row(26, 'Estudiantes para empatar con la parrilla de enero por hora cátedra (2 docentes, 16 h/día, 22 días), descontando comisiones del 5%', ['=ROUNDUP((B23+16*22*B11)/(B5*0.95),0)'], bold=True, note='Parrilla completa abierta; si se cierran sesiones vacías el número baja')
 
 meses = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic']
 ae_row(27, 'Mes 2027', meses + ['TOTAL'], bold=True)
@@ -265,14 +265,15 @@ ae_row(33, 'Horas-aula necesarias si todo fuera hora cátedra', [f'=ROUNDUP({c}2
 ae_row(34, 'Tarifa hora cátedra vigente', [f'=IF({j+1}>=$B$12,$B$13,$B$11)' for j, c in enumerate(C)] + [''], '"$"#,##0')
 ae_row(35, 'Costo docentes si todo fuera hora cátedra', [f'={c}33*{c}34' for c in C] + ['=SUM(B35:M35)'], '"$"#,##0')
 ae_row(36, 'Fijos de arranque', ['=$B$23'] * 12 + ['=SUM(B36:M36)'], '"$"#,##0')
-ae_row(38, 'EBITDA del mes — con docentes de planta', [f'={c}30-{c}32-{c}36' for c in C] + ['=SUM(B38:M38)'], '"$"#,##0', bold=True)
+ae_row(37, 'Comisiones de venta (5% del ingreso del mes: 10% de las cuotas los primeros 6 meses)', [f'={c}30*0.05' for c in C] + ['=SUM(B37:M37)'], '"$"#,##0')
+ae_row(38, 'EBITDA del mes — con docentes de planta', [f'={c}30-{c}32-{c}36-{c}37' for c in C] + ['=SUM(B38:M38)'], '"$"#,##0', bold=True)
 ae_row(39, 'Caja acumulada — con docentes de planta', ['=B38'] + [f'={C[j-1]}39+{c}38' for j, c in enumerate(C) if j > 0] + [''], '"$"#,##0')
-ae_row(40, 'EBITDA del mes — con hora cátedra', [f'={c}30-{c}35-{c}36' for c in C] + ['=SUM(B40:M40)'], '"$"#,##0', bold=True)
+ae_row(40, 'EBITDA del mes — con hora cátedra', [f'={c}30-{c}35-{c}36-{c}37' for c in C] + ['=SUM(B40:M40)'], '"$"#,##0', bold=True)
 ae_row(41, 'Caja acumulada — con hora cátedra', ['=B40'] + [f'={C[j-1]}41+{c}40' for j, c in enumerate(C) if j > 0] + [''], '"$"#,##0')
 ae_row(43, 'CAJA MÍNIMA NECESARIA — con docentes de planta', ['=-MIN(0,MIN(B39:M39))'], '"$"#,##0', bold=True, note='El punto más bajo de la caja acumulada')
 ae_row(44, 'CAJA MÍNIMA NECESARIA — con hora cátedra', ['=-MIN(0,MIN(B41:M41))'], '"$"#,##0', bold=True)
 ae_row(45, 'Mes en que la caja acumulada deja de bajar (planta)', ['=IFERROR(INDEX($B$27:$M$27,MATCH(MIN(B39:M39),B39:M39,0)),"—")'])
-ae['A47'] = ('Lectura: la caja mínima es la plata que hay que tener guardada antes del 12 de enero. Con pocos estudiantes conviene hora cátedra; '
+ae['A47'] = ('Lectura: la caja mínima es la plata que hay que tener guardada antes del 12 de enero. NO incluye: pasarela de pagos, impago, devoluciones por retracto ni la mora de arriendo (ver PREGUNTAS_OBJECIONES_RIESGOS, bloque 0). Con pocos estudiantes conviene hora cátedra; '
              'al pasar de unos 36 por docente, la planta sale más barata. Los $40 M del modelo original incluían Student Partners y nómina completa.')
 ae['A47'].font = Font(italic=True, color='777777')
 
