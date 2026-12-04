@@ -1,0 +1,181 @@
+# -*- coding: utf-8 -*-
+"""Banco de preguntas, objeciones y riesgos del programa por suscripcion (3/12/2026, noche).
+
+Pedido de gerencia: "todas las posibles preguntas para que el financiero, el comercial y todos estemos con las
+respuestas claras a posibles objeciones o problemas; sobre todo que no nos saltemos algo negativo para las finanzas".
+Cada fila: pregunta, respuesta con lo decidido hoy (DECISIONES_GERENCIA_2026-12-03.md), y estado:
+DECIDIDO / PENDIENTE (quien decide) / RIESGO (no esta cubierto en el modelo).
+Documento INTERNO, por roles, no circula.
+Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/PREGUNTAS_OBJECIONES_RIESGOS_SUSCRIPCION.docx (PDF con Word).
+"""
+from docx import Document
+from docx.shared import Pt, RGBColor, Cm
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.section import WD_ORIENT
+from docx.oxml.ns import qn
+from docx.oxml import OxmlElement
+
+NAR = RGBColor(0xE5, 0x4C, 0x09); GRIS = RGBColor(0x77, 0x77, 0x77); CREMA = 'FFF8E7'
+ROJO = 'FBE4E4'; VERDE = 'E8F4E8'; AMAR = 'FFF4CC'
+OUT = (r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos'
+       r'\PROGRAMA SUBSCRIPCION\PREGUNTAS_OBJECIONES_RIESGOS_SUSCRIPCION.docx')
+
+d = Document()
+sec = d.sections[0]
+sec.orientation = WD_ORIENT.LANDSCAPE
+sec.page_width, sec.page_height = sec.page_height, sec.page_width
+for s in d.sections:
+    s.top_margin = Cm(1.2); s.bottom_margin = Cm(1.0); s.left_margin = Cm(1.5); s.right_margin = Cm(1.5)
+d.styles['Normal'].font.name = 'Calibri'; d.styles['Normal'].font.size = Pt(9)
+
+
+def shd(cell, color):
+    tcPr = cell._tc.get_or_add_tcPr(); el = OxmlElement('w:shd')
+    el.set(qn('w:val'), 'clear'); el.set(qn('w:color'), 'auto'); el.set(qn('w:fill'), color); tcPr.append(el)
+
+
+def h(txt, size=12, before=8):
+    p = d.add_paragraph(); p.paragraph_format.space_before = Pt(before); p.paragraph_format.space_after = Pt(2)
+    r = p.add_run(txt); r.bold = True; r.font.size = Pt(size); r.font.color.rgb = NAR
+
+
+def t(txt, size=9, color=None, center=False, bold=False, after=3):
+    p = d.add_paragraph(); p.paragraph_format.space_after = Pt(after)
+    if center: p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    r = p.add_run(txt); r.font.size = Pt(size); r.bold = bold
+    if color: r.font.color.rgb = color
+
+
+def bloque(filas):
+    """filas: (pregunta, respuesta, estado). estado empieza por DECIDIDO / PENDIENTE / RIESGO."""
+    tb = d.add_table(rows=1, cols=4); tb.style = 'Table Grid'
+    anchos = [0.8, 7.0, 13.6, 4.6]
+    for j, txt in enumerate(['#', 'Pregunta u objeción', 'Respuesta con lo decidido hoy', 'Estado']):
+        c = tb.rows[0].cells[j]; c.width = Cm(anchos[j]); shd(c, CREMA)
+        r = c.paragraphs[0].add_run(txt); r.bold = True; r.font.size = Pt(8.5)
+    for i, (q, a, e) in enumerate(filas, 1):
+        row = tb.add_row()
+        for j, txt in enumerate([str(i), q, a, e]):
+            c = row.cells[j]; c.width = Cm(anchos[j]); p = c.paragraphs[0]; p.paragraph_format.space_after = Pt(0)
+            r = p.add_run(txt); r.font.size = Pt(8.5)
+            if j == 1: r.bold = True
+        color = VERDE if e.startswith('DECIDIDO') else (ROJO if e.startswith('RIESGO') else AMAR)
+        shd(row.cells[3], color)
+    d.add_paragraph().paragraph_format.space_after = Pt(2)
+
+
+# ================= PORTADA =================
+t('PREGUNTAS, OBJECIONES Y RIESGOS — PROGRAMA POR SUSCRIPCIÓN', size=15, color=NAR, center=True, bold=True, after=0)
+t('Para el financiero, el comercial, coordinación, experiencia al cliente y los docentes · Documento interno de gerencia · no circula · 3 de diciembre de 2026 (noche)', size=9, color=GRIS, center=True, after=2)
+t('Cómo leerlo: verde = ya está decidido y la respuesta es la que se da; amarillo = falta una decisión (dice quién); rojo = algo que el modelo financiero NO tiene cubierto hoy y puede costar plata. '
+  'Fuente de las respuestas: DECISIONES_GERENCIA_2026-12-03.md y REPORTE_EJECUTIVO_SUSCRIPCION_v2. Las respuestas al cliente usan solo frases de la sección 5 del reporte.', size=8.5, color=GRIS, after=4)
+
+# ================= 0. LO QUE EL MODELO NO TIENE =================
+h('0. Primero lo rojo: lo que el modelo financiero no tiene y puede ser negativo', 12, before=2)
+bloque([
+    ('Las comisiones de venta no están en el Excel', 'Decidido: 10% de cada cuota los primeros 6 meses (5% si el vendedor tiene básico) y 5% del recaudo 12 meses en alianzas. Equivale a un 5% de los ingresos de suscripción. Con 180 estudiantes son unos $3,6 M al mes que hoy no se restan en ninguna hoja. Además el básico de la asesora comercial, que tampoco está en los fijos de arranque.', 'RIESGO. Financiero: agregar fila "costo de ventas" al Excel v2 y el básico a los fijos.'),
+    ('El examen externo incluido es un costo, no solo un ingreso', 'El Excel trae el examen como ingreso ($150.000). El que viene incluido en Dreamer (A2) y Heiiuer (B2) lo paga la academia al evaluador externo y no genera ingreso. Con 63 Dreamers del escenario base son 63 exámenes de A2 en el año.', 'RIESGO. Gerencia: costo unitario del examen externo y quién lo aplica. Financiero: fila de costo.'),
+    ('Impago y deserción asumidos en cero', 'El modelo supone que todos pagan los 12 meses. En el programa actual hay cartera vencida. Si el 10% de las cuotas no entra, el equilibrio sube de 75 a unos 83 estudiantes.', 'RIESGO. Regla operativa: sin pago del periodo no hay reserva de sesiones (el sistema lo bloquea). Financiero: provisión del 5-10%.'),
+    ('La caja del pago anual se puede gastar antes de prestarse', 'Un Beginner anual pone $2.990.000 el día 1, pero son 12 meses de servicio. Si enero se paga con esa plata, en el mes 8 ese estudiante no genera ingreso y sí costo. Además, si se retira, hay que devolverle el resto en plata.', 'RIESGO. Regla recomendada: de cada anual se reserva al menos la tercera parte (los últimos 4 meses) en una cuenta aparte; el contador lo registra como ingreso diferido.'),
+    ('Devoluciones por retracto y por retiro del anual', 'Retracto: devolver en 15 días a quien se arrepiente en 5 días hábiles. Retiro del anual: se devuelve lo no usado liquidando a tarifa sin permanencia. Ambas salen de caja.', 'RIESGO. Regla: los ingresos de la primera semana de cada estudiante no se tocan hasta que pase el retracto.'),
+    ('Costo de la pasarela de pagos', 'Si las cuotas entran por tarjeta, PSE o pasarela, hay una comisión (del orden del 2% al 4% más IVA) que el modelo no tiene. No se puede trasladar al estudiante como recargo.', 'RIESGO. Financiero: definir medio de pago principal (débito automático / transferencia) y meter el costo.'),
+    ('Hora cátedra con parrilla fija puede ser relación laboral', 'Dos docentes con horario fijo de lunes a viernes, 8 horas diarias, cumpliendo instrucciones, parecen trabajadores subordinados aunque el contrato diga prestación de servicios. Si se declara laboral, el costo real es la hora más prestaciones y seguridad social (cerca de 1,5 veces).', 'RIESGO. Abogado laboral: forma de contrato de los docentes de arranque. Financiero: escenario con factor 1,5 sobre la hora cátedra.'),
+    ('La deuda acumulada no está en el modelo', 'La proyección de pagos trae unos $130 M por pagar, la mayor parte arriendo de 2025 y 2026, con compromiso de pago en abril. Gerencia decidió que lo paga la noche (~$15 M al mes). Si la noche no da ese monto, la mora cae sobre la caja de la suscripción.', 'RIESGO. Gerencia: recaudo real de la noche y costo de sus docentes; plan B con el arrendador si no alcanza.'),
+    ('Capacidad por franja, no total', 'La parrilla de enero aguanta unos 80 estudiantes en total, pero si 50 son A1 de la tarde, no caben en una sesión de 16. Las sesiones que no se pueden ofrecer se reponen: eso es un pasivo.', 'RIESGO. Comercial: cupo de venta por nivel y franja; abrir segunda sesión al pasar de 16 reservados.'),
+    ('La mezcla puede ser peor que 60/40', 'Si todos compran Beginner, el ingreso por estudiante baja de $355.000 a $299.000 y el equilibrio sube de 75 a 89.', 'RIESGO. Comercial: vender el Dreamer de frente (examen A2 incluido); financiero: sensibilidad en el Excel.'),
+    ('Pauta y costo por matrícula sin dato', 'Con $3 M de pauta y la meta de 60 matrículas en diciembre, el costo por matrícula tendría que ser de $50.000. Septiembre a noviembre tuvieron pauta y cero matrículas.', 'RIESGO. Gestor de pauta: costo por lead y leads por matrícula de los últimos 3 meses antes de confiar en la rampa.'),
+    ('IVA y tratamiento tributario de lo nuevo', 'Los servicios de educación de instituciones reconocidas por el Estado están excluidos de IVA. Diplomas, tutorías, exámenes externos y libros pueden tener tratamiento distinto.', 'PENDIENTE. Contador: confirmar IVA y retenciones de cada línea antes de facturar.'),
+    ('Diciembre y enero con fijos completos', 'Diciembre opera al 55% y enero 17 días, pero arriendo y nómina van completos. Está en el Excel v2. Lo que no está: si el 12/01 arrancan menos de 60, la caja mínima crece (con 30 son $16 M).', 'DECIDIDO (modelo). PENDIENTE: fuente de los $16 M si enero arranca con 30.'),
+])
+
+# ================= 1. FINANCIERO =================
+h('1. Preguntas del financiero')
+bloque([
+    ('¿Cuál es el punto de equilibrio?', 'A régimen (modelo completo, 3 planes, 5 docentes de planta, $40 M de fijos): 178 estudiantes. En el arranque real (fijos $20,2 M, dos docentes por hora cátedra, Beginner y Dreamer): 75 estudiantes.', 'DECIDIDO'),
+    ('¿Cuántos estudiantes el 12 de enero?', 'Meta del 18/12: 60 matrículas pagadas. Con 60 y +20 por mes, empata en febrero sin caja. Con 30, caja mínima $16 M hasta mayo.', 'DECIDIDO (meta 60)'),
+    ('¿Cuáles son los fijos de enero y de dónde salen?', 'Arriendo corriente $7,0 M; auxiliar con prestaciones ~$3,0 M y seguridad social de gerencia ~$1,4 M; pauta $3,0 M; contador, plataforma, bancos y equipo $2,8 M; anualidades $0,9 M; comunicaciones $0,3 M. Total $18,3 M más 10% de enero = $20,2 M. El sueldo de gerencia no se paga.', 'DECIDIDO. PENDIENTE: contador confirma su mensual y si el sueldo de gerencia sale de nómina.'),
+    ('¿Qué paga la suscripción y qué paga la noche?', 'La suscripción paga la casa (fijos de arriba). La noche (programa de niveles) paga la mora de arriendo, unos $15 M al mes hasta abril.', 'DECIDIDO. PENDIENTE: recaudo real de la noche.'),
+    ('¿Cómo se cobran las cuotas?', 'Por periodos mensuales con servicio, 12 por contrato. Recomendación: por adelantado al inicio de cada periodo; sin pago no hay reserva de sesiones.', 'PENDIENTE. Gerencia: confirmar cobro anticipado y día de corte.'),
+    ('¿Qué ingresos adicionales hay?', 'Examen externo $150.000 (a quien no lo tiene incluido o repite), supletorio $110.000, tutoría $50.000 por hora, libros aparte. Diplomas y certificados no se cobran.', 'DECIDIDO. PENDIENTE: precio de libros y margen.'),
+    ('¿Qué pasa con la caja en diciembre de cada año?', 'Cierre del 18/12 a enero: no se cobra al estudiante, el contrato se extiende. Ingresos de diciembre al 55%, fijos completos. El modelo lo incluye.', 'DECIDIDO'),
+    ('¿Hay preventa o anticipos?', 'No hay preventa. Hay precio de lanzamiento hasta el 11/01/2027 y pago anual de contado (paga 10, recibe 12).', 'DECIDIDO'),
+    ('¿Cuánto cuesta cada docente y cuándo se pasa a planta?', 'Hora cátedra $18.000 desde el 12/01; $20.000 el mes en que cumpla puntualidad, reportes y promedio de 8 por sesión. Parrilla completa de 2 docentes: $6,3 M al mes. Pasa a planta con dos meses seguidos de 100 horas abiertas.', 'DECIDIDO'),
+    ('¿Se puede hacer factoring de las facturas de los estudiantes?', 'No. Casi siempre es con recurso: si el estudiante no paga, la academia devuelve la plata. Sí se puede descontar una factura a una empresa (plan empresa). La vía real de caja es el crédito del estudiante con Comultrasan o Cajasan.', 'DECIDIDO'),
+    ('¿Qué se reporta al SIET y cuándo?', 'Las tarifas de la suscripción con y sin permanencia, el anual, los libros como otros cobros y los costos 2025-2026, antes del 12/01/2027. Hoy en el SIET solo está el programa de 575 h a $8.696.000.', 'PENDIENTE. Administración.'),
+])
+
+# ================= 2. COMERCIAL =================
+h('2. Objeciones del cliente y respuesta autorizada (comercial)')
+bloque([
+    ('"¿Cuánto cuesta?"', 'Se muestran siempre las dos tarifas con el mismo tamaño: contrato 12 meses $299.000 / $439.000 (lanzamiento hasta el 11/01; desde el 12/01 $329.000 / $479.000) y sin permanencia $433.550 / $636.550 (desde el 12/01 $477.050 / $694.550). Anual de contado: paga 10 y recibe 12.', 'DECIDIDO'),
+    ('"¿Por qué me amarran 12 meses?"', 'No es amarre: es una tarifa preferencial por contrato a 12 meses. Si prefiere sin permanencia, existe y se le vende. El estudiante marca en un formato cuál eligió, con las dos cifras a la vista.', 'DECIDIDO'),
+    ('"¿Y si me retiro a mitad de año?"', 'Se liquida solo el descuento recibido en los meses usados (nunca las cuotas que faltan); la fórmula exacta la fija el contrato. Además tiene 5 días hábiles de retracto con devolución en 15 días.', 'DECIDIDO (fórmula la valida el abogado)'),
+    ('"¿Qué certificado me dan?"', 'Certificado Heiiu de conocimientos académicos por cada nivel (A1, A2, B1, B2), programas registrados por la Res. 2253 de 2025, al cursar el nivel con 80% de asistencia y aprobar el examen Heiiu. Además, un diploma de asistencia por cada 160 horas. El nivel MCER lo acredita solo el examen externo.', 'DECIDIDO'),
+    ('"¿Me garantizan el A2 o el B2?"', 'No. El Dreamer incluye una presentación del examen externo de A2 y el Heiiuer una del B2, si cumple horas, nivel y plazo; el resultado depende del examen. Nunca "homologación", "suficiencia" ni "A2 en 6 meses".', 'DECIDIDO'),
+    ('"¿En cuánto tiempo llego a B2?"', 'Es una ruta, no una promesa: a ritmo pleno el Beginner llega a B2 en el mes 12, el Dreamer en el 8. Con la asistencia mínima el Beginner se queda en B1. Se muestra la escalera del reporte.', 'DECIDIDO'),
+    ('"¿Tienen garantía de aprendizaje?"', 'La suscripción no. La garantía por escrito es del programa de niveles. No se mezclan.', 'DECIDIDO'),
+    ('"No tengo 4 horas seguidas"', 'No las necesita: son sesiones de 2 horas. Beginner hasta 6 por semana (máximo 2 por día), Dreamer hasta 10. Reserva su semana hasta el viernes anterior.', 'DECIDIDO'),
+    ('"¿Y si una semana no puedo ir?"', 'No paga nada extra. Las sesiones no usadas no se acumulan. Hay un mínimo de asistencia (Beginner 4 sesiones por semana, Dreamer 8); si no lo cumple, el mes no suma horas para el examen externo incluido.', 'DECIDIDO'),
+    ('"¿Puedo congelar por viaje o vacaciones?"', 'No hay pausas ni congelamientos. El único cierre es el de diciembre, que no se cobra. Semana Santa y mitad de año la academia opera.', 'DECIDIDO'),
+    ('"¿Hay clase de prueba?"', 'No hay clase de prueba. Se ofrece visita a la sede con cita para conocer una sesión desde afuera y la asesoría por llamada.', 'DECIDIDO (regla de la casa)'),
+    ('"¿Profesores nativos?" / "¿Sirve para la visa o el trabajo?"', 'No se prometen nativos, empleo, visa ni resultados. Se habla del método, los certificados y el examen externo.', 'DECIDIDO (regla de la casa)'),
+    ('"¿Me hacen descuento?"', 'No hay descuentos. Hay precio de lanzamiento hasta el 11/01 y pago anual de contado. ¿Aplica el Fondo de Becas a la suscripción? Hoy no está decidido.', 'PENDIENTE. Gerencia: beca sí o no en la suscripción (recomendación: no en 2027; el precio ya es el bajo).'),
+    ('"¿Puedo cambiar de plan?"', 'Recomendación: subir de plan en cualquier momento (paga la diferencia desde ese periodo); bajar solo al cumplir los 12 meses.', 'PENDIENTE. Gerencia.'),
+    ('"¿Puedo cederle el cupo a alguien?"', 'No. El contrato es personal e intransferible, igual que en el programa de niveles.', 'DECIDIDO (misma regla cl. 17)'),
+    ('"Mi hijo es menor de edad"', 'Firma el representante legal. Mismo contrato, misma tarifa.', 'DECIDIDO (abogado redacta)'),
+    ('"¿Incluye el libro?"', 'No. El libro de cada nivel se compra al iniciarlo, al precio vigente; hay opción de los cuatro juntos a mejor valor.', 'DECIDIDO. PENDIENTE: precio.'),
+    ('"¿Hay horario de noche o sábado?"', 'La suscripción es de lunes a viernes de 8 a 12 y de 2 a 6. La noche sigue con el programa de niveles. Sábado no en enero.', 'DECIDIDO'),
+    ('"¿Cuántos alumnos hay por salón?"', 'Hasta 16 por sesión. Es el único dato de cupo que se da, porque consta en el modelo y en el contrato.', 'PENDIENTE. Gerencia: confirmar que 16 se dice en la venta.'),
+    ('"¿Qué es un escenario?"', 'Una situación real simulada (una entrevista, un hotel, una reunión) en la que se practica el contenido del nivel. Nunca "inmersión en escenarios reales".', 'DECIDIDO'),
+    ('"¿Puedo pagar el anual a cuotas?"', 'El anual es de contado. Si quiere cuotas, está el plan mensual, o el crédito con Comultrasan o Cajasan a tasa preferencial, con el que la academia recibe el año de contado.', 'DECIDIDO. PENDIENTE: activar el procedimiento con las cooperativas.'),
+    ('"¿Y el Heiiuer?"', 'Próxima apertura. No se vende ni se publica precio en enero. Abre cuando la parrilla tenga tres sesiones por nivel al día.', 'DECIDIDO'),
+    ('"Yo ya soy estudiante del programa de niveles, ¿me paso?"', 'Hay casos abiertos (saldos, pagarés, niveles a medias). Falta una regla única de migración: qué se abona, qué se liquida, qué certificado se entrega del programa anterior.', 'PENDIENTE. Gerencia + abogado: política de migración antes de responder a nadie por escrito.'),
+    ('"¿Puedo pagar con tarjeta?"', 'Sí, sin recargo. Nunca se menciona recargo por tarjeta ni "en efectivo" en piezas.', 'DECIDIDO (regla de la casa)'),
+    ('"¿Qué pasa si la academia cierra una sesión?"', 'Si una sesión no llega a 4 reservas se cierra con aviso el viernes y el estudiante se reubica sin costo; esa sesión se repone.', 'DECIDIDO'),
+])
+
+# ================= 3. ACADEMICO / OPERACION =================
+h('3. Preguntas de coordinación, docentes y operación')
+bloque([
+    ('¿Cómo entra un estudiante nuevo a mitad de camino si cada sesión es un escenario?', 'Las sesiones deben ser autocontenidas dentro del nivel: el contenido del nivel sigue el libro oficial, el escenario es la forma. Hace falta el mapa de escenarios por nivel y una prueba de ubicación para quien no empieza en A1.', 'PENDIENTE. Docente líder: mapa de escenarios por nivel sobre el libro. Gerencia: prueba de ubicación (costo y quién la aplica).'),
+    ('¿Cuándo se presenta el examen Heiiu de cada nivel?', 'Al completar las horas del nivel con 80% de asistencia. Falta definir fechas fijas (por ejemplo, una ventana mensual) y quién lo aplica (no el profe del grupo).', 'PENDIENTE. Coordinación.'),
+    ('¿Quién lleva el conteo de sesiones, horas y mínimos?', 'Conteo semanal visible al estudiante. Hace falta la herramienta: reservas, asistencia, horas acumuladas por nivel, diplomas de 160 h y condición del examen externo.', 'PENDIENTE. Administración: herramienta de reservas (la plataforma actual o una hoja controlada) antes del 12/01.'),
+    ('¿Cómo funciona la reserva y el no-show?', 'Reserva hasta el viernes anterior; cambios hasta 24 horas antes. Recomendación: la sesión reservada y no asistida cuenta como usada y como inasistencia.', 'PENDIENTE. Gerencia: confirmar regla de no-show.'),
+    ('¿Qué pasa si un docente falta?', 'Dos docentes en la parrilla: uno cubre al otro en la franja; si no, la sesión se repone. Falta el protocolo de reemplazo y quién lo autoriza.', 'PENDIENTE. Coordinación.'),
+    ('¿Qué debe cumplir el docente para los $20.000?', 'Las tres del mes: cero llegadas tarde (registro de la auxiliar), reportes y asistencia entregados el mismo día, promedio de 8 o más estudiantes por sesión abierta.', 'DECIDIDO'),
+    ('¿Los festivos?', 'No hay clase. El estudiante reserva otro día de la semana dentro de su tope; el contrato no se extiende por festivos (solo por el cierre de diciembre).', 'PENDIENTE. Gerencia: confirmar esta lectura.'),
+    ('¿Se mezclan estudiantes de la noche con los de la suscripción?', 'No. La suscripción es de día, lunes a viernes; la noche sigue con el programa de niveles y sus docentes.', 'DECIDIDO'),
+    ('¿Qué se le dice a los estudiantes actuales sobre 2027?', 'Nada más allá del grupo de enero. Nada sobre la situación de la empresa. La suscripción se anuncia cuando exista el contrato.', 'DECIDIDO (regla de la casa)'),
+])
+
+# ================= 4. LEGAL =================
+h('4. Legal y regulatorio')
+bloque([
+    ('¿Con qué contrato se firma?', 'Contrato propio para la suscripción, construido por el abogado desde el documento de condiciones. El de 34 cláusulas queda para el programa de niveles. Nadie firma antes.', 'PENDIENTE. Abogado.'),
+    ('¿Qué lleva toda pieza de publicidad?', 'El pie ETDH: licencia Res. 1683 de 2012, programas registrados Res. 2253 de 2025, tipo de certificado, inspección y vigilancia de la Secretaría de Educación de Bucaramanga. Y solo frases de la sección 5 del reporte.', 'DECIDIDO'),
+    ('¿Pagaré?', 'Solo por lo exigible (cuotas vencidas y liquidación), con carta de instrucciones y copia. Nunca en blanco ni por 12 meses.', 'DECIDIDO (abogado redacta)'),
+    ('¿Prórroga al vencer los 12 meses?', 'Mes a mes sin costo adicional, con cancelación por el mismo canal de la compra.', 'DECIDIDO (abogado redacta)'),
+    ('¿Datos personales en las reservas?', 'Las reservas, asistencias y conteos son datos personales: autorización de tratamiento en el contrato y acceso restringido por rol.', 'PENDIENTE. Abogado: cláusula de datos; administración: quién ve qué.'),
+    ('¿La organización por escenarios cabe en el plan de estudios registrado?', 'Consulta escrita a la Secretaría (escenarios dentro del plan registrado y jornada). Mientras tanto se vende sobre los 4 programas registrados.', 'PENDIENTE. Gerencia + abogado.'),
+    ('¿La dirección de la sede?', 'La Res. 2253 trae una dirección distinta a la del SIET y de la sede real. Corregir ante la Secretaría.', 'PENDIENTE. Gerencia.'),
+    ('¿PQR y cobranza?', 'PQR con respuesta en 15 días hábiles. Cobranza conforme a la Ley 2300 de 2023 (horarios, canales, sin acoso).', 'DECIDIDO (abogado redacta)'),
+    ('¿La comisión del vendedor es salario?', 'Si es empleado, sí (prestaciones y seguridad social). Si es contratista, honorarios contra cuenta de cobro. El contador lo define por contrato antes de la primera liquidación.', 'DECIDIDO'),
+    ('¿Los diplomas de 160 h pueden traer problemas?', 'No, si nunca se llaman "certificado", no llevan nivel y traen el pie: "Reconocimiento interno de asistencia. No es un certificado de aptitud ocupacional ni acredita nivel de inglés."', 'DECIDIDO'),
+])
+
+# ================= 5. LO QUE FALTA, EN ORDEN =================
+h('5. Las decisiones que faltan, en el orden en que las necesita el documento de condiciones')
+bloque([
+    ('Costo unitario del examen externo y quién lo aplica', 'Define el costo real del Dreamer y del Heiiuer.', 'PENDIENTE. Gerencia.'),
+    ('Cobro anticipado por periodo y regla de no-show', 'Define la caja mensual y el conteo.', 'PENDIENTE. Gerencia.'),
+    ('Beca del Fondo: aplica o no a la suscripción', 'Define qué se le dice a quien pide descuento y a las empresas aliadas.', 'PENDIENTE. Gerencia.'),
+    ('Cambio de plan (subir / bajar)', 'Va en el contrato.', 'PENDIENTE. Gerencia.'),
+    ('Política de migración de estudiantes actuales', 'Hay casos esperando respuesta.', 'PENDIENTE. Gerencia + abogado.'),
+    ('Precio de libros por nivel y paquete', 'Va al SIET como otro cobro.', 'PENDIENTE. Gerencia.'),
+    ('Recaudo real de la noche y costo de sus docentes', 'Define si la mora de arriendo queda cubierta hasta abril.', 'PENDIENTE. Gerencia.'),
+    ('Forma de contratación de los docentes de arranque', 'Define el costo real de la parrilla.', 'PENDIENTE. Abogado laboral.'),
+    ('Medio de pago principal y costo de pasarela', 'Va al Excel.', 'PENDIENTE. Financiero.'),
+    ('Herramienta de reservas y conteo', 'Sin ella no se puede operar el 12/01.', 'PENDIENTE. Administración.'),
+])
+
+d.save(OUT); print('OK', OUT)
