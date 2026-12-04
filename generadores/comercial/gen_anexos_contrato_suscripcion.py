@@ -6,7 +6,7 @@
 3. ACTA_PAZ_Y_SALVO_CIERRE_SUSCRIPCION     (clausula 18)
 4. CARTA_AVISO_VENCIMIENTO_12_PERIODOS     (clausula 17)
 Salida: recursos/comercial/contratos_matricula/SUSCRIPCION_ANEXOS/*.docx (PDF con Word). Rayas ____ para lo variable; sin corchetes.
-Festivos 2027 segun la lista entregada por gerencia el 4/12/2026 (ene 11; mar 22, 25, 26; may 1, 10, 31; jun 7; jul 5, 12, 20; ago 7, 16; oct 18; nov 1, 15; dic 8). OJO: el 12 de julio no sale del calculo de la Ley Emiliani; gerencia debe confirmarlo contra la fuente oficial.
+Festivos 2027 segun la lista entregada por gerencia el 4/12/2026 (ene 11; mar 22, 25, 26; may 1, 10, 31; jun 7; jul 5, 12, 20; ago 7, 16; oct 18; nov 1, 15; dic 8). El lunes 12 de julio es el nuevo festivo de la Virgen de Chiquinquira (9 de julio, Ley 2578 del 1/06/2026, trasladado al lunes): verificado el 4/12/2026. Colombia tiene 19 festivos desde 2026.
 """
 import os
 from docx import Document
@@ -105,7 +105,7 @@ D.tabla([
     ['Marzo', 'Lunes 22 · Jueves 25 · Viernes 26 (Semana Santa)'],
     ['Mayo', 'Lunes 10 · Lunes 31'],
     ['Junio', 'Lunes 7'],
-    ['Julio', 'Lunes 5 · Lunes 12 · Martes 20'],
+    ['Julio', 'Lunes 5 · Lunes 12 (Virgen de Chiquinquirá, nuevo festivo) · Martes 20'],
     ['Agosto', 'Lunes 16'],
     ['Octubre', 'Lunes 18'],
     ['Noviembre', 'Lunes 1 · Lunes 15'],
