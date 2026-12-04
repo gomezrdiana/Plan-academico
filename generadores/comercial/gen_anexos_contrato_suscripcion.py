@@ -6,7 +6,7 @@
 3. ACTA_PAZ_Y_SALVO_CIERRE_SUSCRIPCION     (clausula 18)
 4. CARTA_AVISO_VENCIMIENTO_12_PERIODOS     (clausula 17)
 Salida: recursos/comercial/contratos_matricula/SUSCRIPCION_ANEXOS/*.docx (PDF con Word). Rayas ____ para lo variable; sin corchetes.
-Festivos 2027 calculados con la Ley Emiliani (Semana Santa 25-26/03/2027): VERIFICAR contra el calendario oficial antes de publicar.
+Festivos 2027 segun la lista entregada por gerencia el 4/12/2026 (ene 11; mar 22, 25, 26; may 1, 10, 31; jun 7; jul 5, 12, 20; ago 7, 16; oct 18; nov 1, 15; dic 8). OJO: el 12 de julio no sale del calculo de la Ley Emiliani; gerencia debe confirmarlo contra la fuente oficial.
 """
 import os
 from docx import Document
@@ -101,17 +101,17 @@ D.h('2. Días festivos de 2027 entre semana (no hay sesiones)')
 D.t('El estudiante reserva otro día de esa misma semana dentro del tope de su plan. El contrato no se extiende por festivos.', size=9, color=GRIS)
 D.tabla([
     ['Mes', 'Festivos entre semana'],
-    ['Enero', 'Viernes 1 (Año Nuevo) · Lunes 11 (Reyes)'],
-    ['Marzo', 'Lunes 22 (San José) · Jueves 25 (Jueves Santo) · Viernes 26 (Viernes Santo)'],
-    ['Mayo', 'Lunes 10 (Ascensión) · Lunes 31 (Corpus Christi)'],
-    ['Junio', 'Lunes 7 (Sagrado Corazón)'],
-    ['Julio', 'Lunes 5 (San Pedro y San Pablo) · Martes 20 (Independencia)'],
-    ['Agosto', 'Lunes 16 (Asunción)'],
-    ['Octubre', 'Lunes 18 (Día de la Raza)'],
-    ['Noviembre', 'Lunes 1 (Todos los Santos) · Lunes 15 (Independencia de Cartagena)'],
-    ['Diciembre', 'Miércoles 8 (Inmaculada Concepción)'],
+    ['Enero', 'Lunes 11'],
+    ['Marzo', 'Lunes 22 · Jueves 25 · Viernes 26 (Semana Santa)'],
+    ['Mayo', 'Lunes 10 · Lunes 31'],
+    ['Junio', 'Lunes 7'],
+    ['Julio', 'Lunes 5 · Lunes 12 · Martes 20'],
+    ['Agosto', 'Lunes 16'],
+    ['Octubre', 'Lunes 18'],
+    ['Noviembre', 'Lunes 1 · Lunes 15'],
+    ['Diciembre', 'Miércoles 8'],
 ], [3.0, 14.4], bold_first=True)
-D.t('El 1 de mayo, el 7 de agosto y el 25 de diciembre de 2027 caen en sábado y no afectan las sesiones. La semana con más días sin sesión es la del 22 al 26 de marzo (3 festivos).', size=9, color=GRIS)
+D.t('El 1 de mayo y el 7 de agosto de 2027 caen en sábado y no afectan las sesiones; el 1 de enero y el 25 de diciembre quedan dentro del cierre de fin de año. La semana con más días sin sesión es la del 22 al 26 de marzo (3 festivos).', size=9, color=GRIS)
 
 D.h('3. Cómo se cuenta un contrato que empieza el 12 de enero de 2027')
 D.tabla([
