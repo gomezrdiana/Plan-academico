@@ -68,13 +68,13 @@ tb = d.add_table(rows=2, cols=3); tb.style = 'Table Grid'
 planes = [
     (NOMBRE_BASICO, NARF, 'Para quien tiene pocas horas libres', [
         ('Hasta 6 sesiones por semana', True, 10), 'máximo 2 al día · hasta 48 horas al mes',
-        'Mínimo de asistencia: 4 sesiones por semana', 'Examen de nivel: se paga por nivel', 'Libros: opcionales', 'Hasta 3 diplomas de asistencia al año']),
+        'Mínimo de asistencia: 4 sesiones por semana', 'Examen de nivel: se paga por nivel', 'Libros: para comprar **', 'Hasta 3 diplomas de asistencia al año']),
     ('Dreamer', AMAR, 'Para quien puede venir casi todos los días', [
         ('Hasta 10 sesiones por semana', True, 10), 'máximo 2 al día · hasta 80 horas al mes',
-        'Mínimo de asistencia: 8 sesiones por semana', 'Incluye el examen del nivel A2', 'Libros: opcionales', 'Hasta 5 diplomas de asistencia al año']),
+        'Mínimo de asistencia: 8 sesiones por semana', 'Incluye el examen del nivel A2 *', 'Libros: para comprar **', 'Hasta 5 diplomas de asistencia al año']),
     ('Heiiuer', NARF, 'Para quien quiere ir a fondo', [
         ('Hasta 15 sesiones por semana', True, 10), 'máximo 3 al día · hasta 120 horas al mes + 4 horas de tutoría personal',
-        'Mínimo de asistencia: 10 sesiones por semana', 'Incluye el examen del nivel B2', 'Libros de A1, A2 y B1 incluidos', 'Hasta 9 diplomas de asistencia al año']),
+        'Mínimo de asistencia: 10 sesiones por semana', 'Incluye el examen del nivel B2 *', 'Libros de A1, A2 y B1 incluidos', 'Hasta 9 diplomas de asistencia al año']),
 ]
 for j, (nombre, color, para, lineas) in enumerate(planes):
     c = tb.rows[0].cells[j]; shd(c, color); c.width = Cm(8.7)
@@ -97,7 +97,8 @@ for j, h in enumerate(hdr):
 for i, fila in enumerate(filas, 1):
     for j, v in enumerate(fila):
         c = pt.rows[i].cells[j]; c.width = Cm(anchos[j]); cell_text(c, [(v, j == 0 or True, 9.5)], center=(j > 0))
-t('El precio de lanzamiento se conserva durante los 12 meses del contrato. Anual de contado: paga 10 meses y recibe 12. Se acepta crédito educativo con las entidades aliadas y tarjeta sin recargo.', size=8, color=GRIS, after=4)
+t('El precio de lanzamiento se conserva durante los 12 meses del contrato. Anual de contado: paga 10 meses y recibe 12. Se acepta crédito educativo con las entidades aliadas y tarjeta sin recargo.', size=8, color=GRIS, after=1)
+t('* El examen incluido se presenta sin costo si completa las horas del nivel dentro del plazo del plan: Dreamer, 200 horas en máximo 6 meses; Heiiuer, 575 horas en máximo 12 meses. Fuera del plazo tiene el valor del derecho de examen.   ** El libro no es obligatorio: todos los estudiantes reciben la hoja de ruta de cada escenario. Libros: A1 $215.000, A2 $215.000, B1 $165.000, los tres $500.000, pagaderos en cuotas con la mensualidad.', size=7.5, color=GRIS, after=4)
 
 # ---------- cómo funciona + escalera ----------
 two = d.add_table(rows=1, cols=2)
@@ -105,7 +106,7 @@ izq, der = two.rows[0].cells; izq.width = Cm(12.6); der.width = Cm(13.4)
 cell_text(izq, [
     ('CÓMO FUNCIONA', True, 10),
     '1. Prueba de ubicación: entra en su nivel (A1, A2, B1 o B2) el día que quiera.',
-    '2. Cada semana reserva sus sesiones dentro de su plan. Cada sesión es un escenario distinto: una entrevista, un hotel, una reunión de trabajo.',
+    '2. Cada semana reserva sus sesiones dentro de su plan. Cada sesión es un escenario distinto: una entrevista, un hotel, una reunión de trabajo, entre muchos otros.',
     '3. En cada sesión: 20 minutos de guía del docente y 100 de práctica real, con corrección en el uso. Recibe la hoja de ruta de cada escenario.',
     '4. Completa las horas y los contenidos de su nivel, con su portafolio de videos, y presenta el examen de nivel. Si aprueba, recibe su certificado y sigue al siguiente nivel sin cambiar de salón ni de horario.',
     '5. Cada 160 horas de práctica recibe un diploma de asistencia. Cada sesión empieza con la virtud de la quincena: aquí se forma el carácter tanto como el inglés.',
