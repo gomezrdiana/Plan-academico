@@ -117,7 +117,7 @@ D.tabla([
     ['Dreamer', '$479.000', '$694.550', '$4.790.000'],
     ['Heiiuer', '$699.000', '$1.013.550', '$6.990.000'],
 ], [2.6, 4.6, 4.6, 5.4], bold_first_col=True)
-D.t('Los valores no incluyen los libros (punto 6) ni los exámenes de nivel que no estén incluidos en su plan (punto 5). Se aceptan transferencia, tarjeta débito y crédito sin recargo, y crédito educativo con las entidades aliadas.', size=9, color=GRIS)
+D.t('Los valores no incluyen el material de trabajo anual ni los libros (punto 6), ni los exámenes de nivel que no estén incluidos en su plan (punto 5). Se aceptan transferencia, tarjeta débito y crédito sin recargo, y crédito educativo con las entidades aliadas.', size=9, color=GRIS)
 
 D.h('4. Cómo funciona mes a mes')
 D.n(1, 'El contrato comprende doce periodos mensuales con servicio. Cada periodo se paga por adelantado, al inicio del periodo. Sin el pago del periodo no es posible reservar sesiones.')
@@ -140,8 +140,9 @@ D.tabla([
 D.t('El resultado del examen depende del desempeño del estudiante. Quien no lo presente en la fecha programada puede solicitar supletorio ($110.000); quien no lo apruebe puede acogerse a la política de recuperación vigente. '
     'El diploma de asistencia es un reconocimiento interno: no es un certificado de aptitud ocupacional ni acredita nivel de inglés. La academia no certifica niveles del Marco Común Europeo; sus programas están referenciados a él.', size=9, color=GRIS)
 
-D.h('6. Libros')
-D.t('El libro de cada nivel se adquiere al iniciar el nivel, al precio vigente informado en la sede. Existe la opción de adquirir los libros de los cuatro niveles juntos a un mejor valor.')
+D.h('6. Material de trabajo y libros')
+D.n(1, 'Material de trabajo: $50.000 por año de contrato, que se paga al inicio junto con el primer periodo. Cubre la hoja de ruta de cada semana (vocabulario, estructuras, su rol en el escenario, lo que debe preparar y la tarea). Si se retira antes del año, se le devuelve la parte de los periodos no iniciados.')
+D.n(2, 'Libro del nivel: opcional y recomendado. Se adquiere al iniciar el nivel: A1 $215.000, A2 $215.000, B1 $165.000; el nivel B2 no tiene libro. Los tres juntos: $500.000. Quien no lo adquiera recibe igual la hoja de ruta semanal y puede presentar el examen y certificar su nivel.')
 
 d.add_page_break()
 D.h('7. Retiro, retracto y permanencia', before=0)

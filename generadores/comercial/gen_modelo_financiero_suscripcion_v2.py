@@ -46,6 +46,20 @@ for r, v in zip((6, 7, 8), (329000, 479000, 699000)):
     ws[f'I{r}'] = v; ws[f'J{r}'] = f'=I{r}*1.45'; ws[f'K{r}'] = f'=I{r}*10'
     for col in 'IJK':
         ws[f'{col}{r}'].number_format = '"$"#,##0'; ws[f'{col}{r}'].border = copy(ws[f'H{r}'].border)
+ws['A29'] = 'Material de trabajo ($50.000 por estudiante al año, todos)'; ws['B29'] = 50000; ws['C29'] = 'todos los suscriptores / 12'
+for col, est in zip('DEF', ('C15', 'D15', 'E15')):
+    ws[f'{col}29'] = f'={est}*B29/12'
+ws['A30'] = 'Libros opcionales (supuesto: 25% compra 1 libro al año, precio promedio $198.000)'; ws['B30'] = 198000; ws['C30'] = '25% de los suscriptores / 12'
+for col, est in zip('DEF', ('C15', 'D15', 'E15')):
+    ws[f'{col}30'] = f'={est}*0.25*B30/12'
+for col in 'DEF':
+    ws[f'{col}28'] = f'=SUM({col}25:{col}27)+{col}29+{col}30'
+for rr in (29, 30):
+    for col in 'BDEF':
+        ws[f'{col}{rr}'].number_format = '"$"#,##0'
+        ws[f'{col}{rr}'].border = copy(ws['B27'].border)
+    ws[f'A{rr}'].border = copy(ws['A27'].border); ws[f'C{rr}'].border = copy(ws['C27'].border)
+ws['A28'] = 'TOTAL INGRESOS COMPLEMENTARIOS MENSUALES (incluye material y libros, filas 29-30)'
 ws['A9'] = 'Decisión 3/12/2026: los precios de lanzamiento aplican a contratos firmados hasta el 11/01/2027 y se conservan los 12 meses; desde el 12/01 rigen los de las columnas I-K. Sesiones por bandas (Básica A1-A2, Avanzada B1-B2): los tres planes se venden desde el 12/01. Próxima revisión de precios: octubre de 2027.'
 ws['A9'].font = Font(italic=True, color='777777')
 

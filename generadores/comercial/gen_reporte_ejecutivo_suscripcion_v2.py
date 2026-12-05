@@ -179,7 +179,7 @@ for x in [
     'Cobro: cada periodo se paga por adelantado; sin pago no hay reserva de sesiones. Sesión reservada y no asistida cuenta como usada y como inasistencia (cancelación libre hasta 24 h antes).',
     'Cambio de plan: subir en cualquier momento pagando la diferencia; bajar solo al cumplir los 12 meses. Festivos: no hay clase y el estudiante reserva otro día de esa semana.',
     'El Fondo de Becas no aplica a la suscripción en 2027. Migración desde el programa de niveles: lo pagado y no cursado se abona a mensualidades, lo pendiente se paga primero, el contrato anterior cierra a paz y salvo.',
-    'Libros: aparte, al precio vigente. Se compra el del nivel al iniciarlo; opción de llevar los cuatro juntos a mejor valor. Se reportan al SIET como otros cobros.',
+    'Libros: el docente los usa para el mapa de contenidos; el estudiante los compra si quiere (A1 $215.000, A2 $215.000, B1 $165.000; B2 no tiene libro; los tres $500.000). Todos reciben la hoja de ruta semanal del escenario. Material de trabajo $50.000 por año, al inicio; en retiro se devuelve lo no iniciado. Libros y material se reportan al SIET como otros cobros.',
     'Quien termina B2 antes del mes 12 sigue en sesiones de práctica de su nivel hasta completar los 12 periodos. El contrato es por 12 meses.',
     'Cierre vacacional: solo diciembre (del 18 de diciembre al inicio de clases de enero). Semana Santa y mitad de año la academia opera con normalidad.',
     'Contrato propio para este programa, construido por el abogado a partir de este documento. El contrato de 34 cláusulas sigue siendo el del programa de niveles.',
@@ -266,7 +266,7 @@ tabla([
     ['Si arrancan 60 y entran 20 por mes', 'Empata en febrero; la caja baja menos de $3 M'],
     ['Meta y mínimo (decisión de gerencia, reversada el 3/12 noche)', 'Meta: 60 matrículas pagadas para el 12/01. El 18/12 ya no es fecha de cierre de la empresa: se sigue vendiendo en diciembre y enero. Mínimo para abrir el 12/01: 30 pagadas al 11/01; si no, se abre el 18/01 con lo que haya. La noche va a la mora de arriendo, no a los fijos. Fuente de la caja si enero arranca corto: sin identificar'],
 ], [7.2, 10.6], primera_col_bold=True)
-t('Complementarios: exámenes de nivel $150.000 / $150.000 / $200.000 / $300.000, supletorio $110.000, tutoría $50.000 por hora. La deuda acumulada de la proyección de pagos no se paga con los márgenes del programa en 2027: es una negociación aparte con el arrendador y el contador.', size=9, color=GRIS)
+t('Complementarios: exámenes de nivel $150.000 / $150.000 / $200.000 / $300.000, supletorio $110.000, tutoría $50.000 por hora, material de trabajo $50.000 por año, libros opcionales $215.000 / $215.000 / $165.000. La deuda acumulada de la proyección de pagos no se paga con los márgenes del programa en 2027: es una negociación aparte con el arrendador y el contador.', size=9, color=GRIS)
 
 # ================= 8. PENDIENTES =================
 h('8. Qué falta para terminar el documento y arrancar')
@@ -275,7 +275,7 @@ tabla([
     ['Gerencia', 'Tarifa sin permanencia: queda en +45% (la revisión SIC la defiende porque cae en el rango del precio histórico por hora). Gerencia mencionó +60%: subirla a $526.400 la saca de ese rango y debilita la defensa. Confirmar 45%', '____ /12'],
     ['Gerencia', 'Aporte neto mensual de los programas de la noche (recaudo de cuotas menos docentes nocturnos): dato para la hoja Arranque_Escalonado', '____ /12'],
     ['Gerencia', 'Fijos de enero: cuáles de los tres grandes (arriendo, nómina administrativa, pauta) se tocan y en cuánto', '____ /12'],
-    ['Gerencia', 'Precio de venta de los libros por nivel y del paquete de los cuatro; básico de la asesora comercial para los fijos; fuente de la caja si enero arranca con menos de 60', '____ /12'],
+    ['Gerencia', 'Básico de la asesora comercial para los fijos; fuente de la caja si enero arranca con menos de 60; docente líder de planta sí o no', '____ /12'],
     ['Gerencia', 'Herramienta nueva de reservas, asistencia y conteo funcionando el 12/01; mientras tanto, formulario y hoja de la auxiliar', 'antes del 12/01/2027'],
     ['Gerencia', 'Calendario 2027 publicado antes de la primera matrícula: cierre del 18/12/2027 al inicio de clases de enero de 2028; festivos sin clase', 'antes de vender'],
     ['Gerencia + docente líder', 'Parrilla de enero firmada: bloques de 2 horas por nivel, mañana y tarde, y qué docente cubre cada bloque', '____ /12'],
@@ -284,7 +284,7 @@ tabla([
     ['Gerencia + abogado', 'Consulta escrita a la Secretaría de Educación: escenarios dentro del plan de estudios registrado y jornada. (A1/A2 bajo 160 h es de baja prioridad: la propia Secretaría los registró así)', '____ /12'],
     ['Administración', 'Reportar al SIET los costos 2025-2026 y los precios de la suscripción; corregir la dirección de la sede (Res. 2253 vs SIET)', 'antes del 12/01/2027'],
     ['Comercial', 'Corregir en las dos propuestas B2B que citan "Resolución 1581-1131" (es la Res. 2253 de 2025). Todo material nuevo del programa usa solo las frases de la sección 5 y lleva el pie ETDH', 'antes de publicar'],
-    ['Docente líder', 'Mapa escenario → módulos del libro por nivel para las dos bandas; rol o franja de arranque para el A1 que empieza de cero; prueba de ubicación', 'antes del 12/01/2027'],
+    ['Docente líder', 'Mapa escenario → módulos del libro por nivel para las dos bandas; hoja de ruta semanal; ciclos de 12 semanas con escenarios que no se repiten en el año y cierre de ciclo; rol de arranque para el A1 que empieza de cero; prueba de ubicación', 'antes del 12/01/2027'],
     ['Académico', 'Examen Heiiu por nivel con su rúbrica; conteo semanal de sesiones y horas por estudiante', 'antes del 12/01/2027'],
 ], [3.0, 11.3, 3.5])
 
