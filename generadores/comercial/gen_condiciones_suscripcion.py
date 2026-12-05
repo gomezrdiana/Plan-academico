@@ -143,7 +143,7 @@ D.t('El resultado del examen depende del desempeño del estudiante. Quien no lo 
 
 D.h('6. Material de trabajo y libros')
 D.n(1, 'Material de trabajo: $50.000 por año de contrato, que se paga al inicio junto con el primer periodo. Cubre la hoja de ruta de cada semana (vocabulario, estructuras, su rol en el escenario, lo que debe preparar y la tarea). Si se retira antes del año, se le devuelve la parte de los periodos no iniciados.')
-D.n(2, 'Libro del nivel: opcional y recomendado. Se adquiere al iniciar el nivel: A1 $215.000, A2 $215.000, B1 $165.000; el nivel B2 no tiene libro. Los tres juntos: $500.000. Quien no lo adquiera recibe igual la hoja de ruta semanal y puede presentar el examen y certificar su nivel.')
+D.n(2, 'Libro del nivel: opcional y recomendado. A1 $215.000, A2 $215.000, B1 $165.000; el nivel B2 no tiene libro. Los tres juntos: $500.000. Un libro puede pagarse en hasta 2 cuotas mensuales y el paquete en hasta 5 cuotas de $100.000, junto con la mensualidad; cada libro se entrega al iniciar su nivel y una vez pagado. En caso de retiro solo se cobran los libros ya entregados. Quien no adquiera el libro recibe igual la hoja de ruta semanal y puede presentar el examen y certificar su nivel.')
 
 d.add_page_break()
 D.h('7. Retiro, retracto y permanencia', before=0)

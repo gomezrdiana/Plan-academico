@@ -68,7 +68,7 @@ SECCIONES = [
         ('Al cumplir 12 meses', 'Sigue mes a mes al mismo valor, sin costo adicional; se cancela por el mismo canal. Aviso 30 días antes.'),
         ('Cambio de plan', 'Subir en cualquier momento pagando la diferencia. Bajar solo al cumplir los 12 meses.'),
         ('Quien termina B2 antes', 'Sigue en sesiones de práctica de su nivel; el contrato es por 12 meses.'),
-        ('Libros y material', 'El libro lo usa el docente para el mapa de contenidos; el estudiante lo compra si quiere: A1 $215.000, A2 $215.000, B1 $165.000 (B2 no tiene libro); los tres juntos $500.000. Todos reciben la hoja de ruta semanal del escenario. Material de trabajo: $50.000 por año, al inicio; en retiro se devuelve lo no iniciado.'),
+        ('Libros y material', 'El libro lo usa el docente para el mapa de contenidos; el estudiante lo compra si quiere: A1 $215.000, A2 $215.000, B1 $165.000 (B2 no tiene libro); los tres juntos $500.000. Un libro en hasta 2 cuotas, el paquete en hasta 5 cuotas de $100.000 con la mensualidad; cada libro se entrega al iniciar su nivel. Todos reciben la hoja de ruta semanal del escenario. Material de trabajo: $50.000 por año, al inicio; en retiro se devuelve lo no iniciado.'),
         ('Estudiantes del programa de niveles', 'Lo pagado y no cursado se abona a mensualidades; lo pendiente se paga primero; el contrato anterior cierra a paz y salvo con acta de migración.'),
         ('Contrato', 'Contrato propio de 26 cláusulas (borrador para el abogado). El de 34 cláusulas queda para el programa de niveles. Intransferible; menores firman con representante legal.'),
     ]),
