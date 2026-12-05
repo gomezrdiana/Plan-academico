@@ -34,7 +34,7 @@
   .card.dreamer li::before { background: var(--ama); }
   .card.heiiuer li::before { background: #8f2b02; }
   .card li.yes { font-weight: 700; }
-  .tag { display:inline-block; font-size: 7pt; font-weight: 700; color: var(--nar); background: var(--crema); border: 1px solid #f3d9c8; border-radius: 999px; padding: 0 6px; margin-left: 3px; vertical-align: middle; }
+  .tag, .card .big span .tag { display:inline-block; font-size: 7pt; font-weight: 700; color: var(--nar); background: var(--crema); border: 1px solid #f3d9c8; border-radius: 999px; padding: 0 6px; margin-left: 3px; vertical-align: middle; line-height: 1.4; }
   h2 { font-size: 9.8pt; color: var(--nar); margin: 0 0 4px; font-weight: 800; letter-spacing: .2px; }
   table.precios { width:100%; border-collapse: collapse; margin-bottom: 3px; }
   table.precios th, table.precios td { border: 1px solid var(--linea); padding: 3px 6px; text-align:center; font-size: 9pt; font-weight: 700; }
@@ -45,7 +45,7 @@
   .pay { font-size: 7.3pt; color: var(--gris); margin: 0 0 6px; }
   .two { display:grid; grid-template-columns: 1.05fr 1fr; gap: 12px; margin-bottom: 5px; }
   ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; }
-  ol.steps li { counter-increment: s; position: relative; padding: 0 0 4px 26px; font-size: 8.2pt; }
+  ol.steps li { counter-increment: s; position: relative; padding: 1px 0 6px 26px; font-size: 8.2pt; min-height: 24px; }
   ol.steps li::before { content: counter(s); position:absolute; left:0; top:0; width: 19px; height: 19px; border-radius: 50%; background: var(--nar); color:#fff; font-weight: 800; font-size: 9pt; display:flex; align-items:center; justify-content:center; }
   table.ruta { width:100%; border-collapse: collapse; }
   table.ruta th, table.ruta td { border: 1px solid var(--linea); padding: 3px 6px; text-align:center; font-size: 8.4pt; }
@@ -78,7 +78,7 @@
       <ul>
         <li>Mínimo de asistencia: 4 sesiones por semana <span class="tag">2</span></li>
         <li>Examen de nivel: se paga por nivel <span class="tag">3</span></li>
-        <li>Libros: para comprar <span class="tag">4</span></li>
+        <li>Libro del nivel <span class="tag">4</span></li>
         <li>Hasta 3 diplomas de asistencia al año <span class="tag">5</span></li>
       </ul>
     </div>
@@ -88,12 +88,12 @@
       <ul>
         <li>Mínimo de asistencia: 8 sesiones por semana <span class="tag">2</span></li>
         <li class="yes">Incluye el examen del nivel A2 <span class="tag">3</span></li>
-        <li>Libros: para comprar <span class="tag">4</span></li>
+        <li>Libro del nivel <span class="tag">4</span></li>
         <li>Hasta 5 diplomas de asistencia al año <span class="tag">5</span></li>
       </ul>
     </div>
     <div class="card heiiuer">
-      <div class="top"><div class="name">HEIIUER</div><div class="for">Para quien quiere ir a fondo</div></div>
+      <div class="top"><div class="name">HEIIUER</div><div class="for">Para quien quiere darla toda</div></div>
       <div class="big"><b>15</b><span>sesiones por semana <span class="tag">1</span><br>máximo 3 al día · hasta 120 horas al mes + 4 horas de tutoría personal</span></div>
       <ul>
         <li>Mínimo de asistencia: 10 sesiones por semana <span class="tag">2</span></li>
@@ -142,7 +142,7 @@
     <p><b>(1)</b> Las sesiones se reservan cada semana dentro de la parrilla publicada; las no usadas no se acumulan. Si una sesión no alcanza 4 reservas, se le reubica sin costo y la sesión se repone.</p>
     <p><b>(2)</b> El mínimo de asistencia no genera ningún cobro. En Dreamer y Heiiuer, el mes en que no se cumple no suma horas para el examen incluido.</p>
     <p><b>(3)</b> Examen incluido: Dreamer, el del nivel A2 si completa 200 horas asistidas en máximo 6 meses; Heiiuer, el del nivel B2 si completa 575 horas en máximo 12 meses. Fuera del plazo, o en los demás niveles, el derecho de examen es A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000. El certificado del nivel se expide al aprobar el examen, con las horas y los contenidos del nivel completos.</p>
-    <p><b>(4)</b> El libro no es obligatorio: todos reciben la hoja de ruta digital de cada escenario. Libros: A1 $215.000, A2 $215.000, B1 $165.000 (B2 no tiene libro); los tres $500.000; en cuotas con la mensualidad.</p>
+    <p><b>(4)</b> Libros: A1 $215.000, A2 $215.000, B1 $165.000 (el nivel B2 no tiene libro). Cada libro se adquiere al iniciar su nivel y puede pagarse en 2 cuotas con la mensualidad. Los tres juntos, pagados de una vez: $500.000. Además, todos reciben la hoja de ruta digital de cada escenario.</p>
     <p><b>(5)</b> El diploma de asistencia es un reconocimiento interno por cada 160 horas de práctica; no es un certificado de aptitud ocupacional ni acredita nivel de inglés.</p>
     <p><b>(6)</b> El precio de lanzamiento se conserva los 12 meses del contrato. Anual de contado: paga 10 meses y recibe 12; en retiro, los meses cursados se liquidan a tarifa sin permanencia y se devuelve el resto. Contrato a 12 meses: en retiro solo se liquida el beneficio recibido por la tarifa preferencial, nunca las cuotas faltantes. Retracto: 5 días hábiles. Material de trabajo $50.000 (kit de bienvenida y hojas de ruta digitales), incluido en Heiiuer.</p>
   </section>

@@ -68,11 +68,11 @@ tb = d.add_table(rows=2, cols=3); tb.style = 'Table Grid'
 planes = [
     (NOMBRE_BASICO, NARF, 'Para quien tiene pocas horas libres', [
         ('Hasta 6 sesiones por semana (1)', True, 10), 'máximo 2 al día · hasta 48 horas al mes',
-        'Mínimo de asistencia: 4 sesiones por semana (2)', 'Examen de nivel: se paga por nivel (3)', 'Libros: para comprar (4)', 'Hasta 3 diplomas de asistencia al año (5)']),
+        'Mínimo de asistencia: 4 sesiones por semana (2)', 'Examen de nivel: se paga por nivel (3)', 'Libro del nivel (4)', 'Hasta 3 diplomas de asistencia al año (5)']),
     ('Dreamer', AMAR, 'Para quien puede venir casi todos los días', [
         ('Hasta 10 sesiones por semana (1)', True, 10), 'máximo 2 al día · hasta 80 horas al mes',
-        'Mínimo de asistencia: 8 sesiones por semana (2)', 'Incluye el examen del nivel A2 (3)', 'Libros: para comprar (4)', 'Hasta 5 diplomas de asistencia al año (5)']),
-    ('Heiiuer', NARF, 'Para quien quiere ir a fondo', [
+        'Mínimo de asistencia: 8 sesiones por semana (2)', 'Incluye el examen del nivel A2 (3)', 'Libro del nivel (4)', 'Hasta 5 diplomas de asistencia al año (5)']),
+    ('Heiiuer', NARF, 'Para quien quiere darla toda', [
         ('Hasta 15 sesiones por semana (1)', True, 10), 'máximo 3 al día · hasta 120 horas al mes + 4 horas de tutoría personal',
         'Mínimo de asistencia: 10 sesiones por semana (2)', 'Incluye el examen del nivel B2 (3)', 'Libros de A1, A2 y B1 incluidos (4)', 'Hasta 9 diplomas de asistencia al año (5)']),
 ]
@@ -134,7 +134,7 @@ for n_ in [
     '(1) Las sesiones se reservan cada semana dentro de la parrilla publicada; las no usadas no se acumulan. Si una sesión no alcanza 4 reservas, se le reubica sin costo y la sesión se repone.',
     '(2) El mínimo de asistencia no genera ningún cobro. En Dreamer y Heiiuer, el mes en que no se cumple no suma horas para el examen incluido.',
     '(3) Examen incluido: Dreamer, el del nivel A2 si completa 200 horas asistidas en máximo 6 meses; Heiiuer, el del nivel B2 si completa 575 horas en máximo 12 meses. Fuera del plazo, o en los demás niveles, el derecho de examen es A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000. El certificado del nivel se expide al aprobar el examen, con las horas y los contenidos del nivel completos.',
-    '(4) El libro no es obligatorio: todos reciben la hoja de ruta digital de cada escenario. Libros: A1 $215.000, A2 $215.000, B1 $165.000 (B2 no tiene libro); los tres $500.000; en cuotas con la mensualidad.',
+    '(4) Libros: A1 $215.000, A2 $215.000, B1 $165.000 (el nivel B2 no tiene libro). Cada libro se adquiere al iniciar su nivel y puede pagarse en 2 cuotas con la mensualidad. Los tres juntos, pagados de una vez: $500.000. Además, todos reciben la hoja de ruta digital de cada escenario.',
     '(5) El diploma de asistencia es un reconocimiento interno por cada 160 horas de práctica; no es un certificado de aptitud ocupacional ni acredita nivel de inglés.',
     '(6) El precio de lanzamiento se conserva los 12 meses del contrato. Anual de contado: paga 10 meses y recibe 12; en retiro, los meses cursados se liquidan a tarifa sin permanencia y se devuelve el resto. Contrato a 12 meses: en retiro solo se liquida el beneficio recibido por la tarifa preferencial, nunca las cuotas faltantes. Retracto: 5 días hábiles. Material de trabajo $50.000 (kit de bienvenida y hojas de ruta digitales), incluido en Heiiuer.',
 ]:
