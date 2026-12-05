@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Elige tu ritmo</title>
+<style>
+  @page { size: Letter landscape; margin: 6mm 8mm; }
+  :root { --nar:#E54C09; --ama:#FBC900; --crema:#FFF8E7; --gris:#5f5f5f; --linea:#e8e2d6; --tinta:#222; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", Calibri, Arial, sans-serif; color: var(--tinta); font-size: 8.6pt; line-height: 1.2; }
+  .wrap { width: 100%; }
+  header { display:flex; align-items:flex-end; justify-content:space-between; border-bottom: 3px solid var(--nar); padding-bottom: 4px; margin-bottom: 8px; }
+  .logo { font-weight: 800; font-size: 20pt; color: var(--nar); letter-spacing: -0.5px; line-height: 1; }
+  .logo small { display:block; font-weight: 400; font-size: 7.5pt; color: var(--gris); letter-spacing: 2px; margin-top: 2px; }
+  h1 { margin:0; font-size: 20pt; color: var(--nar); font-weight: 800; letter-spacing: -0.3px; text-align:right; line-height:1; }
+  h1 small { display:block; font-size: 8.5pt; color: var(--gris); font-weight: 400; margin-top: 3px; letter-spacing: 0; }
+  .cards { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+  .card { border-radius: 12px; overflow:hidden; border: 1px solid var(--linea); background: #fff; }
+  .card .top { padding: 7px 10px 6px; color:#fff; }
+  .card.explorer .top { background: linear-gradient(135deg, #f0661f, var(--nar)); }
+  .card.dreamer .top { background: linear-gradient(135deg, #ffd43b, var(--ama)); color: #3a2a00; }
+  .card.heiiuer .top { background: linear-gradient(135deg, #c93f05, #8f2b02); }
+  .card .top .name { font-size: 15pt; font-weight: 800; letter-spacing: 0.5px; line-height: 1; }
+  .card .top .for { font-size: 8pt; opacity: .92; margin-top: 2px; }
+  .card .big { display:flex; align-items:baseline; gap: 6px; padding: 5px 10px 0; }
+  .card .big b { font-size: 22pt; font-weight: 800; color: var(--nar); line-height: 1; }
+  .card.dreamer .big b { color: #b58600; }
+  .card.heiiuer .big b { color: #8f2b02; }
+  .card .big span { font-size: 8.5pt; color: var(--gris); }
+  .card ul { list-style:none; margin: 0; padding: 3px 10px 6px; }
+  .card li { padding: 2px 0 2px 14px; position: relative; border-top: 1px dashed var(--linea); font-size: 8.2pt; }
+  .card li:first-child { border-top: 0; }
+  .card li::before { content:""; position:absolute; left:0; top: 8px; width: 7px; height: 7px; border-radius: 50%; background: var(--nar); }
+  .card.dreamer li::before { background: var(--ama); }
+  .card.heiiuer li::before { background: #8f2b02; }
+  .card li.yes { font-weight: 700; }
+  .tag { display:inline-block; font-size: 7pt; font-weight: 700; color: var(--nar); background: var(--crema); border: 1px solid #f3d9c8; border-radius: 999px; padding: 0 6px; margin-left: 3px; vertical-align: middle; }
+  h2 { font-size: 9.8pt; color: var(--nar); margin: 0 0 4px; font-weight: 800; letter-spacing: .2px; }
+  table.precios { width:100%; border-collapse: collapse; margin-bottom: 3px; }
+  table.precios th, table.precios td { border: 1px solid var(--linea); padding: 3px 6px; text-align:center; font-size: 9pt; font-weight: 700; }
+  table.precios th { background: var(--crema); font-size: 7.6pt; line-height: 1.15; }
+  table.precios th.group { background: var(--nar); color:#fff; font-size: 7.8pt; letter-spacing: .3px; }
+  table.precios th.group.later { background: #8f2b02; }
+  table.precios td:first-child { text-align:left; font-weight: 800; }
+  .pay { font-size: 7.3pt; color: var(--gris); margin: 0 0 6px; }
+  .two { display:grid; grid-template-columns: 1.05fr 1fr; gap: 12px; margin-bottom: 5px; }
+  ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; }
+  ol.steps li { counter-increment: s; position: relative; padding: 0 0 4px 26px; font-size: 8.2pt; }
+  ol.steps li::before { content: counter(s); position:absolute; left:0; top:0; width: 19px; height: 19px; border-radius: 50%; background: var(--nar); color:#fff; font-weight: 800; font-size: 9pt; display:flex; align-items:center; justify-content:center; }
+  table.ruta { width:100%; border-collapse: collapse; }
+  table.ruta th, table.ruta td { border: 1px solid var(--linea); padding: 3px 6px; text-align:center; font-size: 8.4pt; }
+  table.ruta th { background: var(--crema); }
+  table.ruta td:first-child { text-align:left; font-weight: 700; }
+  .chip { display:inline-block; min-width: 54px; padding: 2px 7px; border-radius: 999px; font-weight: 700; font-size: 8.4pt; }
+  .c1 { background: #fde9df; color: #8f2b02; }
+  .c2 { background: #fff3bf; color: #6b4e00; }
+  .c3 { background: #f6d2c2; color: #6a1f00; }
+  .ruta-note { font-size: 7.6pt; color: var(--gris); margin-top: 5px; }
+  .notas { border-top: 1px solid var(--linea); padding-top: 4px; column-count: 2; column-gap: 14px; font-size: 6.5pt; color: var(--gris); line-height: 1.18; }
+  .notas b { color: var(--nar); }
+  .notas p { margin: 0 0 2px; break-inside: avoid; }
+  footer { margin-top: 4px; font-size: 6pt; color: #777; text-align:center; line-height: 1.25; }
+  .cards { margin-bottom: 6px; }
+  header { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">heiiu<small>· ENGLISH ACADEMY ·</small></div>
+    <h1>INGLÉS POR SESIONES: ELIGE TU RITMO<small>Programa por suscripción · Sesiones de 2 horas que usted reserva cada semana · Lunes a viernes, 8:00 a 12:00 y 2:00 a 6:00 · Inicio de clases: 12 de enero de 2027</small></h1>
+  </header>
+
+  <section class="cards">
+    <div class="card explorer">
+      <div class="top"><div class="name">EXPLORER</div><div class="for">Para quien tiene pocas horas libres</div></div>
+      <div class="big"><b>6</b><span>sesiones por semana <span class="tag">1</span><br>máximo 2 al día · hasta 48 horas al mes</span></div>
+      <ul>
+        <li>Mínimo de asistencia: 4 sesiones por semana <span class="tag">2</span></li>
+        <li>Examen de nivel: se paga por nivel <span class="tag">3</span></li>
+        <li>Libros: para comprar <span class="tag">4</span></li>
+        <li>Hasta 3 diplomas de asistencia al año <span class="tag">5</span></li>
+      </ul>
+    </div>
+    <div class="card dreamer">
+      <div class="top"><div class="name">DREAMER</div><div class="for">Para quien puede venir casi todos los días</div></div>
+      <div class="big"><b>10</b><span>sesiones por semana <span class="tag">1</span><br>máximo 2 al día · hasta 80 horas al mes</span></div>
+      <ul>
+        <li>Mínimo de asistencia: 8 sesiones por semana <span class="tag">2</span></li>
+        <li class="yes">Incluye el examen del nivel A2 <span class="tag">3</span></li>
+        <li>Libros: para comprar <span class="tag">4</span></li>
+        <li>Hasta 5 diplomas de asistencia al año <span class="tag">5</span></li>
+      </ul>
+    </div>
+    <div class="card heiiuer">
+      <div class="top"><div class="name">HEIIUER</div><div class="for">Para quien quiere ir a fondo</div></div>
+      <div class="big"><b>15</b><span>sesiones por semana <span class="tag">1</span><br>máximo 3 al día · hasta 120 horas al mes + 4 horas de tutoría personal</span></div>
+      <ul>
+        <li>Mínimo de asistencia: 10 sesiones por semana <span class="tag">2</span></li>
+        <li class="yes">Incluye el examen del nivel B2 <span class="tag">3</span></li>
+        <li class="yes">Libros de A1, A2 y B1 incluidos <span class="tag">4</span></li>
+        <li>Hasta 9 diplomas de asistencia al año <span class="tag">5</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <h2>PRECIOS <span class="tag">6</span> &nbsp;USTED ELIGE ENTRE DOS TARIFAS, LAS DOS CON LAS MISMAS CONDICIONES DE VISIBILIDAD</h2>
+  <table class="precios">
+    <tr><th rowspan="2" style="width:11%">Plan</th><th class="group" colspan="3">Firmando hasta el 11 de enero de 2027 (precio de lanzamiento)</th><th class="group later" colspan="3">Firmando desde el 12 de enero de 2027</th></tr>
+    <tr><th>Contrato 12 meses<br>mensual</th><th>Sin permanencia<br>mensual</th><th>Anual de contado<br>paga 10, recibe 12</th><th>Contrato 12 meses<br>mensual</th><th>Sin permanencia<br>mensual</th><th>Anual de contado<br>paga 10, recibe 12</th></tr>
+    <tr><td>Explorer</td><td>$299.000</td><td>$433.550</td><td>$2.990.000</td><td>$329.000</td><td>$477.050</td><td>$3.290.000</td></tr>
+    <tr><td>Dreamer</td><td>$439.000</td><td>$636.550</td><td>$4.390.000</td><td>$479.000</td><td>$694.550</td><td>$4.790.000</td></tr>
+    <tr><td>Heiiuer</td><td>$649.000</td><td>$941.050</td><td>$6.490.000</td><td>$699.000</td><td>$1.013.550</td><td>$6.990.000</td></tr>
+  </table>
+  <p class="pay">Formas de pago: transferencia a las cuentas oficiales de la academia, crédito educativo con las entidades aliadas y las demás que le indique su asesor.</p>
+
+  <section class="two">
+    <div>
+      <h2>CÓMO FUNCIONA</h2>
+      <ol class="steps">
+        <li><b>Prueba de ubicación:</b> entra en su nivel (A1, A2, B1 o B2) el día que quiera.</li>
+        <li><b>Reserva su semana</b> dentro de su plan. Cada sesión es un escenario distinto: una entrevista, un hotel, una reunión de trabajo, entre muchos otros.</li>
+        <li><b>En cada sesión:</b> 20 minutos de guía del docente y 100 de práctica real, con corrección en el uso. Con cada reserva recibe la hoja de ruta digital del escenario.</li>
+        <li><b>Completa</b> las horas y los contenidos de su nivel, con su portafolio de videos, y presenta el examen de nivel el día de exámenes del mes. Si aprueba, recibe su certificado y sigue al siguiente nivel con los mismos horarios.</li>
+        <li><b>Cada 160 horas</b> de práctica recibe un diploma de asistencia. Cada sesión empieza con la virtud de la quincena: aquí se forma el carácter tanto como el inglés.</li>
+      </ol>
+    </div>
+    <div>
+      <h2>SU RUTA: MES EN QUE PUEDE PRESENTAR EL EXAMEN DE CADA NIVEL, SI VA A RITMO PLENO</h2>
+      <table class="ruta">
+        <tr><th>Nivel (horas)</th><th>Explorer</th><th>Dreamer</th><th>Heiiuer</th></tr>
+        <tr><td>A1 (90 h)</td><td><span class="chip c1">mes 2</span></td><td><span class="chip c2">mes 2</span></td><td><span class="chip c3">semana 3</span></td></tr>
+        <tr><td>A2 (110 h)</td><td><span class="chip c1">mes 5</span></td><td><span class="chip c2">mes 3</span></td><td><span class="chip c3">mes 2</span></td></tr>
+        <tr><td>B1 (175 h)</td><td><span class="chip c1">mes 8</span></td><td><span class="chip c2">mes 5</span></td><td><span class="chip c3">mes 4</span></td></tr>
+        <tr><td>B2 (200 h)</td><td><span class="chip c1">mes 12</span></td><td><span class="chip c2">mes 8</span></td><td><span class="chip c3">mes 5</span></td></tr>
+      </table>
+      <p class="ruta-note">Es la ruta, no una promesa: cada persona avanza a su ritmo y no hay tiempo máximo por nivel. El examen lo aplica un evaluador distinto a su docente y su resultado depende de su desempeño.</p>
+    </div>
+  </section>
+
+  <section class="notas">
+    <p><b>(1)</b> Las sesiones se reservan cada semana dentro de la parrilla publicada; las no usadas no se acumulan. Si una sesión no alcanza 4 reservas, se le reubica sin costo y la sesión se repone.</p>
+    <p><b>(2)</b> El mínimo de asistencia no genera ningún cobro. En Dreamer y Heiiuer, el mes en que no se cumple no suma horas para el examen incluido.</p>
+    <p><b>(3)</b> Examen incluido: Dreamer, el del nivel A2 si completa 200 horas asistidas en máximo 6 meses; Heiiuer, el del nivel B2 si completa 575 horas en máximo 12 meses. Fuera del plazo, o en los demás niveles, el derecho de examen es A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000. El certificado del nivel se expide al aprobar el examen, con las horas y los contenidos del nivel completos.</p>
+    <p><b>(4)</b> El libro no es obligatorio: todos reciben la hoja de ruta digital de cada escenario. Libros: A1 $215.000, A2 $215.000, B1 $165.000 (B2 no tiene libro); los tres $500.000; en cuotas con la mensualidad.</p>
+    <p><b>(5)</b> El diploma de asistencia es un reconocimiento interno por cada 160 horas de práctica; no es un certificado de aptitud ocupacional ni acredita nivel de inglés.</p>
+    <p><b>(6)</b> El precio de lanzamiento se conserva los 12 meses del contrato. Anual de contado: paga 10 meses y recibe 12; en retiro, los meses cursados se liquidan a tarifa sin permanencia y se devuelve el resto. Contrato a 12 meses: en retiro solo se liquida el beneficio recibido por la tarifa preferencial, nunca las cuotas faltantes. Retracto: 5 días hábiles. Material de trabajo $50.000 (kit de bienvenida y hojas de ruta digitales), incluido en Heiiuer.</p>
+  </section>
+
+  <footer>Global Teacher S.A.S. – Heiiu English Academy · Institución de educación para el trabajo y el desarrollo humano · Licencia Res. 1683 de 2012 · Programas de inglés Nivel A1, A2, B1 y B2 registrados mediante Res. 2253 del 26/08/2025 de la Secretaría de Educación de Bucaramanga · Certificado de conocimientos académicos en el área de inglés por nivel · Institución sujeta a inspección y vigilancia de la Secretaría de Educación de Bucaramanga · Contrato a 12 meses con tarifa preferencial o sin permanencia, a su elección · Los exámenes de nivel son de la academia y su resultado depende del desempeño · 317 717 3641 · heiiu.com</footer>
+</div>
+</body>
+</html>
