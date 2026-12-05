@@ -133,6 +133,7 @@ tabla([
     ['Certificados Heiiu por nivel', 'Hasta 4 (los que apruebe)', 'Hasta 4 (los que apruebe)', 'Hasta 4 (los que apruebe)'],
     ['Diplomas de asistencia (160 h) en 12 meses', 'hasta 3', 'hasta 5', 'hasta 9'],
     ['Examen de nivel incluido', 'Ninguno: paga cada examen (A1 y A2 $150.000, B1 $200.000, B2 $300.000)', 'El examen de A2; los demás los paga', 'El examen de B2; los demás los paga'],
+    ['Libros', 'Opcionales, aparte (en cuotas)', 'Opcionales, aparte (en cuotas)', 'Los tres incluidos'],
     ['Horario', 'Lunes a viernes, 8 a 12 y 2 a 6', 'Lunes a viernes, 8 a 12 y 2 a 6', 'Lunes a viernes, 8 a 12 y 2 a 6'],
 ], [5.0, 4.2, 4.3, 4.3], primera_col_bold=True)
 t('El estudiante reserva sus sesiones de la semana hasta el viernes anterior, dentro del tope de su plan; cambios hasta 24 horas antes. Las sesiones no usadas no se acumulan, '
@@ -145,7 +146,7 @@ h('3. Certificados, diplomas y examen de nivel: tres cosas distintas', before=0)
 tabla([
     ['', 'Certificado Heiiu por nivel', 'Diploma de 160 horas', 'Examen de nivel'],
     ['Qué es', 'Certificado de conocimientos académicos del programa registrado (A1 90 h, A2 110 h, B1 175 h, B2 200 h; Res. 2253 de 2025)', 'Reconocimiento interno de asistencia por cada 160 horas de práctica en escenarios', 'Examen estandarizado aplicado por un evaluador distinto al docente del grupo; su resultado dice el nivel MCER'],
-    ['Cómo se obtiene', 'Cursar las horas del nivel con asistencia mínima del 80% y aprobar el examen Heiiu del nivel', 'Sumar 160 horas asistidas (no pagadas)', 'Dreamer: 200 h asistidas + A2 aprobado en máx. 6 meses. Heiiuer: 575 h + B2 aprobado en máx. 12 meses'],
+    ['Cómo se obtiene', 'Asistir al menos las horas del nivel asistidas (A1 90, A2 110, B1 175, B2 200), cubrir sus módulos, portafolio al 70% y aprobar el examen Heiiu del nivel. Sin tiempo máximo por nivel: cada quien a su ritmo', 'Sumar 160 horas asistidas (no pagadas)', 'Dreamer: 200 h asistidas + A2 aprobado en máx. 6 meses. Heiiuer: 575 h + B2 aprobado en máx. 12 meses'],
     ['Costo', 'El certificado no se cobra; se cobra el derecho de examen cuando no está incluido', 'Incluido', 'Incluido: A2 en Dreamer, B2 en Heiiuer (con horas y plazo). Para los demás: A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000. Repetir: política de recuperación ($300.000); supletorio $110.000'],
     ['Qué NO puede decir', '"Cada 160 horas", nivel MCER certificado', '"Certificado", nivel A2/B2', '"Homologación", "suficiencia", "A2 en 6 meses"'],
 ], [2.6, 5.4, 4.6, 5.2], primera_col_bold=True)
@@ -180,7 +181,7 @@ for x in [
     'Cambio de plan: subir en cualquier momento pagando la diferencia; bajar solo al cumplir los 12 meses. Festivos: no hay clase y el estudiante reserva otro día de esa semana.',
     'El Fondo de Becas no aplica a la suscripción en 2027. Migración desde el programa de niveles: lo pagado y no cursado se abona a mensualidades, lo pendiente se paga primero, el contrato anterior cierra a paz y salvo.',
     'Tareas: por sesión, un video corto en inglés y el escrito de la hoja de ruta. Para presentar el examen de nivel se exige, además de horas y módulos, el portafolio del nivel con al menos el 70% de las sesiones con video. No hay sanción económica por no hacer tarea.',
-    'Libros: el docente los usa para el mapa de contenidos; el estudiante los compra si quiere (A1 $215.000, A2 $215.000, B1 $165.000; B2 no tiene libro; los tres $500.000; un libro en hasta 2 cuotas, el paquete en hasta 5 cuotas de $100.000 con la mensualidad; entrega al iniciar el nivel). Todos reciben la hoja de ruta semanal del escenario. Material de trabajo $50.000 por año, al inicio; en retiro se devuelve lo no iniciado. Libros y material se reportan al SIET como otros cobros.',
+    'Libros: el docente los usa para el mapa de contenidos; el estudiante los compra si quiere (A1 $215.000, A2 $215.000, B1 $165.000; B2 no tiene libro; los tres $500.000; un libro en hasta 2 cuotas, el paquete en hasta 5 cuotas de $100.000 con la mensualidad; entrega al iniciar el nivel; en el Heiiuer los tres van incluidos). Todos reciben la hoja de ruta semanal del escenario. Material de trabajo $50.000 por año, al inicio; en retiro se devuelve lo no iniciado. Libros y material se reportan al SIET como otros cobros.',
     'Quien termina B2 antes del mes 12 sigue en sesiones de práctica de su nivel hasta completar los 12 periodos. El contrato es por 12 meses.',
     'Cierre vacacional: solo diciembre (del 18 de diciembre al inicio de clases de enero). Semana Santa y mitad de año la academia opera con normalidad.',
     'Contrato propio para este programa, construido por el abogado a partir de este documento. El contrato de 34 cláusulas sigue siendo el del programa de niveles.',

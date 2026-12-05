@@ -28,7 +28,7 @@ ws = wb['Tarifas_Unit_Econ']
 ws['A2'] = 'Suscripción Anual (12 meses) vs. Alternativa Sin Permanencia (Ley 1480/2011) y Pago Anual de Contado | v2 03/12/2026: sin preventa'
 ws['B6'] = '4 h/día, hasta 3 días/sem (mín. 2 días) · hasta 3 diplomas de 160 h'
 ws['B7'] = '4 h/día, hasta 5 días/sem (mín. 4 días) · hasta 5 diplomas · examen de nivel A2 incl.'
-ws['B8'] = '6 h/día, hasta 6 días/sem (mín. 4 días) · tope 120 h + 4 h tutoría · hasta 9 diplomas · examen de nivel B2 incl.'
+ws['B8'] = '6 h/día, hasta 6 días/sem (mín. 4 días) · tope 120 h + 4 h tutoría · hasta 9 diplomas · examen de nivel B2 y 3 libros incl.'
 ws['C8'] = 120
 ws['H5'] = 'Pago Anual de Contado (paga 10, recibe 12)'
 for r in (6, 7, 8):
@@ -176,7 +176,7 @@ r = tabla(r + 2, [
     ['B1 (375 h)', 8, 5, 4, 12, 6, 5],
     ['B2 (575 h)', 12, 8, 5, 'No alcanza en 12 meses', 9, 8],
 ])
-ns[f'A{r}'] = 'Regla: cursar las horas del nivel con asistencia mínima del 80% y aprobar el examen Heiiu del nivel. Es la ruta, no una promesa de nivel.'
+ns[f'A{r}'] = 'Regla: asistir al menos las horas del nivel (90/110/175/200), cubrir sus módulos, portafolio al 70% y aprobar el examen Heiiu. Sin tiempo máximo por nivel. Es la ruta, no una promesa.'
 ns[f'A{r}'].font = Font(italic=True, color='777777')
 
 seccion(r + 2, '3. TRES RECONOCIMIENTOS DISTINTOS')

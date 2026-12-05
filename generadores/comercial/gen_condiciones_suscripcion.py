@@ -99,6 +99,7 @@ D.tabla([
     ['Mínimo de asistencia por semana', '4 sesiones', '8 sesiones', '10 sesiones'],
     ['Examen de nivel incluido (ver punto 5)', 'Ninguno', 'El examen del nivel A2', 'El examen del nivel B2'],
     ['Diplomas de asistencia por cada 160 horas', 'hasta 3 en el año', 'hasta 5 en el año', 'hasta 9 en el año'],
+    ['Libros (ver punto 6)', 'Opcionales, aparte', 'Opcionales, aparte', 'Los tres incluidos'],
 ], [5.4, 3.6, 3.8, 4.4], bold_first_col=True)
 
 D.h('3. Precios: usted elige entre dos tarifas')
@@ -135,7 +136,7 @@ D.h('5. Certificados, diplomas y exámenes de nivel')
 D.tabla([
     ['', 'Certificado Heiiu por nivel', 'Diploma de asistencia', 'Examen de nivel'],
     ['Qué es', 'Certificado de conocimientos académicos en el área de inglés del nivel cursado (A1, A2, B1 o B2), programa registrado mediante Res. 2253 de 2025', 'Reconocimiento interno de asistencia por cada 160 horas de práctica cumplidas', 'Examen escrito y oral del nivel, aplicado por un evaluador distinto al docente de sus sesiones. Decide la obtención del certificado'],
-    ['Cómo se obtiene', 'Cursando las horas del nivel con asistencia mínima del 80%, cubriendo sus contenidos, con el portafolio del nivel al día y aprobando el examen de nivel', 'Sumando 160 horas asistidas', 'Se puede presentar al completar las horas del nivel correspondiente, sin que sea obligatorio haber presentado los niveles anteriores'],
+    ['Cómo se obtiene', 'Asistiendo al menos las horas del nivel asistidas (A1 90, A2 110, B1 175, B2 200), cubriendo sus contenidos, con el portafolio del nivel al día y aprobando el examen de nivel. Cada estudiante avanza a su ritmo; no hay tiempo máximo por nivel', 'Sumando 160 horas asistidas', 'Se puede presentar al completar las horas del nivel correspondiente, sin que sea obligatorio haber presentado los niveles anteriores'],
     ['Costo', 'Sin costo', 'Sin costo', 'Incluido en el plan Dreamer el examen del nivel A2 (200 horas asistidas y nivel cursado en máximo 6 meses desde el inicio) y en el plan Heiiuer el examen del nivel B2 (575 horas asistidas en máximo 12 meses). En los demás casos: A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000'],
 ], [2.4, 5.2, 4.2, 5.4], bold_first_col=True, size=9)
 D.t('El resultado del examen depende del desempeño del estudiante. Quien no lo presente en la fecha programada puede solicitar supletorio ($110.000); quien no lo apruebe puede acogerse a la política de recuperación vigente. '
@@ -143,7 +144,7 @@ D.t('El resultado del examen depende del desempeño del estudiante. Quien no lo 
 
 D.h('6. Material de trabajo y libros')
 D.n(1, 'Material de trabajo: $50.000 por año de contrato, que se paga al inicio junto con el primer periodo. Cubre la hoja de ruta de cada semana (vocabulario, estructuras, su rol en el escenario, lo que debe preparar y la tarea). Si se retira antes del año, se le devuelve la parte de los periodos no iniciados.')
-D.n(2, 'Libro del nivel: opcional y recomendado. A1 $215.000, A2 $215.000, B1 $165.000; el nivel B2 no tiene libro. Los tres juntos: $500.000. Un libro puede pagarse en hasta 2 cuotas mensuales y el paquete en hasta 5 cuotas de $100.000, junto con la mensualidad; cada libro se entrega al iniciar su nivel y una vez pagado. En caso de retiro solo se cobran los libros ya entregados. Quien no adquiera el libro recibe igual la hoja de ruta semanal y puede presentar el examen y certificar su nivel.')
+D.n(2, 'Libro del nivel: opcional y recomendado. A1 $215.000, A2 $215.000, B1 $165.000; el nivel B2 no tiene libro. Los tres juntos: $500.000. En el plan Heiiuer los tres libros están incluidos. Un libro puede pagarse en hasta 2 cuotas mensuales y el paquete en hasta 5 cuotas de $100.000, junto con la mensualidad; cada libro se entrega al iniciar su nivel y una vez pagado. En caso de retiro solo se cobran los libros ya entregados. Quien no adquiera el libro recibe igual la hoja de ruta semanal y puede presentar el examen y certificar su nivel.')
 
 d.add_page_break()
 D.h('7. Retiro, retracto y permanencia', before=0)
@@ -187,7 +188,7 @@ D.tabla([
     ['Cierre y festivos', 'Cierre solo diciembre (18/12 a inicio de enero): no se cobra, el periodo se extiende. Festivos: sin clase, reserva otro día de la semana, sin extensión.', 'Calendario anual como anexo del contrato.'],
     ['Prórroga', 'Al vencer los 12 meses, mes a mes sin costo adicional; cancelación por el mismo canal.', 'Ley 1480 art. 43 num. 14 (renovación automática).'],
     ['Cambio de plan', 'Subir en cualquier momento pagando la diferencia; bajar al cumplir 12 meses.', 'Redacción.'],
-    ['Certificados y exámenes', 'Certificado de conocimientos académicos por nivel (80% asistencia + examen aprobado), sin costo. Examen de nivel propio de Heiiu aplicado por evaluador distinto al docente; incluido A2 en Dreamer (200 h, 6 meses) y B2 en Heiiuer (575 h, 12 meses); en los demás casos A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000. Diploma interno de 160 h sin costo.', 'Que el contrato no use "externo", "homologación", "suficiencia" ni "MCER certificado". Reporte de estos valores al SIET como costos de certificación antes del 12/01/2027.'],
+    ['Certificados y exámenes', 'Certificado de conocimientos académicos por nivel (horas del nivel asistidas + módulos + portafolio 70% + examen aprobado; sin tiempo máximo por nivel), sin costo. Examen de nivel propio de Heiiu aplicado por evaluador distinto al docente; incluido A2 en Dreamer (200 h, 6 meses) y B2 en Heiiuer (575 h, 12 meses); en los demás casos A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000. Diploma interno de 160 h sin costo.', 'Que el contrato no use "externo", "homologación", "suficiencia" ni "MCER certificado". Reporte de estos valores al SIET como costos de certificación antes del 12/01/2027.'],
     ['Sin garantía', 'La suscripción no tiene garantía de aprendizaje.', 'Que ningún texto del contrato ni del anexo de garantía del programa de niveles se aplique por remisión.'],
     ['Libros', 'Aparte, al precio vigente; opción de paquete.', 'Otros cobros al SIET.'],
     ['Menores', 'Firma el representante legal.', 'Cláusula.'],
