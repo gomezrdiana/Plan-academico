@@ -16,7 +16,7 @@ OUT = (r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recurso
 
 d = Document()
 for s in d.sections:
-    s.top_margin = Cm(1.2); s.bottom_margin = Cm(1.0); s.left_margin = Cm(1.6); s.right_margin = Cm(1.6)
+    s.top_margin = Cm(1.0); s.bottom_margin = Cm(0.9); s.left_margin = Cm(1.4); s.right_margin = Cm(1.4)
 d.styles['Normal'].font.name = 'Calibri'; d.styles['Normal'].font.size = Pt(9.5)
 
 
@@ -104,9 +104,9 @@ for titulo, filas in SECCIONES:
     tb = d.add_table(rows=0, cols=2); tb.style = 'Table Grid'
     for tema, dec in filas:
         row = tb.add_row()
-        c0, c1 = row.cells; c0.width = Cm(4.2); c1.width = Cm(13.6); shd(c0, CREMA)
-        p0 = c0.paragraphs[0]; p0.paragraph_format.space_after = Pt(0); r0 = p0.add_run(tema); r0.bold = True; r0.font.size = Pt(9)
-        p1 = c1.paragraphs[0]; p1.paragraph_format.space_after = Pt(0); r1 = p1.add_run(dec); r1.font.size = Pt(9)
+        c0, c1 = row.cells; c0.width = Cm(4.0); c1.width = Cm(14.2); shd(c0, CREMA)
+        p0 = c0.paragraphs[0]; p0.paragraph_format.space_after = Pt(0); r0 = p0.add_run(tema); r0.bold = True; r0.font.size = Pt(8.5)
+        p1 = c1.paragraphs[0]; p1.paragraph_format.space_after = Pt(0); r1 = p1.add_run(dec); r1.font.size = Pt(8.5)
 
 p = d.add_paragraph(); p.paragraph_format.space_before = Pt(8)
 r = p.add_run('Lo que sigue pendiente y quién lo resuelve está en la última sección del reporte ejecutivo v2.1 y en el banco de preguntas. La bitácora completa, con fuentes y fechas, es DECISIONES_GERENCIA_2026-12-03.md.')

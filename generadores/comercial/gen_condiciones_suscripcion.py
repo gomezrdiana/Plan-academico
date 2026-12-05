@@ -75,9 +75,9 @@ class Doc:
 # =====================================================================
 # 1. HOJA DEL ESTUDIANTE
 # =====================================================================
-D = Doc(9.5); d = D.d
+D = Doc(9); d = D.d
 for _s in d.sections:
-    _s.top_margin = Cm(1.0); _s.bottom_margin = Cm(0.9); _s.left_margin = Cm(1.6); _s.right_margin = Cm(1.6)
+    _s.top_margin = Cm(1.0); _s.bottom_margin = Cm(0.8); _s.left_margin = Cm(1.5); _s.right_margin = Cm(1.5)
 D.t('heiiu', bold=True, size=18, color=NAR, center=True, after=0)
 D.t('· english academy ·', size=9, color=GRIS, center=True, after=4)
 D.t('CONDICIONES DEL PROGRAMA DE INGLÉS POR SUSCRIPCIÓN', bold=True, size=13, color=NAR, center=True, after=0)
