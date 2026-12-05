@@ -61,7 +61,7 @@ tabla([
     ['4', 'Estructura de la sesión', 'Guion fijo de 120 minutos: 20 de entrada guiada por el docente (vocabulario, estructura, ejemplos, modelado) y 100 de práctica en el escenario con corrección en el uso. Ticket de salida y error paper como hoy.', '18/12'],
     ['5', 'Rol de arranque del A1 que empieza de cero', 'Qué hace y qué se le exige en sus dos primeras semanas dentro de la banda Básica, para que participe sin frenar a los A2.', '18/12'],
     ['6', 'Prueba de ubicación', 'Escrita y oral, 20 minutos, que asigne A1, A2, B1 o B2. Quién la aplica y la rúbrica.', '18/12'],
-    ['7', 'Examen de nivel y rúbrica', 'Uno por nivel, escrito y oral, con rúbrica para que lo aplique y califique alguien distinto al docente de la sesión.', '8/01'],
+    ['7', 'Examen de nivel y rúbrica', 'Uno por nivel, escrito y oral, con rúbrica para que lo aplique y califique alguien distinto al docente de la sesión. Formato de la revisión de 15 minutos al habilitarse y del plan de 4 semanas con módulos a repetir; informe escrito de secciones débiles cuando no aprueba.', '8/01'],
     ['8', 'Cierre de ciclo', 'Qué pasa en la semana 12 de cada ciclo: presentación, video o encuentro de las dos bandas. Una página.', '8/01'],
     ['9', 'Tareas, portafolio y VATS', 'Formato de la tarea de cada sesión (video corto en inglés sin leer + escrito de la hoja de ruta), canal de entrega y conteo del portafolio. Calendario de virtudes por quincena para todo 2027, igual para las dos bandas, con el ritual de 5 a 7 minutos dentro de los 20 de entrada, la frase del día, la carta al ingresar y la cápsula a los 30 días.', '18/12'],
 ], [0.7, 4.0, 10.1, 2.6])
