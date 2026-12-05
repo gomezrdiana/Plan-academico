@@ -21,7 +21,7 @@ OUT = (r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recurso
 PIE = ('Global Teacher S.A.S. – Heiiu English Academy · Institución de educación para el trabajo y el desarrollo humano · Licencia Res. 1683 de 2012 · '
        'Programas de inglés Nivel A1, A2, B1 y B2 registrados mediante Res. 2253 del 26/08/2025 de la Secretaría de Educación de Bucaramanga · '
        'Certificado de conocimientos académicos en el área de inglés por nivel · Institución sujeta a inspección y vigilancia de la Secretaría de Educación de Bucaramanga · '
-       'Contrato a 12 meses con tarifa preferencial o sin permanencia, a su elección · Retracto de 5 días hábiles · Material de trabajo $50.000 (kit de bienvenida y hojas de ruta digitales; incluido en Heiiuer) · Libros opcionales · '
+       'Contrato a 12 meses con tarifa preferencial o sin permanencia, a su elección · '
        'Los exámenes de nivel son de la academia y su resultado depende del desempeño · 317 717 3641 · heiiu.com')
 
 d = Document()
@@ -67,14 +67,14 @@ t('Programa por suscripción · Sesiones de 2 horas que usted reserva cada seman
 tb = d.add_table(rows=2, cols=3); tb.style = 'Table Grid'
 planes = [
     (NOMBRE_BASICO, NARF, 'Para quien tiene pocas horas libres', [
-        ('Hasta 6 sesiones por semana', True, 10), 'máximo 2 al día · hasta 48 horas al mes',
-        'Mínimo de asistencia: 4 sesiones por semana', 'Examen de nivel: se paga por nivel', 'Libros: para comprar **', 'Hasta 3 diplomas de asistencia al año']),
+        ('Hasta 6 sesiones por semana (1)', True, 10), 'máximo 2 al día · hasta 48 horas al mes',
+        'Mínimo de asistencia: 4 sesiones por semana (2)', 'Examen de nivel: se paga por nivel (3)', 'Libros: para comprar (4)', 'Hasta 3 diplomas de asistencia al año (5)']),
     ('Dreamer', AMAR, 'Para quien puede venir casi todos los días', [
-        ('Hasta 10 sesiones por semana', True, 10), 'máximo 2 al día · hasta 80 horas al mes',
-        'Mínimo de asistencia: 8 sesiones por semana', 'Incluye el examen del nivel A2 *', 'Libros: para comprar **', 'Hasta 5 diplomas de asistencia al año']),
+        ('Hasta 10 sesiones por semana (1)', True, 10), 'máximo 2 al día · hasta 80 horas al mes',
+        'Mínimo de asistencia: 8 sesiones por semana (2)', 'Incluye el examen del nivel A2 (3)', 'Libros: para comprar (4)', 'Hasta 5 diplomas de asistencia al año (5)']),
     ('Heiiuer', NARF, 'Para quien quiere ir a fondo', [
-        ('Hasta 15 sesiones por semana', True, 10), 'máximo 3 al día · hasta 120 horas al mes + 4 horas de tutoría personal',
-        'Mínimo de asistencia: 10 sesiones por semana', 'Incluye el examen del nivel B2 *', 'Libros de A1, A2 y B1 incluidos', 'Hasta 9 diplomas de asistencia al año']),
+        ('Hasta 15 sesiones por semana (1)', True, 10), 'máximo 3 al día · hasta 120 horas al mes + 4 horas de tutoría personal',
+        'Mínimo de asistencia: 10 sesiones por semana (2)', 'Incluye el examen del nivel B2 (3)', 'Libros de A1, A2 y B1 incluidos (4)', 'Hasta 9 diplomas de asistencia al año (5)']),
 ]
 for j, (nombre, color, para, lineas) in enumerate(planes):
     c = tb.rows[0].cells[j]; shd(c, color); c.width = Cm(8.7)
@@ -84,7 +84,7 @@ for j, (nombre, color, para, lineas) in enumerate(planes):
 d.add_paragraph().paragraph_format.space_after = Pt(1)
 
 # ---------- precios ----------
-t('PRECIOS: USTED ELIGE ENTRE DOS TARIFAS, LAS DOS CON LAS MISMAS CONDICIONES DE VISIBILIDAD', size=10, color=NAR, bold=True, after=1)
+t('PRECIOS (6): USTED ELIGE ENTRE DOS TARIFAS, LAS DOS CON LAS MISMAS CONDICIONES DE VISIBILIDAD', size=10, color=NAR, bold=True, after=1)
 pt = d.add_table(rows=4, cols=7); pt.style = 'Table Grid'
 hdr = ['Plan', 'Contrato 12 meses, mensual\n(firmando hasta el 11/01/2027)', 'Sin permanencia, mensual\n(hasta el 11/01/2027)', 'Anual de contado\n(hasta el 11/01/2027)',
        'Contrato 12 meses, mensual\n(desde el 12/01/2027)', 'Sin permanencia, mensual\n(desde el 12/01/2027)', 'Anual de contado\n(desde el 12/01/2027)']
@@ -97,8 +97,7 @@ for j, h in enumerate(hdr):
 for i, fila in enumerate(filas, 1):
     for j, v in enumerate(fila):
         c = pt.rows[i].cells[j]; c.width = Cm(anchos[j]); cell_text(c, [(v, j == 0 or True, 9.5)], center=(j > 0))
-t('El precio de lanzamiento se conserva durante los 12 meses del contrato. Anual de contado: paga 10 meses y recibe 12. Se acepta crédito educativo con las entidades aliadas y tarjeta sin recargo.', size=8, color=GRIS, after=1)
-t('* El examen incluido se presenta sin costo si completa las horas del nivel dentro del plazo del plan: Dreamer, 200 horas en máximo 6 meses; Heiiuer, 575 horas en máximo 12 meses. Fuera del plazo tiene el valor del derecho de examen.   ** El libro no es obligatorio: todos los estudiantes reciben la hoja de ruta digital de cada escenario. Libros: A1 $215.000, A2 $215.000, B1 $165.000, los tres $500.000, pagaderos en cuotas con la mensualidad.', size=7.5, color=GRIS, after=4)
+t('Formas de pago: transferencia a las cuentas oficiales de la academia, crédito educativo con las entidades aliadas y las demás que le indique su asesor.', size=8, color=GRIS, after=4)
 
 # ---------- cómo funciona + escalera ----------
 two = d.add_table(rows=1, cols=2)
@@ -129,6 +128,17 @@ for i, fila in enumerate(efilas):
 p = der.add_paragraph(); p.paragraph_format.space_before = Pt(2)
 r = p.add_run('Es la ruta, no una promesa: cada persona avanza a su ritmo y no hay tiempo máximo por nivel. El examen lo aplica un evaluador distinto a su docente y su resultado depende de su desempeño.'); r.font.size = Pt(8); r.font.color.rgb = GRIS
 
+d.add_paragraph().paragraph_format.space_after = Pt(1)
+t('NOTAS', size=8.5, color=NAR, bold=True, after=0)
+for n_ in [
+    '(1) Las sesiones se reservan cada semana dentro de la parrilla publicada; las no usadas no se acumulan. Si una sesión no alcanza 4 reservas, se le reubica sin costo y la sesión se repone.',
+    '(2) El mínimo de asistencia no genera ningún cobro. En Dreamer y Heiiuer, el mes en que no se cumple no suma horas para el examen incluido.',
+    '(3) Examen incluido: Dreamer, el del nivel A2 si completa 200 horas asistidas en máximo 6 meses; Heiiuer, el del nivel B2 si completa 575 horas en máximo 12 meses. Fuera del plazo, o en los demás niveles, el derecho de examen es A1 $150.000, A2 $150.000, B1 $200.000, B2 $300.000. El certificado del nivel se expide al aprobar el examen, con las horas y los contenidos del nivel completos.',
+    '(4) El libro no es obligatorio: todos reciben la hoja de ruta digital de cada escenario. Libros: A1 $215.000, A2 $215.000, B1 $165.000 (B2 no tiene libro); los tres $500.000; en cuotas con la mensualidad.',
+    '(5) El diploma de asistencia es un reconocimiento interno por cada 160 horas de práctica; no es un certificado de aptitud ocupacional ni acredita nivel de inglés.',
+    '(6) El precio de lanzamiento se conserva los 12 meses del contrato. Anual de contado: paga 10 meses y recibe 12; en retiro, los meses cursados se liquidan a tarifa sin permanencia y se devuelve el resto. Contrato a 12 meses: en retiro solo se liquida el beneficio recibido por la tarifa preferencial, nunca las cuotas faltantes. Retracto: 5 días hábiles. Material de trabajo $50.000 (kit de bienvenida y hojas de ruta digitales), incluido en Heiiuer.',
+]:
+    t(n_, size=7, color=GRIS, after=0)
 d.add_paragraph().paragraph_format.space_after = Pt(1)
 t(PIE, size=6.5, color=GRIS, center=True)
 d.save(OUT); print('OK', OUT)

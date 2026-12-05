@@ -38,7 +38,7 @@ SECCIONES = [
         ('La sesión', '20 minutos de entrada guiada por el docente (ritual de la virtud, frase del día, vocabulario, estructura, ejemplos, modelado) y 100 de práctica en el escenario con corrección en el uso. Ticket de salida y error paper en todas.'),
         ('Tareas y portafolio', 'Por sesión: un video corto en inglés sin leer y el escrito de la hoja de ruta. Para presentar el examen de nivel: horas, módulos y portafolio del nivel con al menos el 70% de las sesiones con video. Sin sanción económica: sin portafolio no hay examen.'),
         ('VATS y liderazgo', 'Se mantienen completos: virtud por quincena del calendario de la academia (igual para las dos bandas), carta al ingresar, cápsula a los 30 días. Es el método, no una promesa.'),
-        ('Beginner', '$299.000 al mes · hasta 6 sesiones por semana, máximo 2 por día (48 h al mes) · mínimo 4 sesiones por semana · sin examen incluido · hasta 3 diplomas al año'),
+        ('Explorer', '$299.000 al mes · hasta 6 sesiones por semana, máximo 2 por día (48 h al mes) · mínimo 4 sesiones por semana · sin examen incluido · hasta 3 diplomas al año'),
         ('Dreamer', '$439.000 al mes · hasta 10 sesiones por semana, máximo 2 por día (80 h) · mínimo 8 por semana · incluye el examen de A2 · hasta 5 diplomas'),
         ('Heiiuer', '$649.000 al mes · hasta 15 sesiones, máximo 3 por día (120 h + 4 h de tutoría) · mínimo 10 por semana · incluye el examen de B2 y los tres libros · hasta 9 diplomas. Se vende desde el 12 de enero: cada banda tiene 4 sesiones al día'),
         ('Horario y sede', 'Lunes a viernes, 8 a 12 y 2 a 6, en la sede. Hasta 16 estudiantes por sesión. Sin sábados en enero.'),
@@ -89,7 +89,7 @@ SECCIONES = [
     ]),
     ('NÚMEROS Y META', [
         ('Fijos de enero', '$20,2 M al mes (arriendo corriente $7,0 M, auxiliar y seguridad social $4,4 M, pauta $3,0 M, contador y plataformas $2,8 M, anualidades y comunicaciones $1,2 M, con el 10% de enero). El sueldo de gerencia no se paga. Falta el básico de la asesora.'),
-        ('Equilibrio', '79 estudiantes con mezcla Beginner y Dreamer, comisiones incluidas. Cada Heiiuer vendido lo baja.'),
+        ('Equilibrio', '79 estudiantes con mezcla Explorer y Dreamer, comisiones incluidas. Cada Heiiuer vendido lo baja.'),
         ('Meta', '60 matrículas pagadas para el 12 de enero. Mínimo para abrir el 12: 30 pagadas al 11 de enero; si no, se abre el 18 con lo que haya y se sigue vendiendo.'),
         ('El 18 de diciembre', 'Ya no es fecha de cierre de la empresa. "No se va a cerrar; debemos ser capaces de vender esto, de contado o a cuotas."'),
         ('La noche', 'El programa de niveles nocturno paga la mora de arriendo (unos $15 M al mes hasta abril), no los fijos de la suscripción.'),

@@ -92,7 +92,7 @@ D.t('Es un programa presencial de inglés con contrato a 12 meses, en el que ust
 
 D.h('2. Los planes')
 D.tabla([
-    ['', 'Beginner', 'Dreamer', 'Heiiuer'],
+    ['', 'Explorer', 'Dreamer', 'Heiiuer'],
     ['Sesiones de 2 horas por semana', 'hasta 6', 'hasta 10', 'hasta 15'],
     ['Máximo de sesiones por día', '2', '2', '3'],
     ['Horas de clase al mes', 'hasta 48', 'hasta 80', 'hasta 120, más 4 horas de tutoría personal'],
@@ -107,18 +107,18 @@ D.t('La tarifa con contrato a 12 meses es una tarifa preferencial. La tarifa sin
 D.t('Para contratos firmados hasta el 11 de enero de 2027 (precio de lanzamiento, que se conserva durante los 12 meses):', bold=True, after=1)
 D.tabla([
     ['Plan', 'Contrato a 12 meses (mensual)', 'Sin permanencia (mensual)', 'Pago anual de contado (paga 10 meses, recibe 12)'],
-    ['Beginner', '$299.000', '$433.550', '$2.990.000'],
+    ['Explorer', '$299.000', '$433.550', '$2.990.000'],
     ['Dreamer', '$439.000', '$636.550', '$4.390.000'],
     ['Heiiuer', '$649.000', '$941.050', '$6.490.000'],
 ], [2.6, 4.6, 4.6, 5.4], bold_first_col=True)
 D.t('Para contratos firmados desde el 12 de enero de 2027:', bold=True, after=1)
 D.tabla([
     ['Plan', 'Contrato a 12 meses (mensual)', 'Sin permanencia (mensual)', 'Pago anual de contado (paga 10 meses, recibe 12)'],
-    ['Beginner', '$329.000', '$477.050', '$3.290.000'],
+    ['Explorer', '$329.000', '$477.050', '$3.290.000'],
     ['Dreamer', '$479.000', '$694.550', '$4.790.000'],
     ['Heiiuer', '$699.000', '$1.013.550', '$6.990.000'],
 ], [2.6, 4.6, 4.6, 5.4], bold_first_col=True)
-D.t('Los valores no incluyen el material de trabajo anual ni los libros (punto 6), ni los exámenes de nivel que no estén incluidos en su plan (punto 5). Se aceptan transferencia, tarjeta débito y crédito sin recargo, y crédito educativo con las entidades aliadas.', size=9, color=GRIS)
+D.t('Los valores no incluyen el material de trabajo anual ni los libros (punto 6), ni los exámenes de nivel que no estén incluidos en su plan (punto 5). Formas de pago: transferencia a las cuentas oficiales de la academia, crédito educativo con las entidades aliadas y las demás que le indique su asesor.', size=9, color=GRIS)
 
 D.h('4. Cómo funciona mes a mes')
 D.n(1, 'El contrato comprende doce periodos mensuales con servicio. Cada periodo se paga por adelantado, al inicio del periodo. Sin el pago del periodo no es posible reservar sesiones.')

@@ -26,6 +26,8 @@ wb.calculation.fullCalcOnLoad = True
 # ---------------- Tarifas_Unit_Econ ----------------
 ws = wb['Tarifas_Unit_Econ']
 ws['A2'] = 'Suscripción Anual (12 meses) vs. Alternativa Sin Permanencia (Ley 1480/2011) y Pago Anual de Contado | v2 03/12/2026: sin preventa'
+ws['A6'] = 'Explorer'; ws['A12'] = 'Explorer'
+wb['Proyeccion_P_y_L']['E5'] = 'Mezcla 50% Exp / 35% Dre / 15% Hei'
 ws['B6'] = '4 h/día, hasta 3 días/sem (mín. 2 días) · hasta 3 diplomas de 160 h'
 ws['B7'] = '4 h/día, hasta 5 días/sem (mín. 4 días) · hasta 5 diplomas · examen de nivel A2 incl.'
 ws['B8'] = '6 h/día, hasta 6 días/sem (mín. 4 días) · tope 120 h + 4 h tutoría · hasta 9 diplomas · examen de nivel B2 y 3 libros incl.'
@@ -144,7 +146,7 @@ ns['A2'].font = Font(italic=True, color='777777')
 
 seccion(4, '1. PLANES: PRECIO, INTENSIDAD, MÍNIMO Y RECONOCIMIENTOS')
 r = tabla(5, [
-    ['Concepto', 'Beginner', 'Dreamer', 'Heiiuer'],
+    ['Concepto', 'Explorer', 'Dreamer', 'Heiiuer'],
     ['Precio de lanzamiento, contrato 12 meses (firmado hasta el 11/01/2027)', '=Tarifas_Unit_Econ!D6', '=Tarifas_Unit_Econ!D7', '=Tarifas_Unit_Econ!D8'],
     ['Sin permanencia (+45%)', '=Tarifas_Unit_Econ!G6', '=Tarifas_Unit_Econ!G7', '=Tarifas_Unit_Econ!G8'],
     ['Pago anual de contado (paga 10, recibe 12)', '=Tarifas_Unit_Econ!H6', '=Tarifas_Unit_Econ!H7', '=Tarifas_Unit_Econ!H8'],
@@ -170,7 +172,7 @@ for rr in range(6, 12):
 
 seccion(r + 1, '2. ESCALERA DE CERTIFICADOS HEIIU POR NIVEL: MES EN QUE SE PUEDE OBTENER')
 r = tabla(r + 2, [
-    ['Certificado (horas acumuladas del programa)', 'Beginner 48 h/mes', 'Dreamer 80 h/mes', 'Heiiuer 120 h/mes', 'Beginner con mínimo (32 h)', 'Dreamer con mínimo (64 h)', 'Heiiuer con mínimo (80 h)'],
+    ['Certificado (horas acumuladas del programa)', 'Explorer 48 h/mes', 'Dreamer 80 h/mes', 'Heiiuer 120 h/mes', 'Explorer con mínimo (32 h)', 'Dreamer con mínimo (64 h)', 'Heiiuer con mínimo (80 h)'],
     ['A1 (90 h)', 2, 2, 1, 3, 2, 2],
     ['A2 (200 h)', 5, 3, 2, 7, 4, 3],
     ['B1 (375 h)', 8, 5, 4, 12, 6, 5],
@@ -237,7 +239,7 @@ ae['A2'] = ('Celdas amarillas = las llena o cambia gerencia. Los fijos de arranq
 ae['A2'].font = Font(italic=True, color='777777')
 
 ae_sec(4, '1. PARÁMETROS')
-ae_row(5, 'Ingreso promedio por suscriptor al mes en el arranque (60% Beginner + 40% Dreamer)', [355000], '"$"#,##0', inp=True, note='Enero vende solo Beginner y Dreamer. Con los tres planes el modelo da $405.657 (Tarifas_Unit_Econ!B17)')
+ae_row(5, 'Ingreso promedio por suscriptor al mes en el arranque (60% Explorer + 40% Dreamer)', [355000], '"$"#,##0', inp=True, note='Enero vende solo Explorer y Dreamer. Con los tres planes el modelo da $405.657 (Tarifas_Unit_Econ!B17)')
 ae_row(6, 'Consumo promedio real por suscriptor (h/mes)', ['=Operacion_y_Laboral!B18'], note='52 h en el modelo')
 ae_row(7, 'Estudiantes por salón', [16], inp=True, note='Capacidad física de los salones (gerencia 3/12); el modelo original usaba 12')
 ae_row(8, 'Horas-aula que da un docente de planta al mes (6 h × 26 días)', ['=6*Operacion_y_Laboral!B13'])

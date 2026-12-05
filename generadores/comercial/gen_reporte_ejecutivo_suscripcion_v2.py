@@ -116,7 +116,7 @@ tabla([
 # ================= 2. PLANES =================
 h('2. Los tres planes')
 tabla([
-    ['', 'Beginner', 'Dreamer', 'Heiiuer'],
+    ['', 'Explorer', 'Dreamer', 'Heiiuer'],
     ['Precio de lanzamiento: contrato 12 meses firmado hasta el 11/01/2027', '$299.000', '$439.000', '$649.000'],
     ['   sin permanencia (+45%)', '$433.550', '$636.550', '$941.050'],
     ['   pago anual de contado (paga 10, recibe 12)', '$2.990.000', '$4.390.000', '$6.490.000'],
@@ -154,13 +154,13 @@ t('Pie obligatorio del diploma: "Reconocimiento interno de asistencia. No es un 
 
 h('Escalera de certificados por nivel: mes en que el estudiante puede obtenerlo', size=10.5, before=4)
 tabla([
-    ['Certificado (horas acumuladas)', 'Beginner 48 h/mes', 'Dreamer 80 h/mes', 'Heiiuer 120 h/mes', 'Beginner con mínimo (32 h)', 'Dreamer con mínimo (64 h)', 'Heiiuer con mínimo (80 h)'],
+    ['Certificado (horas acumuladas)', 'Explorer 48 h/mes', 'Dreamer 80 h/mes', 'Heiiuer 120 h/mes', 'Explorer con mínimo (32 h)', 'Dreamer con mínimo (64 h)', 'Heiiuer con mínimo (80 h)'],
     ['A1 (90 h)', 'mes 2', 'mes 2', 'mes 1', 'mes 3', 'mes 2', 'mes 2'],
     ['A2 (200 h)', 'mes 5', 'mes 3', 'mes 2', 'mes 7', 'mes 4', 'mes 3'],
     ['B1 (375 h)', 'mes 8', 'mes 5', 'mes 4', 'mes 12', 'mes 6', 'mes 5'],
     ['B2 (575 h)', 'mes 12', 'mes 8', 'mes 5', 'no alcanza en 12 meses', 'mes 9', 'mes 8'],
 ], [3.4, 2.3, 2.3, 2.3, 2.6, 2.5, 2.4], primera_col_bold=True)
-t('Al vender el Beginner se dice tal cual: a ritmo pleno llega a B2 en el mes 12; con la asistencia mínima se queda en B1. Es la ruta, no una promesa de nivel.', size=9, color=GRIS)
+t('Al vender el Explorer se dice tal cual: a ritmo pleno llega a B2 en el mes 12; con la asistencia mínima se queda en B1. Es la ruta, no una promesa de nivel.', size=9, color=GRIS)
 
 # ================= 4. REGLAS DEL CONTRATO =================
 h('4. Reglas del contrato (base del documento de condiciones)')
@@ -218,7 +218,7 @@ tabla([
     ['Regla de operación', 'Cómo'],
     ['Sesión que abre', 'Con 4 reservas o más. Con menos, se cierra y los reservados se reubican con aviso el viernes'],
     ['Sesión que se llena', 'Al pasar de 16 reservados se abre una segunda a la misma hora, en otro salón, con otro docente por hora cátedra. Con 2 estudiantes la sesión ya se paga'],
-    ['Capacidad de la parrilla de enero', 'Unos 80 estudiantes entre Beginner y Dreamer (104 si todos fueran Beginner; 64 si todos fueran Dreamer). Techo físico: 5 salones a la vez'],
+    ['Capacidad de la parrilla de enero', 'Unos 80 estudiantes entre Explorer y Dreamer (104 si todos fueran Explorer; 64 si todos fueran Dreamer). Techo físico: 5 salones a la vez'],
     ['Hora cátedra', '$18.000 desde el 12/01/2027 (antes $17.000). $20.000 en cada mes en que el docente cumpla: cero llegadas tarde (registro de la auxiliar), reportes y asistencia entregados el mismo día, y promedio de 8 o más estudiantes por sesión abierta. Un docente completo, a 40 h/semana, recibe unos $3.100.000 al mes a $18.000'],
     ['Paso a planta', 'Cuando un docente complete dos meses seguidos con 100 horas abiertas o más'],
     ['Heiiuer', 'Se vende desde el 12/01: usa 3 de las 4 franjas diarias de su banda. Si una banda se llena, se abre una segunda sesión en la misma franja con otro docente'],
@@ -230,7 +230,7 @@ tabla([
 
 h('Comisiones de venta (anexo para el abogado)', size=10.5, before=4)
 tabla([
-    ['Quién', 'Comisión', 'Beginner mes a mes', 'Beginner anual de contado'],
+    ['Quién', 'Comisión', 'Explorer mes a mes', 'Explorer anual de contado'],
     ['Vendedor sin fijo (contratista)', '10% de cada cuota recaudada, los primeros 6 meses; 10% del pago anual', '$179.400 en 6 meses', '$299.000 una vez'],
     ['Vendedor con básico', '5% de cada cuota recaudada, los primeros 6 meses; 5% del pago anual. Meta mínima mensual que pague su básico', '$89.700 en 6 meses', '$149.500 una vez'],
     ['Docente de alianzas (otrosí firmado)', '5% del recaudo durante los 12 meses del contrato del estudiante que llega por un convenio que él abrió, cierre quien cierre', '$179.400 en 12 meses', '$149.500 una vez'],
@@ -253,7 +253,7 @@ t('Operación: lunes a sábado de 8:00 a. m. a 6:00 p. m., 26 días por mes regu
   '12 estudiantes por salón; capacidad de unos 210 suscriptores activos. 5 docentes de planta (salario base $2.800.000, factor 1,7) en dos turnos '
   'de 42 horas semanales sin horas extras, más hora cátedra a $22.000 para relevos y tutorías. Gastos fijos indirectos: $40.000.000 al mes.', after=3)
 fil = [['Rubro (mes regular)', 'Conservador (130 est.)', 'Base (180 est.)', 'Óptimo (210 est.)'],
-       ['Suscriptores Beginner / Dreamer / Heiiuer', '65 / 45 / 20', '90 / 63 / 27', '105 / 73 / 32'],
+       ['Suscriptores Explorer / Dreamer / Heiiuer', '65 / 45 / 20', '90 / 63 / 27', '105 / 73 / 32'],
        ['Ingresos (suscripciones + complementarios)'] + [pesos(x) for x in ING],
        ['Costo docente directo'] + ['-' + pesos(x) for x in COSTO],
        ['Gastos fijos (OpEx)'] + ['-' + pesos(OPEX)] * 3,
@@ -266,7 +266,7 @@ tabla([
     ['Arranque de enero (hoja Arranque_Escalonado)', 'Valor'],
     ['Fijos mensuales reales (arriendo $7,0 M, auxiliar y seguridad social $4,4 M, pauta $3,0 M, contador y plataformas $2,8 M, anualidades y comunicaciones $1,2 M), con el 10% de enero', '$20,2 M. No incluye la mora acumulada de 2025-2026, los créditos personales de la proyección ni el básico de la asesora'],
     ['Parrilla completa de 2 docentes por hora cátedra', '$6,3 M al mes a $18.000 (16 h/día, 22 días)'],
-    ['Ingreso promedio por estudiante (60% Beginner, 40% Dreamer)', '$355.000'],
+    ['Ingreso promedio por estudiante (60% Explorer, 40% Dreamer)', '$355.000'],
     ['Estudiantes para empatar en enero', '79, ya descontadas las comisiones de venta del 5% (sin ellas, 75). Falta sumar el básico de la asesora, celda por llenar'],
     ['Si el 12/01 arrancan 30 y entran 20 por mes', 'Empata en mayo; la caja baja hasta -$18 M'],
     ['Si arrancan 60 y entran 20 por mes', 'Empata en febrero; la caja baja menos de $3 M'],
