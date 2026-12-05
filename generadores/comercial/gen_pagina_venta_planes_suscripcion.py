@@ -4,7 +4,8 @@
 Pieza EXTERNA: ambas tarifas con igual visibilidad, sin palabras prohibidas (externo, MCER certificado, homologacion,
 suficiencia, rapido, facil, nativos, descuento, sin intereses, cupos limitados, garantia), pie ETDH, linea oficial, sin direccion.
 Nombre del plan basico: EXPLORER (propuesta 5/12; se cambia en NOMBRE_BASICO).
-Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/PAGINA_VENTA_PLANES_SUSCRIPCION.docx (PDF con Word).
+Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/PAGINA_VENTA_PLANES_SUSCRIPCION_word.docx (PDF con Word).
+LA PIEZA QUE SE ENTREGA es PAGINA_VENTA_PLANES_SUSCRIPCION.pdf, generada desde el .html con Edge; esta version Word es respaldo editable.
 """
 from docx import Document
 from docx.shared import Pt, RGBColor, Cm
@@ -17,7 +18,7 @@ NOMBRE_BASICO = 'Explorer'
 NAR = RGBColor(0xE5, 0x4C, 0x09); GRIS = RGBColor(0x66, 0x66, 0x66); BLANCO = RGBColor(0xFF, 0xFF, 0xFF)
 CREMA = 'FFF8E7'; NARF = 'E54C09'; AMAR = 'FBC900'; GRISF = 'F2F2F2'
 OUT = (r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos'
-       r'\PROGRAMA SUBSCRIPCION\PAGINA_VENTA_PLANES_SUSCRIPCION.docx')
+       r'\PROGRAMA SUBSCRIPCION\PAGINA_VENTA_PLANES_SUSCRIPCION_word.docx')
 PIE = ('Global Teacher S.A.S. – Heiiu English Academy · Institución de educación para el trabajo y el desarrollo humano · Licencia Res. 1683 de 2012 · '
        'Programas de inglés Nivel A1, A2, B1 y B2 registrados mediante Res. 2253 del 26/08/2025 de la Secretaría de Educación de Bucaramanga · '
        'Certificado de conocimientos académicos en el área de inglés por nivel · Institución sujeta a inspección y vigilancia de la Secretaría de Educación de Bucaramanga · '
