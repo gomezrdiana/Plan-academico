@@ -205,11 +205,11 @@ tabla([
 
 # ================= 6. ARRANQUE DE ENERO =================
 h('6. Arranque de enero: parrilla, docentes, comisiones y caja')
-t('Parrilla de lunes a viernes, por BANDAS (decisión del 4/12 con el docente líder): Básica (A1 y A2) y Avanzada (B1 y B2). El escenario de la semana es el mismo para la banda; dentro de la sesión cada estudiante trabaja el contenido de su nivel con su libro y un rol distinto. '
+t('Parrilla de lunes a viernes, por BANDAS (decisión del 4/12 con el docente líder): Básica (A1 y A2) y Avanzada (B1 y B2). Cada franja es un escenario distinto del catálogo; dentro de la sesión cada estudiante trabaja el contenido de su nivel con su hoja de ruta y un rol distinto. '
   'Cada banda tiene 4 franjas al día, así que un Dreamer usa 2 y un Heiiuer 3. Dos docentes por hora cátedra; el de la banda Avanzada solo cobra las sesiones que abren.', after=3)
 tabla([
     ['Hora', 'Docente 1 · Banda Básica (A1 y A2)', 'Docente 2 · Banda Avanzada (B1 y B2)'],
-    ['8 a 10', 'Escenario de la semana', 'Escenario de la semana'], ['10 a 12', 'Escenario de la semana', 'Escenario de la semana'], ['2 a 4', 'Escenario de la semana', 'Escenario de la semana'], ['4 a 6', 'Escenario de la semana', 'Escenario de la semana'],
+    ['8 a 10', 'Escenario 1 del día', 'Escenario 1 del día'], ['10 a 12', 'Escenario 2 del día', 'Escenario 2 del día'], ['2 a 4', 'Escenario 3 del día', 'Escenario 3 del día'], ['4 a 6', 'Escenario 4 del día', 'Escenario 4 del día'],
 ], [3.0, 7.4, 7.4])
 tabla([
     ['Regla de operación', 'Cómo'],
@@ -219,7 +219,8 @@ tabla([
     ['Hora cátedra', '$18.000 desde el 12/01/2027 (antes $17.000). $20.000 en cada mes en que el docente cumpla: cero llegadas tarde (registro de la auxiliar), reportes y asistencia entregados el mismo día, y promedio de 8 o más estudiantes por sesión abierta. Un docente completo, a 40 h/semana, recibe unos $3.100.000 al mes a $18.000'],
     ['Paso a planta', 'Cuando un docente complete dos meses seguidos con 100 horas abiertas o más'],
     ['Heiiuer', 'Se vende desde el 12/01: usa 3 de las 4 franjas diarias de su banda. Si una banda se llena, se abre una segunda sesión en la misma franja con otro docente'],
-    ['Nivel y contenido', 'El nivel se asigna al ingreso con prueba de ubicación (A1 si empieza de cero); todas las sesiones del estudiante cuentan para ese nivel. El docente líder entrega antes del 12/01 el mapa escenario → módulos del libro por nivel, para cada banda: sin ese mapa no hay cómo certificar que culminó el programa'],
+    ['Nivel y contenido', 'El nivel se asigna al ingreso con prueba de ubicación (A1 si empieza de cero). Cada franja es un escenario distinto que cubre módulos concretos del libro de cada nivel; en dos semanas todos los módulos pasan por la parrilla. Cada estudiante tiene su lista de módulos: se le marcan al asistir y reserva los que le faltan. Nivel cerrado = horas + módulos + examen. Sin el catálogo escenario → módulos no hay cómo certificar'],
+    ['La sesión', '20 minutos de entrada guiada por el docente (vocabulario, estructura, ejemplos, modelado) y 100 de práctica en el escenario con corrección en el uso. La explicación ocurre en la sesión, no se deja a la disciplina del estudiante; la tarea refuerza'],
 ], [4.2, 13.6], primera_col_bold=True)
 
 h('Comisiones de venta (anexo para el abogado)', size=10.5, before=4)
@@ -284,7 +285,7 @@ tabla([
     ['Gerencia + abogado', 'Consulta escrita a la Secretaría de Educación: escenarios dentro del plan de estudios registrado y jornada. (A1/A2 bajo 160 h es de baja prioridad: la propia Secretaría los registró así)', '____ /12'],
     ['Administración', 'Reportar al SIET los costos 2025-2026 y los precios de la suscripción; corregir la dirección de la sede (Res. 2253 vs SIET)', 'antes del 12/01/2027'],
     ['Comercial', 'Corregir en las dos propuestas B2B que citan "Resolución 1581-1131" (es la Res. 2253 de 2025). Todo material nuevo del programa usa solo las frases de la sección 5 y lleva el pie ETDH', 'antes de publicar'],
-    ['Docente líder', 'Mapa escenario → módulos del libro por nivel para las dos bandas; hoja de ruta semanal; ciclos de 12 semanas con escenarios que no se repiten en el año y cierre de ciclo; rol de arranque para el A1 que empieza de cero; prueba de ubicación', 'antes del 12/01/2027'],
+    ['Docente líder', 'Encargo escrito (ENCARGO_DOCENTE_LIDER_SUSCRIPCION): catálogo de escenarios por banda con módulos por nivel, rotación de dos semanas, hoja de ruta por escenario con mini explicación, estructura 20/100 de la sesión, ciclos de 12 semanas y cierre de ciclo, rol de arranque del A1, prueba de ubicación', 'antes del 12/01/2027'],
     ['Académico', 'Examen Heiiu por nivel con su rúbrica; conteo semanal de sesiones y horas por estudiante', 'antes del 12/01/2027'],
 ], [3.0, 11.3, 3.5])
 

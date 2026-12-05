@@ -33,7 +33,9 @@ r = p.add_run('Decisiones de gerencia del 3 y 4 de diciembre de 2026 · Document
 SECCIONES = [
     ('LOS PLANES', [
         ('Qué se vende', 'Acceso por 12 meses a sesiones presenciales de 2 horas, reservadas cada semana. Contenido: los 4 programas registrados (A1, A2, B1, B2). Los escenarios son la forma de dar la clase.'),
-        ('Bandas', 'Las sesiones son por banda, no por nivel: Básica (A1 y A2) y Avanzada (B1 y B2). El escenario de la semana es el mismo para la banda; cada estudiante trabaja el contenido de su nivel con su libro. El nivel se asigna con prueba de ubicación y todas sus sesiones cuentan para ese nivel.'),
+        ('Bandas', 'Las sesiones son por banda, no por nivel: Básica (A1 y A2) y Avanzada (B1 y B2). Cada franja del día es un escenario distinto; cada escenario cubre módulos concretos del libro de cada nivel. El nivel se asigna con prueba de ubicación y todas sus sesiones cuentan para ese nivel.'),
+        ('Cómo se cubre el libro', 'Cada estudiante tiene su lista de módulos. Al asistir a un escenario se le marcan los que cubre; la herramienta le muestra los que faltan y él reserva esas franjas. En dos semanas todos los módulos pasan por la parrilla. No hay cohorte: el que entra en junio arranca su lista en cero. Nivel cerrado = horas + módulos + examen.'),
+        ('La sesión', '20 minutos de entrada guiada por el docente (vocabulario, estructura, ejemplos, modelado) y 100 de práctica en el escenario con corrección en el uso. La explicación se da en la sesión; la tarea refuerza, no es requisito.'),
         ('Beginner', '$299.000 al mes · hasta 6 sesiones por semana, máximo 2 por día (48 h al mes) · mínimo 4 sesiones por semana · sin examen incluido · hasta 3 diplomas al año'),
         ('Dreamer', '$439.000 al mes · hasta 10 sesiones por semana, máximo 2 por día (80 h) · mínimo 8 por semana · incluye el examen de A2 · hasta 5 diplomas'),
         ('Heiiuer', '$649.000 al mes · hasta 15 sesiones, máximo 3 por día (120 h + 4 h de tutoría) · mínimo 10 por semana · incluye el examen de B2 · hasta 9 diplomas. Se vende desde el 12 de enero: cada banda tiene 4 sesiones al día'),
@@ -70,7 +72,7 @@ SECCIONES = [
     ]),
     ('OPERACIÓN DE ENERO', [
         ('Qué se abre', 'Los tres planes. Parrilla de dos docentes: uno con la banda Básica (A1 y A2) en 4 franjas (8-10, 10-12, 2-4, 4-6) y otro con la banda Avanzada (B1 y B2) en las mismas 4 franjas.'),
-        ('Mapa de contenidos', 'El docente líder entrega antes del 12 de enero el mapa escenario → módulos del libro por nivel, para cada banda, y la hoja de ruta semanal. Es lo que sostiene el certificado. Pendiente suyo: rol de arranque para el A1 que empieza de cero.'),
+        ('Mapa de contenidos', 'El docente líder entrega antes del 12 de enero: catálogo de escenarios por banda con sus módulos por nivel, regla de rotación de dos semanas, hoja de ruta por escenario con la mini explicación, prueba de ubicación y rol de arranque para el A1 que empieza de cero. Es lo que sostiene el certificado.'),
         ('Contra el aburrimiento', 'Cuatro ciclos de 12 semanas al año con escenarios que no se repiten; hitos visibles (diploma cada 160 h, examen y certificado por nivel); cierre de ciclo con presentación, video o encuentro de bandas.'),
         ('Docentes', 'Hora cátedra por prestación de servicios: $18.000 desde el 12 de enero (antes $17.000). $20.000 el mes en que cumpla las tres: cero llegadas tarde, reportes y asistencia el mismo día, promedio de 8 o más por sesión. Pasa a planta con dos meses seguidos de 100 horas abiertas.'),
         ('Quién aplica el examen', 'La auxiliar administrativa por ahora; después se evalúa pagarlo por hora cátedra.'),
