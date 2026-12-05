@@ -63,12 +63,14 @@ tabla([
     ['6', 'Prueba de ubicación', 'Escrita y oral, 20 minutos, que asigne A1, A2, B1 o B2. Quién la aplica y la rúbrica.', '18/12'],
     ['7', 'Examen de nivel y rúbrica', 'Uno por nivel, escrito y oral, con rúbrica para que lo aplique y califique alguien distinto al docente de la sesión.', '8/01'],
     ['8', 'Cierre de ciclo', 'Qué pasa en la semana 12 de cada ciclo: presentación, video o encuentro de las dos bandas. Una página.', '8/01'],
+    ['9', 'Tareas, portafolio y VATS', 'Formato de la tarea de cada sesión (video corto en inglés sin leer + escrito de la hoja de ruta), canal de entrega y conteo del portafolio. Calendario de virtudes por quincena para todo 2027, igual para las dos bandas, con el ritual de 5 a 7 minutos dentro de los 20 de entrada, la frase del día, la carta al ingresar y la cápsula a los 30 días.', '18/12'],
 ], [0.7, 4.0, 10.1, 2.6])
 
 h('2. Las reglas que no se pueden romper')
 for x in [
     'Todo escenario está amarrado a módulos del libro. Un escenario "suelto", sin nivel y sin módulos, no entra al catálogo.',
     'La explicación ocurre en la sesión, en los primeros 20 minutos. No se deja a la disciplina del estudiante en casa; la tarea refuerza.',
+    'La formación en virtudes, el liderazgo y la autodisciplina no son un adorno: abren cada sesión y se evidencian en el portafolio. Sin portafolio al 70% no hay examen de nivel.',
     'Los documentos del programa no llevan nombres de metodologías ni nombres de estudiantes. Las hojas de ruta son material de la academia.',
     'Los docentes no comunican resultados de exámenes; lo hace coordinación por escrito.',
     'Nada en las hojas ni en el aula promete nivel, tiempo de certificación, empleo ni visa. Se dice "certificado del nivel" y nunca "externo", "homologación" ni "suficiencia".',
@@ -76,7 +78,7 @@ for x in [
     p = d.add_paragraph(style='List Bullet'); p.paragraph_format.space_after = Pt(1.5); r = p.add_run(x); r.font.size = Pt(9.5)
 
 h('3. Cómo se revisa')
-t('Reunión de 30 minutos con gerencia los jueves hasta el 8 de enero. El 18 de diciembre se revisan los entregables 1 a 6 contra esta hoja; lo que no esté se corrige antes del cierre. El 8 de enero se revisan el 3 completo, el 7 y el 8. Con los ocho entregables aprobados se publica la parrilla de la primera semana.', after=6)
+t('Reunión de 30 minutos con gerencia los jueves hasta el 8 de enero. El 18 de diciembre se revisan los entregables 1 a 6 y 9 contra esta hoja; lo que no esté se corrige antes del cierre. El 8 de enero se revisan el 3 completo, el 7 y el 8. Con los ocho entregables aprobados se publica la parrilla de la primera semana.', after=6)
 t('Recibido:   Docente líder: ______________________________        Gerencia: ______________________________        Fecha: ____ / 12 / 2026', size=9.5)
 
 d.save(OUT); print('OK', OUT)

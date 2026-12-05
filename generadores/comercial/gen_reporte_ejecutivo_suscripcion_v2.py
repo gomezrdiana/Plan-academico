@@ -179,6 +179,7 @@ for x in [
     'Cobro: cada periodo se paga por adelantado; sin pago no hay reserva de sesiones. Sesión reservada y no asistida cuenta como usada y como inasistencia (cancelación libre hasta 24 h antes).',
     'Cambio de plan: subir en cualquier momento pagando la diferencia; bajar solo al cumplir los 12 meses. Festivos: no hay clase y el estudiante reserva otro día de esa semana.',
     'El Fondo de Becas no aplica a la suscripción en 2027. Migración desde el programa de niveles: lo pagado y no cursado se abona a mensualidades, lo pendiente se paga primero, el contrato anterior cierra a paz y salvo.',
+    'Tareas: por sesión, un video corto en inglés y el escrito de la hoja de ruta. Para presentar el examen de nivel se exige, además de horas y módulos, el portafolio del nivel con al menos el 70% de las sesiones con video. No hay sanción económica por no hacer tarea.',
     'Libros: el docente los usa para el mapa de contenidos; el estudiante los compra si quiere (A1 $215.000, A2 $215.000, B1 $165.000; B2 no tiene libro; los tres $500.000). Todos reciben la hoja de ruta semanal del escenario. Material de trabajo $50.000 por año, al inicio; en retiro se devuelve lo no iniciado. Libros y material se reportan al SIET como otros cobros.',
     'Quien termina B2 antes del mes 12 sigue en sesiones de práctica de su nivel hasta completar los 12 periodos. El contrato es por 12 meses.',
     'Cierre vacacional: solo diciembre (del 18 de diciembre al inicio de clases de enero). Semana Santa y mitad de año la academia opera con normalidad.',
@@ -220,7 +221,8 @@ tabla([
     ['Paso a planta', 'Cuando un docente complete dos meses seguidos con 100 horas abiertas o más'],
     ['Heiiuer', 'Se vende desde el 12/01: usa 3 de las 4 franjas diarias de su banda. Si una banda se llena, se abre una segunda sesión en la misma franja con otro docente'],
     ['Nivel y contenido', 'El nivel se asigna al ingreso con prueba de ubicación (A1 si empieza de cero). Cada franja es un escenario distinto que cubre módulos concretos del libro de cada nivel; en dos semanas todos los módulos pasan por la parrilla. Cada estudiante tiene su lista de módulos: se le marcan al asistir y reserva los que le faltan. Nivel cerrado = horas + módulos + examen. Sin el catálogo escenario → módulos no hay cómo certificar'],
-    ['La sesión', '20 minutos de entrada guiada por el docente (vocabulario, estructura, ejemplos, modelado) y 100 de práctica en el escenario con corrección en el uso. La explicación ocurre en la sesión, no se deja a la disciplina del estudiante; la tarea refuerza'],
+    ['La sesión', '20 minutos de entrada guiada por el docente (ritual de la virtud, frase del día, vocabulario, estructura, ejemplos, modelado) y 100 de práctica en el escenario con corrección en el uso. La explicación ocurre en la sesión, no se deja a la disciplina del estudiante'],
+    ['Tareas, portafolio y VATS', 'Por sesión: video corto en inglés sin leer y escrito de la hoja de ruta, al portafolio del estudiante. Para presentar el examen de nivel: horas, módulos y portafolio con al menos el 70% de las sesiones con video. Virtud por quincena del calendario de la academia, carta al ingresar, cápsula a los 30 días, ticket de salida y error paper. Sin sanción económica y sin venderlo como garantía'],
 ], [4.2, 13.6], primera_col_bold=True)
 
 h('Comisiones de venta (anexo para el abogado)', size=10.5, before=4)
