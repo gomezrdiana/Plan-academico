@@ -46,9 +46,9 @@ for r, v in zip((6, 7, 8), (329000, 479000, 699000)):
     ws[f'I{r}'] = v; ws[f'J{r}'] = f'=I{r}*1.45'; ws[f'K{r}'] = f'=I{r}*10'
     for col in 'IJK':
         ws[f'{col}{r}'].number_format = '"$"#,##0'; ws[f'{col}{r}'].border = copy(ws[f'H{r}'].border)
-ws['A29'] = 'Material de trabajo ($50.000 por estudiante al año, todos)'; ws['B29'] = 50000; ws['C29'] = 'todos los suscriptores / 12'
+ws['A29'] = 'Material de trabajo ($50.000 por estudiante nuevo: kit + hojas digitales; Explorer y Dreamer; incluido en Heiiuer)'; ws['B29'] = 50000; ws['C29'] = '85% de los suscriptores / 12'
 for col, est in zip('DEF', ('C15', 'D15', 'E15')):
-    ws[f'{col}29'] = f'={est}*B29/12'
+    ws[f'{col}29'] = f'={est}*0.85*B29/12'
 ws['A30'] = 'Libros opcionales (supuesto: 25% compra 1 libro al año, precio promedio $198.000)'; ws['B30'] = 198000; ws['C30'] = '25% de los suscriptores / 12'
 for col, est in zip('DEF', ('C15', 'D15', 'E15')):
     ws[f'{col}30'] = f'={est}*0.25*B30/12'

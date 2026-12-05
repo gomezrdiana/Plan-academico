@@ -21,7 +21,7 @@ OUT = (r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recurso
 PIE = ('Global Teacher S.A.S. – Heiiu English Academy · Institución de educación para el trabajo y el desarrollo humano · Licencia Res. 1683 de 2012 · '
        'Programas de inglés Nivel A1, A2, B1 y B2 registrados mediante Res. 2253 del 26/08/2025 de la Secretaría de Educación de Bucaramanga · '
        'Certificado de conocimientos académicos en el área de inglés por nivel · Institución sujeta a inspección y vigilancia de la Secretaría de Educación de Bucaramanga · '
-       'Contrato a 12 meses con tarifa preferencial o sin permanencia, a su elección · Retracto de 5 días hábiles · Material de trabajo $50.000 por año · Libros opcionales · '
+       'Contrato a 12 meses con tarifa preferencial o sin permanencia, a su elección · Retracto de 5 días hábiles · Material de trabajo $50.000 (kit de bienvenida y hojas de ruta digitales; incluido en Heiiuer) · Libros opcionales · '
        'Los exámenes de nivel son de la academia y su resultado depende del desempeño · 317 717 3641 · heiiu.com')
 
 d = Document()
@@ -98,7 +98,7 @@ for i, fila in enumerate(filas, 1):
     for j, v in enumerate(fila):
         c = pt.rows[i].cells[j]; c.width = Cm(anchos[j]); cell_text(c, [(v, j == 0 or True, 9.5)], center=(j > 0))
 t('El precio de lanzamiento se conserva durante los 12 meses del contrato. Anual de contado: paga 10 meses y recibe 12. Se acepta crédito educativo con las entidades aliadas y tarjeta sin recargo.', size=8, color=GRIS, after=1)
-t('* El examen incluido se presenta sin costo si completa las horas del nivel dentro del plazo del plan: Dreamer, 200 horas en máximo 6 meses; Heiiuer, 575 horas en máximo 12 meses. Fuera del plazo tiene el valor del derecho de examen.   ** El libro no es obligatorio: todos los estudiantes reciben la hoja de ruta de cada escenario. Libros: A1 $215.000, A2 $215.000, B1 $165.000, los tres $500.000, pagaderos en cuotas con la mensualidad.', size=7.5, color=GRIS, after=4)
+t('* El examen incluido se presenta sin costo si completa las horas del nivel dentro del plazo del plan: Dreamer, 200 horas en máximo 6 meses; Heiiuer, 575 horas en máximo 12 meses. Fuera del plazo tiene el valor del derecho de examen.   ** El libro no es obligatorio: todos los estudiantes reciben la hoja de ruta digital de cada escenario. Libros: A1 $215.000, A2 $215.000, B1 $165.000, los tres $500.000, pagaderos en cuotas con la mensualidad.', size=7.5, color=GRIS, after=4)
 
 # ---------- cómo funciona + escalera ----------
 two = d.add_table(rows=1, cols=2)
@@ -107,8 +107,8 @@ cell_text(izq, [
     ('CÓMO FUNCIONA', True, 10),
     '1. Prueba de ubicación: entra en su nivel (A1, A2, B1 o B2) el día que quiera.',
     '2. Cada semana reserva sus sesiones dentro de su plan. Cada sesión es un escenario distinto: una entrevista, un hotel, una reunión de trabajo, entre muchos otros.',
-    '3. En cada sesión: 20 minutos de guía del docente y 100 de práctica real, con corrección en el uso. Recibe la hoja de ruta de cada escenario.',
-    '4. Completa las horas y los contenidos de su nivel, con su portafolio de videos, y presenta el examen de nivel. Si aprueba, recibe su certificado y sigue al siguiente nivel sin cambiar de salón ni de horario.',
+    '3. En cada sesión: 20 minutos de guía del docente y 100 de práctica real, con corrección en el uso. Con cada reserva recibe la hoja de ruta digital del escenario.',
+    '4. Completa las horas y los contenidos de su nivel, con su portafolio de videos, y presenta el examen de nivel el día de exámenes del mes. Si aprueba, recibe su certificado y sigue al siguiente nivel con los mismos horarios.',
     '5. Cada 160 horas de práctica recibe un diploma de asistencia. Cada sesión empieza con la virtud de la quincena: aquí se forma el carácter tanto como el inglés.',
 ], size=8.5, after=1.5)
 for p in izq.paragraphs[:1]:
