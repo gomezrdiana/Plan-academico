@@ -45,7 +45,7 @@ LA ACADEMIA se obliga a prestar al ESTUDIANTE, durante DOCE (12) PERIODOS MENSUA
 
 ### 2. ANEXOS Y PREVALENCIA
 
-**A.** Hacen parte integral de este contrato, y el ESTUDIANTE declara recibir copia: (i) el ANEXO DE CONDICIONES DEL PROGRAMA POR SUSCRIPCIÓN, con el plan, las tarifas con y sin permanencia, la modalidad de pago elegida, los valores de los exámenes de nivel y de los libros; (ii) el CALENDARIO ANUAL, con el cierre de fin de año y los días sin clase; (iii) el PAGARÉ y su CARTA DE INSTRUCCIONES, únicamente cuando se suscriban conforme a la cláusula 15; (iv) la AUTORIZACIÓN DE USO DE IMAGEN Y TESTIMONIO, voluntaria y suscrita por separado; (v) el CONSENTIMIENTO Y SUSCRIPCIÓN DEL REPRESENTANTE LEGAL, cuando el ESTUDIANTE sea menor de edad; (vi) el ACTA DE MIGRACIÓN, cuando el ESTUDIANTE provenga de otro programa de LA ACADEMIA conforme a la cláusula 22.
+**A.** Hacen parte integral de este contrato, y el ESTUDIANTE declara recibir copia: (i) el ANEXO DE CONDICIONES DEL PROGRAMA POR SUSCRIPCIÓN, con el plan, las tarifas con y sin permanencia, la modalidad de pago elegida, los valores de los exámenes de nivel y de los libros; (ii) el CALENDARIO ANUAL, con el cierre de fin de año y los días sin clase; (iii) el PAGARÉ y su CARTA DE INSTRUCCIONES, únicamente cuando se suscriban conforme a la cláusula 15; (iv) la AUTORIZACIÓN DE USO DE IMAGEN Y TESTIMONIO, voluntaria y suscrita por separado; (v) el ACTA DE MIGRACIÓN, cuando el ESTUDIANTE provenga de otro programa de LA ACADEMIA conforme a la cláusula 22.
 
 **B.** En caso de discrepancia prevalece este contrato. Los valores, plazos y tarifas registrados en los anexos son los aplicables, sin que su registro en un anexo les quite fuerza contractual.
 
@@ -143,7 +143,7 @@ El contrato es PERSONAL E INTRANSFERIBLE: el ESTUDIANTE no puede ceder ni compar
 
 ### 21. EDADES, MENORES DE EDAD Y REPRESENTANTE LEGAL
 
-El programa se ofrece a personas de la edad mínima registrada en el ANEXO DE CONDICIONES. Cuando el ESTUDIANTE sea menor de edad, este contrato, sus anexos y las autorizaciones de tratamiento de datos son suscritos por el padre, la madre o el representante legal, quien asume las obligaciones de pago en calidad de SUSCRIPTOR y responde por las obligaciones de asistencia, académicas y de conducta del menor, mediante el CONSENTIMIENTO Y SUSCRIPCIÓN DEL REPRESENTANTE LEGAL. LA ACADEMIA se comunica con el representante legal, y no con el menor, para todo asunto académico, disciplinario o financiero.
+El programa se ofrece a personas de la edad mínima registrada en el ANEXO DE CONDICIONES. Cuando el ESTUDIANTE sea menor de edad, este contrato, sus anexos y las autorizaciones de tratamiento de datos son suscritos por el padre, la madre o el representante legal, quien asume las obligaciones de pago en calidad de SUSCRIPTOR y responde por las obligaciones de asistencia, académicas y de conducta del menor; su firma en el encabezado de este contrato constituye su consentimiento, sin documento aparte. LA ACADEMIA se comunica con el representante legal, y no con el menor, para todo asunto académico, disciplinario o financiero.
 
 ### 22. ESTUDIANTES PROVENIENTES DE OTRO PROGRAMA DE LA ACADEMIA
 
@@ -177,7 +177,7 @@ El ESTUDIANTE y EL SUSCRIPTOR declaran que, ANTES DE PAGAR Y DE FIRMAR, recibier
 
 **POR GLOBAL TEACHER S.A.S.:** ______________________________ C.C. ________________
 
-**Fecha:** ____ / ____ / ______ · **Anexos entregados (marque):** [ ] Condiciones del Programa por Suscripción [ ] Calendario Anual [ ] Pagaré y Carta [ ] Imagen y Testimonio [ ] Consentimiento del Representante Legal [ ] Acta de Migración
+**Fecha:** ____ / ____ / ______ · **Anexos entregados (marque):** [ ] Condiciones del Programa por Suscripción [ ] Calendario Anual [ ] Pagaré y Carta [ ] Imagen y Testimonio [ ] Acta de Migración
 
 [PAGEBREAK]
 
