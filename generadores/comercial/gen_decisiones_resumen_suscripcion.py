@@ -71,7 +71,7 @@ SECCIONES = [
         ('Quien termina B2 antes', 'Sigue en sesiones de práctica de su nivel; el contrato es por 12 meses.'),
         ('Libros y material', 'El libro lo usa el docente para el mapa de contenidos; el estudiante lo compra si quiere: A1 $215.000, A2 $215.000, B1 $165.000 (B2 no tiene libro); los tres juntos $500.000. Cada libro, uno por uno, en 2 cuotas con la mensualidad; los tres juntos solo de contado. Se entrega al iniciar su nivel. En el Heiiuer van incluidos. En la venta no se dice "opcional": lo aclara la asesora si preguntan. Todos reciben la hoja de ruta de cada escenario, en digital, con la reserva. Material de trabajo: $50.000 al inicio = kit de bienvenida (tula, cuaderno, lapicero) + hojas digitales; incluido en el Heiiuer.'),
         ('Estudiantes del programa de niveles', 'Lo pagado y no cursado se abona a mensualidades; lo pendiente se paga primero; el contrato anterior cierra a paz y salvo con acta de migración.'),
-        ('Contrato', 'Contrato propio de 26 cláusulas (borrador para el abogado). El de 34 cláusulas queda para el programa de niveles. Intransferible; menores firman con representante legal.'),
+        ('Contrato', 'Contrato propio de 26 cláusulas (borrador para el abogado). El de 34 cláusulas queda para el programa de niveles. Intransferible; menores firman con representante legal. Sin pausas por viajes o trabajo; única excepción: incapacidad médica de la EPS de 15 días o más (sin cuota, se extiende, tope 90 días al año).'),
     ]),
     ('OPERACIÓN DE ENERO', [
         ('Qué se abre', 'Los tres planes. Parrilla de dos docentes: uno con la banda Básica (A1 y A2) en 4 franjas (8-10, 10-12, 2-4, 4-6) y otro con la banda Avanzada (B1 y B2) en las mismas 4 franjas.'),
