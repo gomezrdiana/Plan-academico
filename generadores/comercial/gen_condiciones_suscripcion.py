@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Documento de condiciones del programa por suscripcion (4/12/2026).
 
-Dos salidas en recursos/comercial/productos/PROGRAMA SUBSCRIPCION/:
+Dos salidas en recursos/comercial/productos/PROGRAMA SUBSCRIPCION/2_FINAL/LEGAL/:
  1. CONDICIONES_SUSCRIPCION_HOJA_ESTUDIANTE_v1.docx  -> la hoja que lee y firma el estudiante (externa; usted;
     las dos tarifas con el mismo tamano; casilla de eleccion; pie ETDH). Sin corchetes: rayas ____.
  2. CONDICIONES_SUSCRIPCION_NOTAS_ABOGADO_v1.docx    -> texto base y puntos a validar para el contrato propio (interno).
@@ -14,7 +14,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 NAR = RGBColor(0xE5, 0x4C, 0x09); GRIS = RGBColor(0x77, 0x77, 0x77); CREMA = 'FFF8E7'
-BASE = r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos\PROGRAMA SUBSCRIPCION'
+BASE = r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos\PROGRAMA SUBSCRIPCION\2_FINAL\LEGAL'
 PIE_ETDH = ('Global Teacher S.A.S. – Heiiu English Academy. Institución de educación para el trabajo y el desarrollo humano. '
             'Licencia de funcionamiento Res. 1683 de 2012. Programas de inglés Nivel A1, A2, B1 y B2 registrados mediante Res. 2253 del 26/08/2025 '
             'de la Secretaría de Educación de Bucaramanga. Certificado de conocimientos académicos en el área de inglés por nivel. '

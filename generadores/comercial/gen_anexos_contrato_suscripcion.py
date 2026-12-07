@@ -5,7 +5,7 @@
 2. ACTA_MIGRACION_NIVELES_A_SUSCRIPCION    (clausula 22 del contrato)
 3. ACTA_PAZ_Y_SALVO_CIERRE_SUSCRIPCION     (clausula 18)
 4. CARTA_AVISO_VENCIMIENTO_12_PERIODOS     (clausula 17)
-Salida: recursos/comercial/contratos_matricula/SUSCRIPCION_ANEXOS/*.docx (PDF con Word). Rayas ____ para lo variable; sin corchetes.
+Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/2_FINAL/LEGAL/*.docx (PDF con Word). Rayas ____ para lo variable; sin corchetes.
 Festivos 2027 segun la lista entregada por gerencia el 4/12/2026 (ene 11; mar 22, 25, 26; may 1, 10, 31; jun 7; jul 5, 12, 20; ago 7, 16; oct 18; nov 1, 15; dic 8). El lunes 12 de julio es el nuevo festivo de la Virgen de Chiquinquira (9 de julio, Ley 2578 del 1/06/2026, trasladado al lunes): verificado el 4/12/2026. Colombia tiene 19 festivos desde 2026.
 """
 import os
@@ -16,7 +16,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 NAR = RGBColor(0xE5, 0x4C, 0x09); GRIS = RGBColor(0x77, 0x77, 0x77); CREMA = 'FFF8E7'
-OUT = r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\contratos_matricula\SUSCRIPCION_ANEXOS'
+OUT = r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos\PROGRAMA SUBSCRIPCION\2_FINAL\LEGAL'
 os.makedirs(OUT, exist_ok=True)
 PIE = ('Global Teacher S.A.S. – Heiiu English Academy · NIT 900.422.478-2 · Carrera 27 # 48-49, segundo piso, Bucaramanga · 317 717 3641 · '
        'Licencia Res. 1683 de 2012 · Programas de inglés A1, A2, B1 y B2 registrados mediante Res. 2253 de 2025, Secretaría de Educación de Bucaramanga · '

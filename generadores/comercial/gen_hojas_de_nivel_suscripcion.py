@@ -7,7 +7,7 @@ MASTER_BLUEPRINT_HEIIU.md seccion 2 (horas, B2 sin libro, 12 modulos en B2); gen
 VERSION_2/B2_2H (los 71 contextos ya escritos del B2). Los BLOQUES TEMATICOS y los 12 modulos de B2 son una propuesta de
 agrupacion para el docente lider: se marcan como tales.
 Documento interno, por rol, en usted. Sin nombres de metodologias.
-Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/HOJAS_DE_NIVEL/HOJA_NIVEL_{A1,A2,B1,B2}.docx (PDF con Word).
+Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/2_FINAL/ACADEMICO/HOJAS_DE_NIVEL/HOJA_NIVEL_{A1,A2,B1,B2}.docx (PDF con Word).
 """
 import os
 from docx import Document
@@ -17,7 +17,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 NAR = RGBColor(0xE5, 0x4C, 0x09); GRIS = RGBColor(0x66, 0x66, 0x66); CREMA = 'FFF8E7'
-OUT = r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos\PROGRAMA SUBSCRIPCION\HOJAS_DE_NIVEL'
+OUT = r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos\PROGRAMA SUBSCRIPCION\2_FINAL\ACADEMICO\HOJAS_DE_NIVEL'
 os.makedirs(OUT, exist_ok=True)
 
 

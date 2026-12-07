@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Encargo de una pagina al docente lider del programa por suscripcion (5/12/2026). Por rol, en usted.
 
-Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/ENCARGO_DOCENTE_LIDER_SUSCRIPCION.docx (PDF con Word).
+Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/2_FINAL/ACADEMICO/ENCARGO_DOCENTE_LIDER_SUSCRIPCION.docx (PDF con Word).
 """
 from docx import Document
 from docx.shared import Pt, RGBColor, Cm
@@ -11,7 +11,7 @@ from docx.oxml import OxmlElement
 
 NAR = RGBColor(0xE5, 0x4C, 0x09); GRIS = RGBColor(0x77, 0x77, 0x77); CREMA = 'FFF8E7'
 OUT = (r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos'
-       r'\PROGRAMA SUBSCRIPCION\ENCARGO_DOCENTE_LIDER_SUSCRIPCION.docx')
+       r'\PROGRAMA SUBSCRIPCION\2_FINAL\ACADEMICO\ENCARGO_DOCENTE_LIDER_SUSCRIPCION.docx')
 
 d = Document()
 for s in d.sections:

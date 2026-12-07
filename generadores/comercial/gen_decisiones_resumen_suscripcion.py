@@ -2,7 +2,7 @@
 """Cuadro de decisiones del programa por suscripcion: solo lo decidido, en una tabla facil de leer (4/12/2026).
 
 Resume DECISIONES_GERENCIA_2026-12-03.md (la bitacora completa, con fuentes y pendientes, sigue siendo el .md).
-Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/DECISIONES_SUSCRIPCION_CUADRO.docx (PDF con Word).
+Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/2_FINAL/GERENCIA_Y_FINANZAS/DECISIONES_SUSCRIPCION_CUADRO.docx (PDF con Word).
 """
 from docx import Document
 from docx.shared import Pt, RGBColor, Cm
@@ -12,7 +12,7 @@ from docx.oxml import OxmlElement
 
 NAR = RGBColor(0xE5, 0x4C, 0x09); GRIS = RGBColor(0x77, 0x77, 0x77); CREMA = 'FFF8E7'
 OUT = (r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos'
-       r'\PROGRAMA SUBSCRIPCION\DECISIONES_SUSCRIPCION_CUADRO.docx')
+       r'\PROGRAMA SUBSCRIPCION\2_FINAL\GERENCIA_Y_FINANZAS\DECISIONES_SUSCRIPCION_CUADRO.docx')
 
 d = Document()
 for s in d.sections:

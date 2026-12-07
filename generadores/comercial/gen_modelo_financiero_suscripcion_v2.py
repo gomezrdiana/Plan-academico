@@ -10,15 +10,15 @@ de DECISIONES_GERENCIA_2026-12-03.md:
 - EBITDA anualizado por formula (10 meses regulares + enero 17/26 + diciembre 55%) en vez de numeros pegados;
 - hoja nueva 'Condiciones_y_Rutas' con planes, minimos, examen de nivel y escalera de certificados.
 Las formulas quedan sin cache: Excel recalcula al abrir (fullCalcOnLoad).
-Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/Modelo_Financiero_Academia_Escenarios_2027_v2.xlsx
+Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/2_FINAL/GERENCIA_Y_FINANZAS/Modelo_Financiero_Academia_Escenarios_2027_v2.xlsx
 """
 from copy import copy
 import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 
 BASE = r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos\PROGRAMA SUBSCRIPCION'
-SRC = BASE + r'\Modelo_Financiero_Academia_Escenarios_2027.xlsx'
-OUT = BASE + r'\Modelo_Financiero_Academia_Escenarios_2027_v2.xlsx'
+SRC = BASE + r'\1_ORIGINALES\Modelo_Financiero_Academia_Escenarios_2027.xlsx'
+OUT = BASE + r'\2_FINAL\GERENCIA_Y_FINANZAS\Modelo_Financiero_Academia_Escenarios_2027_v2.xlsx'
 
 wb = openpyxl.load_workbook(SRC)
 wb.calculation.fullCalcOnLoad = True

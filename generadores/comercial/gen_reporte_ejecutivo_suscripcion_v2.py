@@ -6,7 +6,7 @@ decisiones de gerencia de DECISIONES_GERENCIA_2026-12-03.md (sin preventa, inici
 certificado por nivel + diploma de 160 h, examen de nivel incluido, minimo en dias sin cobro, sin garantia,
 pago anual 10x12, cierre vacacional no cobrado, pie de publicidad ETDH).
 Documento INTERNO de gerencia: por roles, no circula. Los originales de gerencia (v1) no se tocan.
-Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/REPORTE_EJECUTIVO_SUSCRIPCION_v2.docx (PDF con Word).
+Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/2_FINAL/GERENCIA_Y_FINANZAS/REPORTE_EJECUTIVO_SUSCRIPCION_v2.docx (PDF con Word).
 """
 from docx import Document
 from docx.shared import Pt, RGBColor, Cm
@@ -16,7 +16,7 @@ from docx.oxml import OxmlElement
 
 NAR = RGBColor(0xE5, 0x4C, 0x09); GRIS = RGBColor(0x77, 0x77, 0x77); CREMA = 'FFF8E7'
 OUT = (r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos'
-       r'\PROGRAMA SUBSCRIPCION\REPORTE_EJECUTIVO_SUSCRIPCION_v2.docx')
+       r'\PROGRAMA SUBSCRIPCION\2_FINAL\GERENCIA_Y_FINANZAS\REPORTE_EJECUTIVO_SUSCRIPCION_v2.docx')
 
 
 def pesos(n):

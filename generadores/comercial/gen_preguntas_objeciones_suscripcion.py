@@ -6,7 +6,7 @@ respuestas claras a posibles objeciones o problemas; sobre todo que no nos salte
 Cada fila: pregunta, respuesta con lo decidido hoy (DECISIONES_GERENCIA_2026-12-03.md), y estado:
 DECIDIDO / PENDIENTE (quien decide) / RIESGO (no esta cubierto en el modelo).
 Documento INTERNO, por roles, no circula.
-Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/PREGUNTAS_OBJECIONES_RIESGOS_SUSCRIPCION.docx (PDF con Word).
+Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/2_FINAL/GERENCIA_Y_FINANZAS/PREGUNTAS_OBJECIONES_RIESGOS_SUSCRIPCION.docx (PDF con Word).
 """
 from docx import Document
 from docx.shared import Pt, RGBColor, Cm
@@ -18,7 +18,7 @@ from docx.oxml import OxmlElement
 NAR = RGBColor(0xE5, 0x4C, 0x09); GRIS = RGBColor(0x77, 0x77, 0x77); CREMA = 'FFF8E7'
 ROJO = 'FBE4E4'; VERDE = 'E8F4E8'; AMAR = 'FFF4CC'
 OUT = (r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos'
-       r'\PROGRAMA SUBSCRIPCION\PREGUNTAS_OBJECIONES_RIESGOS_SUSCRIPCION.docx')
+       r'\PROGRAMA SUBSCRIPCION\2_FINAL\GERENCIA_Y_FINANZAS\PREGUNTAS_OBJECIONES_RIESGOS_SUSCRIPCION.docx')
 
 d = Document()
 sec = d.sections[0]

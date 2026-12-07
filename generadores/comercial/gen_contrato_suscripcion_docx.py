@@ -2,7 +2,7 @@
 """Convierte CONTRATO_SUSCRIPCION_HEIIU_2027_BORRADOR_v1.md a .docx (el md es la fuente de verdad).
 
 Soporta: # ## ### (titulos), parrafos, **negrita** en linea, > citas, listas - y 1., tablas |, [PAGEBREAK] y ---.
-Salida: recursos/comercial/contratos_matricula/CONTRATO_SUSCRIPCION_HEIIU_2027_BORRADOR_v1.docx (PDF con Word).
+Salida: recursos/comercial/productos/PROGRAMA SUBSCRIPCION/2_FINAL/LEGAL/CONTRATO_SUSCRIPCION_HEIIU_2027_BORRADOR_v1.docx (PDF con Word).
 """
 import re
 from docx import Document
@@ -12,7 +12,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 NAR = RGBColor(0xE5, 0x4C, 0x09); GRIS = RGBColor(0x77, 0x77, 0x77)
-BASE = r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\contratos_matricula'
+BASE = r'C:\Users\pedro\Downloads\diana gt\heiiu\estrategia global Heiiu\recursos\comercial\productos\PROGRAMA SUBSCRIPCION\2_FINAL\LEGAL'
 SRC = BASE + r'\CONTRATO_SUSCRIPCION_HEIIU_2027_BORRADOR_v1.md'
 OUT = BASE + r'\CONTRATO_SUSCRIPCION_HEIIU_2027_BORRADOR_v1.docx'
 

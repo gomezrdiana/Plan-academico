@@ -86,8 +86,9 @@ recursos/comercial/estrategia comercial/*.jpg
 recursos/comercial/productos/VACACIONAL_KIDS/WhatsApp Image*
 
 # proyeccion de pagos de gerencia (datos personales y nombres): nunca al repo
-recursos/comercial/productos/PROGRAMA SUBSCRIPCION/PROYECCION DE PAGOS*
+recursos/comercial/productos/PROGRAMA SUBSCRIPCION/**/PROYECCION DE PAGOS*
 
 # carpeta de entrega (copias empaquetadas; las fuentes ya estan versionadas)
 recursos/comercial/productos/PROGRAMA SUBSCRIPCION/ENTREGA_SUSCRIPCION_*/
 recursos/comercial/productos/PROGRAMA SUBSCRIPCION/ENTREGA_SUSCRIPCION_*.zip
+recursos/comercial/productos/PROGRAMA SUBSCRIPCION/PROGRAMA_SUSCRIPCION_FINAL_*.zip
