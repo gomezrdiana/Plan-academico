@@ -145,7 +145,7 @@ D.t('Cuando usted completa las horas, los contenidos y el portafolio de su nivel
 
 D.h('6. Material de trabajo y libros')
 D.n(1, 'Material de trabajo: $50.000, que se paga al inicio junto con el primer periodo (incluido en el plan Heiiuer). Comprende el kit de bienvenida (morral, cuaderno y lapicero) y la hoja de ruta digital de cada escenario, que recibe con la confirmación de cada reserva: vocabulario, estructura, su rol, lo que debe preparar y la tarea.')
-D.n(2, 'Libro del nivel: se adquiere al iniciar cada nivel. A1 $215.000, A2 $215.000, B1 $165.000; el nivel B2 no tiene libro. Cada libro puede pagarse en 2 cuotas junto con la mensualidad y se entrega una vez pagado; en caso de retiro solo se cobran los libros ya entregados. Los tres juntos, pagados de una vez: $500.000. En el plan Heiiuer los tres libros están incluidos. Quien no adquiera el libro recibe igualmente la hoja de ruta digital de cada escenario y puede presentar el examen y certificar su nivel.')
+D.n(2, 'Libro del nivel: se adquiere al iniciar cada nivel. A1 $215.000, A2 $215.000, B1 $165.000; el nivel B2 no tiene libro. Cada libro puede pagarse en 2 cuotas junto con la mensualidad y se entrega una vez pagado; en caso de retiro solo se cobran los libros ya entregados. Los tres juntos, pagados de una vez: $500.000. En el plan Heiiuer los tres libros están incluidos. El libro se recomienda para aprovechar mejor las sesiones; en todo caso usted recibe la hoja de ruta digital de cada escenario y puede presentar el examen y certificar su nivel con o sin libro.')
 
 d.add_page_break()
 D.h('7. Retiro, retracto y permanencia', before=0)
