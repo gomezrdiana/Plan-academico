@@ -1,6 +1,8 @@
 # CONTRATO DE SUSCRIPCIÓN AL PROGRAMA DE INGLÉS POR SESIONES — HEIIU ENGLISH ACADEMY
 ## BORRADOR v1.1 · 7/12/2026 (v1 del 4/12) · PENDIENTE VISTO BUENO DEL ABOGADO · NO SE FIRMA EN ESTA VERSIÓN
 
+> **Versión para firma (7/12):** `CONTRATO_SUSCRIPCION_HEIIU_2027_PARA_FIRMA.html` → `.pdf`: una hoja carta, cara 1 formulario de datos, plan y firmas; cara 2 las mismas 26 cláusulas condensadas, a dos columnas, con raya para iniciales al final de cada una. Este archivo es el texto extendido de referencia para el abogado; el que se imprime y se firma es el de una hoja.
+
 > **Regla de diseño (igual que el contrato de matrícula v2):** el cuerpo no contiene precios, nombres de planes con cifras, fechas de calendario ni porcentajes que puedan cambiar en tres meses. Todo lo variable vive en el **ANEXO DE CONDICIONES DEL PROGRAMA POR SUSCRIPCIÓN** (la hoja que el estudiante lee y firma, versión 1 del 4/12/2026) y en el **CALENDARIO ANUAL**. Este contrato reemplaza, para la suscripción, al contrato de matrícula de 34 cláusulas, que sigue vigente para el programa de niveles. Fuente de las reglas: DECISIONES_GERENCIA_2026-12-03.md.
 
 ---
