@@ -135,7 +135,7 @@ Toda terminación se documenta mediante ACTA DE PAZ Y SALVO Y CIERRE DE CONTRATO
 
 ### 19. CAMBIO DE PLAN
 
-El ESTUDIANTE puede SUBIR de plan en cualquier momento, pagando desde ese periodo la tarifa del nuevo plan en la misma modalidad y conservando la fecha de inicio del contrato; las condiciones del examen incluido del nuevo plan se cuentan desde el cambio. El ESTUDIANTE puede BAJAR de plan al cumplirse los doce periodos, o antes en la modalidad sin permanencia con efecto desde el periodo siguiente.
+El ESTUDIANTE puede SUBIR de plan en cualquier momento, pagando desde ese periodo la tarifa del nuevo plan en la misma modalidad y conservando la fecha de inicio del contrato; las condiciones del examen incluido del nuevo plan se cuentan desde el cambio. El ESTUDIANTE puede BAJAR de plan UNA (1) sola vez durante el contrato, después del primer periodo y con efecto desde el periodo siguiente, conservando la fecha de inicio, los doce periodos y la tarifa de lanzamiento que tenga; desde el cambio cesan los beneficios del plan anterior (examen incluido no presentado, tutoría, libros y material no entregados); los libros y el kit ya entregados quedan con el ESTUDIANTE sin cobro ni devolución y los certificados obtenidos conservan su validez. En el pago anual, los periodos cursados se liquidan a la tarifa mensual con permanencia del plan anterior y el resto se abona a los periodos del nuevo plan; el excedente queda como SALDO A FAVOR aplicable a exámenes, libros o periodos adicionales, sin devolución en dinero. En la modalidad sin permanencia el cambio de plan rige desde el periodo siguiente, sin límite.
 
 ### 20. CARÁCTER PERSONAL E INTRANSFERIBLE; NO HAY SUSPENSIONES
 

@@ -178,7 +178,7 @@ for x in [
     'Menores de edad: firma el representante legal. Cobranza conforme a la Ley 2300 de 2023. PQR con respuesta en 15 días hábiles.',
     'Sin garantía de aprendizaje. La garantía por escrito sigue solo en el programa de niveles.',
     'Cobro: cada periodo se paga por adelantado; sin pago no hay reserva de sesiones. Sesión reservada y no asistida cuenta como usada y como inasistencia (cancelación libre hasta 24 h antes).',
-    'Cambio de plan: subir en cualquier momento pagando la diferencia; bajar solo al cumplir los 12 meses. Festivos: no hay clase y el estudiante reserva otro día de esa semana.',
+    'Cambio de plan: subir en cualquier momento pagando la diferencia; bajar una sola vez desde el periodo siguiente, conservando fecha y precio, sin los beneficios del plan anterior no usados (decisión 38). Festivos: no hay clase y el estudiante reserva otro día de esa semana.',
     'El Fondo de Becas no aplica a la suscripción en 2027. Migración desde el programa de niveles: lo pagado y no cursado se abona a mensualidades, lo pendiente se paga primero, el contrato anterior cierra a paz y salvo.',
     'Tarjeta: sin recargo al cliente; el costo de la pasarela lo absorbe la academia y la comisión del asesor se liquida sobre el recaudo neto.',
     'Tareas: por sesión, un video corto en inglés y el escrito de la hoja de ruta. Para presentar el examen de nivel se exige, además de horas y módulos, el portafolio del nivel con al menos el 70% de las sesiones con video. No hay sanción económica por no hacer tarea.',
