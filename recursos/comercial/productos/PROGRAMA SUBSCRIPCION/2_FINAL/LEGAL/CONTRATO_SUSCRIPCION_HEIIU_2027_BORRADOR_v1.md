@@ -45,7 +45,7 @@ LA ACADEMIA se obliga a prestar al ESTUDIANTE, durante DOCE (12) PERIODOS MENSUA
 
 ### 2. ANEXOS Y PREVALENCIA
 
-**A.** Hacen parte integral de este contrato, y el ESTUDIANTE declara recibir copia: (i) el ANEXO DE CONDICIONES DEL PROGRAMA POR SUSCRIPCIÓN, con el plan, las tarifas con y sin permanencia, la modalidad de pago elegida, los valores de los exámenes de nivel y de los libros; (ii) el CALENDARIO ANUAL, con el cierre de fin de año y los días sin clase; (iii) el PAGARÉ y su CARTA DE INSTRUCCIONES, únicamente cuando se suscriban conforme a la cláusula 15; (iv) la AUTORIZACIÓN DE USO DE IMAGEN Y TESTIMONIO, voluntaria y suscrita por separado; (v) el ACTA DE MIGRACIÓN, cuando el ESTUDIANTE provenga de otro programa de LA ACADEMIA conforme a la cláusula 22.
+**A.** Hacen parte integral de este contrato, y el ESTUDIANTE declara recibir copia: (i) el ANEXO DE CONDICIONES DEL PROGRAMA POR SUSCRIPCIÓN, con el plan, las tarifas con y sin permanencia, la modalidad de pago elegida, los valores de los exámenes de nivel y de los libros; (ii) el CALENDARIO ANUAL, con el cierre de fin de año y los días sin clase; (iii) el PAGARÉ y su CARTA DE INSTRUCCIONES, únicamente cuando se suscriban conforme a la cláusula 15; (iv) el ACTA DE MIGRACIÓN, cuando el ESTUDIANTE provenga de otro programa de LA ACADEMIA conforme a la cláusula 22.
 
 **B.** En caso de discrepancia prevalece este contrato. Los valores, plazos y tarifas registrados en los anexos son los aplicables, sin que su registro en un anexo les quite fuerza contractual.
 
@@ -155,7 +155,7 @@ El ESTUDIANTE se compromete a respetar a los docentes y a los demás participant
 
 ### 24. TRATAMIENTO DE DATOS PERSONALES E IMAGEN
 
-El ESTUDIANTE y EL SUSCRIPTOR autorizan a GLOBAL TEACHER S.A.S. el tratamiento de sus datos personales conforme a la Ley 1581 de 2012 y a la política de tratamiento de datos de LA ACADEMIA, para: ejecución del contrato; sistema de reservas, asistencia y conteo de horas; evaluación y certificación; gestión de cartera y cobranza; comunicaciones institucionales; y reportes de resultados en forma anónima o agregada. El acceso al registro de reservas y asistencia se limita al personal que lo requiera por su función. El uso del nombre, la imagen, la voz o el testimonio del ESTUDIANTE con fines publicitarios requiere la AUTORIZACIÓN DE USO DE IMAGEN Y TESTIMONIO, voluntaria, suscrita por separado y revocable hacia el futuro; su negativa no afecta el servicio ni las condiciones económicas.
+El ESTUDIANTE y EL SUSCRIPTOR autorizan a GLOBAL TEACHER S.A.S. el tratamiento de sus datos personales conforme a la Ley 1581 de 2012 y a la política de tratamiento de datos de LA ACADEMIA, para: ejecución del contrato; sistema de reservas, asistencia y conteo de horas; evaluación y certificación; gestión de cartera y cobranza; comunicaciones institucionales; y reportes de resultados en forma anónima o agregada. El acceso al registro de reservas y asistencia se limita al personal que lo requiera por su función. El uso del nombre, la imagen, la voz o el testimonio del ESTUDIANTE con fines publicitarios requiere la AUTORIZACIÓN DE USO DE IMAGEN Y TESTIMONIO que consta en recuadro propio en el encabezado del contrato (7/12: ya no es hoja aparte), con casillas SÍ / NO y firma independiente de la firma del contrato, voluntaria y revocable por escrito hacia el futuro; su negativa o revocación no afecta el servicio ni las condiciones económicas.
 
 ### 25. PETICIONES, QUEJAS Y RECLAMOS; COMUNICACIONES
 
@@ -177,7 +177,7 @@ El ESTUDIANTE y EL SUSCRIPTOR declaran que, ANTES DE PAGAR Y DE FIRMAR, recibier
 
 **POR GLOBAL TEACHER S.A.S.:** ______________________________ C.C. ________________
 
-**Fecha:** ____ / ____ / ______ · **Anexos entregados (marque):** [ ] Condiciones del Programa por Suscripción [ ] Calendario Anual [ ] Pagaré y Carta [ ] Imagen y Testimonio [ ] Acta de Migración
+**Fecha:** ____ / ____ / ______ · **Anexos entregados (marque):** [ ] Condiciones del Programa por Suscripción [ ] Calendario Anual [ ] Pagaré y Carta [ ] Acta de Migración
 
 [PAGEBREAK]
 
