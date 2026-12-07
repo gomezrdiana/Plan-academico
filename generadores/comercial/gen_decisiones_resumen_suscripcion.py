@@ -60,7 +60,7 @@ SECCIONES = [
         ('Cobro', 'Cada periodo se paga por adelantado. Sin pago no se pueden reservar sesiones.'),
         ('Reservas', 'Hasta el viernes anterior; cambios hasta 24 horas antes. Sesión reservada y no asistida cuenta como usada y como inasistencia. Las no usadas no se acumulan.'),
         ('Sesión que no abre', 'Con menos de 4 reservas se cierra con aviso; el estudiante se reubica sin costo y la sesión se repone. Con más de 16 reservados se abre una segunda sesión.'),
-        ('Cierre de fin de año', 'Del 18 de diciembre al inicio de clases de enero. No se cobra y el periodo se extiende. Es el único cierre: Semana Santa y mitad de año se opera.'),
+        ('Cierre de fin de año', 'Del 18 de diciembre al inicio de clases de enero. Las 12 cuotas se pagan seguidas en su fecha; los 24 días del cierre se agregan al final del contrato. Es el único cierre: Semana Santa y mitad de año se opera.'),
         ('Festivos', 'No hay clase; el estudiante reserva otro día de esa semana. El contrato no se extiende.'),
         ('Retiro con permanencia', 'Se cobra solo el beneficio recibido por la tarifa preferencial en los meses cursados. Nunca las cuotas que faltan. Fórmula la cierra el abogado.'),
         ('Retiro del anual', 'Meses cursados a tarifa sin permanencia; se devuelve el resto.'),

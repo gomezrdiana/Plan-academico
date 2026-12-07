@@ -91,8 +91,8 @@ D.tabla([
     ['Qué', 'Cuándo', 'Efecto en el contrato'],
     ['Inicio de clases del programa', 'Martes 12 de enero de 2027', 'Primer periodo de los contratos firmados hasta esa fecha'],
     ['Último día de sesiones del año', 'Viernes 17 de diciembre de 2027', '—'],
-    ['Cierre de fin de año', 'Del sábado 18 de diciembre de 2027 al lunes 10 de enero de 2028', 'No hay sesiones, no se causan cuotas; el periodo en curso se extiende por los días del cierre'],
-    ['Reapertura', 'Martes 11 de enero de 2028', 'Continúa el periodo que estaba en curso el 17 de diciembre'],
+    ['Cierre de fin de año', 'Del sábado 18 de diciembre de 2027 al lunes 10 de enero de 2028', 'No hay sesiones. Las cuotas se siguen pagando en su fecha; los 24 días del cierre se agregan al final del contrato'],
+    ['Reapertura', 'Martes 11 de enero de 2028', 'Se retoman las sesiones; las fechas de pago no cambian'],
     ['Semana Santa (22 al 26 de marzo)', 'La academia opera; solo el jueves 25 y el viernes 26 son festivos', 'Días festivos: ver punto 2'],
     ['Vacaciones escolares de mitad de año', 'La academia opera con normalidad', 'Sin efecto'],
 ], [5.2, 6.0, 6.2], bold_first=True)
@@ -118,9 +118,9 @@ D.tabla([
     ['Periodo', 'Va del', 'Al'],
     ['1', '12 de enero de 2027', '11 de febrero de 2027'],
     ['2 a 11', 'el día 12 de cada mes', 'el día 11 del mes siguiente'],
-    ['12', '12 de diciembre de 2027', 'Se pausa el 18 de diciembre; se completa del 11 de enero de 2028 al 4 de febrero de 2028'],
+    ['12', '12 de diciembre de 2027', '11 de enero de 2028. Después se agregan los 24 días del cierre: el servicio termina el 4 de febrero de 2028'],
 ], [2.5, 6.0, 8.9], bold_first=True)
-D.t('Un contrato que empiece otro día del año sigue la misma regla: 12 periodos de un mes, y el periodo que cruce el cierre de fin de año se extiende por los días del cierre.', size=9, color=GRIS)
+D.t('Un contrato que empiece otro día del año sigue la misma regla: 12 cuotas mensuales en la misma fecha y, al final, se agregan los 24 días del cierre de fin de año.', size=9, color=GRIS)
 D.t('Las sesiones reservadas que la academia no pueda prestar (sesión cerrada por menos de 4 reservas, fuerza mayor) se reponen dentro de los 30 días siguientes, además del tope del plan.', size=9, color=GRIS, after=6)
 D.t('Publicado el ____ de ________ de 2026.   Por la academia: _______________________________', after=6)
 D.pie()

@@ -51,9 +51,9 @@ LA ACADEMIA se obliga a prestar al ESTUDIANTE, durante DOCE (12) PERIODOS MENSUA
 
 **C.** Este contrato NO incorpora el Anexo de Garantía Heiiu de Aprendizaje ni ninguna garantía de resultado; ese anexo pertenece exclusivamente al programa de niveles y no se aplica por remisión, analogía ni manifestación verbal.
 
-### 3. DURACIÓN, PERIODOS CON SERVICIO, CIERRE DE FIN DE AÑO Y DÍAS SIN CLASE
+### 3. DURACIÓN, CUOTAS CONSECUTIVAS, CIERRE DE FIN DE AÑO Y DÍAS SIN CLASE
 
-El contrato comprende doce (12) periodos mensuales con servicio, contados desde la fecha de inicio del primer periodo registrada en el encabezado. Durante el CIERRE DE FIN DE AÑO publicado en el CALENDARIO ANUAL no se prestan sesiones, no se causan cuotas y el periodo en curso se extiende por el número de días del cierre, de manera que el ESTUDIANTE reciba doce periodos completos de servicio. Los días festivos no hay sesiones; el ESTUDIANTE reserva otro día de esa misma semana dentro del tope de su plan, y el contrato no se extiende por esa causa. Fuera del cierre de fin de año LA ACADEMIA opera durante todo el año, incluidas las semanas de vacaciones escolares. Las suspensiones por fuerza mayor se reponen conforme a la cláusula 5.
+El contrato comprende doce (12) periodos mensuales consecutivos, contados desde la fecha de inicio del primer periodo registrada en el encabezado; la cuota de cada periodo se paga en la misma fecha de cada mes. Durante el CIERRE DE FIN DE AÑO publicado en el CALENDARIO ANUAL no se prestan sesiones; las cuotas no se suspenden ni se desplazan, y los días calendario del cierre se agregan al final del contrato, de manera que el ESTUDIANTE reciba doce meses completos de servicio (regla de gerencia del 7/12: fechas de pago fijas, compensación al final). Los días festivos no hay sesiones; el ESTUDIANTE reserva otro día de esa misma semana dentro del tope de su plan, y el contrato no se extiende por esa causa. Fuera del cierre de fin de año LA ACADEMIA opera durante todo el año, incluidas las semanas de vacaciones escolares. Las suspensiones por fuerza mayor se reponen conforme a la cláusula 5.
 
 ### 4. PLANES, SESIONES Y RESERVAS
 
@@ -103,7 +103,7 @@ LA ACADEMIA ofrece cada plan en tres modalidades, cuyos valores se registran con
 
 ### 12. PAGO POR PERIODO ANTICIPADO Y CONDICIÓN DE ACCESO A LAS RESERVAS
 
-En las modalidades (a) y (b), cada periodo mensual se paga POR ADELANTADO, a más tardar el primer día del periodo, en las cuentas oficiales de LA ACADEMIA. El pago del periodo es CONDICIÓN DE ACCESO al servicio de ese periodo: mientras el periodo no esté pagado, el sistema de reservas no admite reservas del ESTUDIANTE, sin que ello constituya sanción. Los periodos no pagados en los que el ESTUDIANTE no reservó ni asistió no se causan a su cargo en la modalidad sin permanencia; en la modalidad con permanencia se rigen por la cláusula 16. Ningún periodo se causa durante el cierre de fin de año.
+En las modalidades (a) y (b), cada periodo mensual se paga POR ADELANTADO, a más tardar el primer día del periodo, en las cuentas oficiales de LA ACADEMIA. El pago del periodo es CONDICIÓN DE ACCESO al servicio de ese periodo: mientras el periodo no esté pagado, el sistema de reservas no admite reservas del ESTUDIANTE, sin que ello constituya sanción. Los periodos no pagados en los que el ESTUDIANTE no reservó ni asistió no se causan a su cargo en la modalidad sin permanencia; en la modalidad con permanencia se rigen por la cláusula 16. El cierre de fin de año no suspende ni desplaza las fechas de pago; sus días se compensan al final del contrato conforme a la cláusula 3.
 
 ### 13. MEDIOS DE PAGO, CRÉDITO DE TERCEROS Y FACTURACIÓN
 
@@ -123,7 +123,7 @@ La mora en el pago de un periodo causado causa intereses moratorios a la tasa m�
 
 **B. Pago anual.** Si el ESTUDIANTE termina antes de los doce periodos, LA ACADEMIA liquida los periodos cursados o iniciados a la tarifa SIN PERMANENCIA registrada en el ANEXO y DEVUELVE el saldo dentro de los treinta (30) días siguientes a la comunicación escrita.
 
-**C.** Las sesiones del periodo en curso pueden usarse hasta el fin de ese periodo. Los certificados de niveles aprobados conservan su validez.
+**C.** Las sesiones del periodo en curso pueden usarse hasta el fin de ese periodo. En toda terminación anticipada se abonan al ESTUDIANTE los días del cierre de fin de año ya pagados y no compensados (valor diario = cuota del periodo ÷ 30). Los certificados de niveles aprobados conservan su validez.
 
 ### 17. TERMINACIÓN DEL CONTRATO SIN PERMANENCIA Y PRÓRROGA
 

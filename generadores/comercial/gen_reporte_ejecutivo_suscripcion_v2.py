@@ -172,7 +172,7 @@ for x in [
     'Cierre vacacional (18 de diciembre al inicio de clases de enero): no se cobra. Los 12 meses son 12 periodos con servicio.',
     'Mínimo de asistencia en sesiones por semana, sin cobro. Conteo semanal visible al estudiante.',
     'La academia puede cerrar una sesión con menos de 4 reservas y reubicar al estudiante en otra del mismo nivel, sin costo; esa sesión se repone.',
-    'Cierre vacacional publicado en el calendario anual: no se prestan clases, no se causan cuotas y el periodo en curso se extiende por los días del cierre.',
+    'Cierre vacacional publicado en el calendario anual: no se prestan clases; las 12 cuotas se pagan consecutivas en su fecha y los 24 días del cierre se agregan al final del contrato (decisión 41, 7/12: la caja de enero no se mueve).',
     'Horas no usadas no se acumulan, salvo las que la academia no pudo ofrecer, que se reponen.',
     'Prórroga: al vencer los 12 meses, mes a mes sin costo adicional, con cancelación por el mismo canal de la compra.',
     'Menores de edad: firma el representante legal. Cobranza conforme a la Ley 2300 de 2023. PQR con respuesta en 15 días hábiles.',
