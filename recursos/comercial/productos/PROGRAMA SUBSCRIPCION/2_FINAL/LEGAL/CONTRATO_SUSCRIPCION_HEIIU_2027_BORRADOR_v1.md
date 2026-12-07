@@ -33,7 +33,7 @@ Nombre: ____________________________________________ C.C. ________________ Paren
 
 **Fecha de suscripción:** ____ / ____ / ______ · **Fecha de inicio del primer periodo:** ____ / ____ / ______
 
-> El ESTUDIANTE y, en su caso, el REPRESENTANTE LEGAL, colocan sus iniciales al margen de cada cláusula en señal de lectura y aceptación.
+> El ESTUDIANTE coloca sus iniciales al final de cada cláusula en señal de lectura y aceptación; si es menor de edad, las colocan el ESTUDIANTE y su REPRESENTANTE LEGAL. EL SUSCRIPTOR distinto del ESTUDIANTE queda obligado con su firma al pie (decisión de gerencia 7/12; el abogado valida).
 
 ---
 
