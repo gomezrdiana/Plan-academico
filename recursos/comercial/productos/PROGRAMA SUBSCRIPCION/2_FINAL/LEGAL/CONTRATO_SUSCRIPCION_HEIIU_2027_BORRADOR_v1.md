@@ -97,7 +97,7 @@ Todo pago se efectúa exclusivamente en las cuentas bancarias oficiales de GLOBA
 
 ### 14. DERECHO DE RETRACTO Y PAGOS ANTERIORES AL INICIO
 
-El ESTUDIANTE o EL SUSCRIPTOR podrá ejercer el DERECHO DE RETRACTO dentro de los CINCO (5) DÍAS HÁBILES siguientes a la suscripción o al primer pago, cuando el contrato se haya celebrado a distancia, por medios electrónicos o con financiación, en los términos de la Ley 1480 de 2011, comunicándolo por escrito; LA ACADEMIA devolverá la totalidad de lo pagado dentro de los QUINCE (15) DÍAS siguientes, sin retención alguna. Vencido el término de retracto y ANTES de la fecha de inicio del primer periodo, lo pagado no se devuelve en dinero y queda como SALDO A FAVOR aplicable a cualquier programa de LA ACADEMIA durante doce (12) meses. Iniciado el servicio, la terminación se rige por las cláusulas 16 y 17. Queda sin efecto cualquier estipulación anterior que negara el retracto o retuviera pagos en contra de la ley.
+El ESTUDIANTE o EL SUSCRIPTOR podrá ejercer el DERECHO DE RETRACTO dentro de los CINCO (5) DÍAS HÁBILES siguientes a la firma o al primer pago, cualquiera sea la forma de contratación (derecho que LA ACADEMIA concede a todos los estudiantes, más allá de los casos del artículo 47 de la Ley 1480 de 2011), comunicándolo por escrito; LA ACADEMIA devolverá la totalidad de lo pagado dentro de los QUINCE (15) DÍAS siguientes, sin retención alguna. Vencido el término de retracto y ANTES de la fecha de inicio del primer periodo, lo pagado no se devuelve en dinero y queda como SALDO A FAVOR aplicable a cualquier programa de LA ACADEMIA durante doce (12) meses. Iniciado el servicio, la terminación se rige por las cláusulas 16 y 17. Queda sin efecto cualquier estipulación anterior que negara el retracto o retuviera pagos en contra de la ley.
 
 ### 15. MORA, SUSPENSIÓN, PAGARÉ Y COBRANZA
 
@@ -180,7 +180,7 @@ El ESTUDIANTE y EL SUSCRIPTOR declaran que, ANTES DE PAGAR Y DE FIRMAR, recibier
 | 9 | 9, 12, 31 | Nueva redacción: certificado por nivel, examen de nivel propio con derecho de examen, habilitación con revisión y plan de repaso de 4 semanas, reintentos sin límite pagando el derecho de examen (NO aplica la política de recuperación del programa de niveles), diploma de asistencia con advertencia |
 | 10 | 13 | Invertida: aquí NO hay garantía |
 | 11, 12, 13 | 20, 22, 23 | Tres modalidades con igual visibilidad; pago anticipado como condición de acceso; material de trabajo y libros (uno por uno en 2 cuotas; paquete solo de contado; en retiro solo los entregados) |
-| 14 | 21 | Retracto igual; saldo a favor antes del inicio |
+| 14 | 21 | Retracto igual: voluntario para todos, no solo a distancia o financiado (decisión 49, 8/12); saldo a favor antes del inicio |
 | 15 | 24, 25, 26 | Sin crédito directo ni cláusula aceleratoria; pagaré solo por lo exigible; Ley 2300 |
 | 16, 17, 18 | 28, 29 | Permanencia conforme al art. 41 de la Ley 1480: solo el beneficio recibido; prórroga mes a mes sin costo |
 | 19, 20, 21, 22 | 14, 16, 28 | Cambio de plan, intransferible, menores, migración |

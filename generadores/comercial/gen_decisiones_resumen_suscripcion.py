@@ -64,7 +64,7 @@ SECCIONES = [
         ('Festivos', 'No hay clase; el estudiante reserva otro día de esa semana. El contrato no se extiende.'),
         ('Retiro con permanencia', 'Se cobra solo el beneficio recibido por la tarifa preferencial en los meses cursados. Nunca las cuotas que faltan. Fórmula la cierra el abogado.'),
         ('Retiro del anual', 'Meses cursados a tarifa sin permanencia; se devuelve el resto.'),
-        ('Retracto', '5 días hábiles; devolución en 15 días.'),
+        ('Retracto', '5 días hábiles para todos, también quien firma en la sede y paga de contado (la ley solo lo exige a distancia o financiado; se concede igual que en niveles). Devolución en 15 días.'),
         ('Pagaré', 'Solo por lo exigible (cuotas vencidas y liquidación), con carta de instrucciones y copia. Nunca en blanco por 12 meses.'),
         ('Al cumplir 12 meses', 'Sigue mes a mes al mismo valor, sin costo adicional; se cancela por el mismo canal. Aviso 30 días antes.'),
         ('Cambio de plan', 'Subir en cualquier momento pagando la diferencia. Bajar una sola vez, después del primer periodo y desde el siguiente, conservando fecha y precio; cesan los beneficios del plan anterior (examen no presentado, tutoría, libros y material no entregados); lo entregado queda con el estudiante. Anual: meses cursados a tarifa del plan anterior, excedente como saldo a favor.'),

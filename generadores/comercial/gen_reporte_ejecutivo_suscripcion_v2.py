@@ -167,7 +167,7 @@ h('4. Reglas del contrato (base del documento de condiciones)')
 for x in [
     'Permanencia: contrato a 12 meses con tarifa preferencial, o sin permanencia al +45%. En retiro anticipado se cobra únicamente el descuento recibido (fórmula la valida el abogado), nunca las cuotas que faltan.',
     'Pagaré: solo por lo exigible (cuotas vencidas y liquidación), con carta de instrucciones y copia al estudiante. Nunca en blanco ni por los 12 meses.',
-    'Retracto: 5 días hábiles en compras a distancia o financiadas; devolución en máximo 15 días. La frase va en el contrato y en el mensaje de venta.',
+    'Retracto: 5 días hábiles para todos los contratos, también en la sede y de contado (voluntario, decisión 49; la ley solo lo exige a distancia o financiado); devolución en máximo 15 días. La frase va en el contrato y en el mensaje de venta.',
     'Pago anual de contado: paga 10 meses y recibe 12. En retiro, los meses usados se liquidan a tarifa sin permanencia y se devuelve el resto.',
     'Cierre vacacional (18 de diciembre al inicio de clases de enero): no se cobra. Los 12 meses son 12 periodos con servicio.',
     'Mínimo de asistencia en sesiones por semana, sin cobro. Conteo semanal visible al estudiante.',
