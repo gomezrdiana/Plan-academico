@@ -142,7 +142,7 @@ D.tabla([
     ['Nivel en curso al momento de la migración (si lo hay)', '____________________  Horas cursadas: ______ de ______'],
     ['Valor total del contrato anterior', '$________________'],
     ['Total pagado a la fecha', '$________________'],
-    ['Valor de lo cursado (niveles cursados o iniciados, a la tarifa pactada en ese contrato)', '$________________'],
+    ['Valor de lo cursado (niveles aprobados a la tarifa individual pactada en ese contrato; el nivel en curso en proporción a las horas asistidas)', '$________________'],
     ['Saldo pendiente de pago (cuotas vencidas e intereses, si los hay)', '$________________'],
     ['Saldo pagado y no cursado que se abona a la suscripción', '$________________'],
 ], [9.6, 7.8], bold_first=True)
@@ -152,7 +152,7 @@ D.n(2, 'El saldo pagado y no cursado, por valor de $________________, se ABONA a
 D.n(3, 'El contrato anterior queda terminado y las partes se declaran a PAZ Y SALVO respecto de él. El pagaré suscrito con ese contrato, si lo hubo, se anula y se devuelve o destruye en este acto en presencia del SUSCRIPTOR. Cesa hacia el futuro la autorización de reporte respecto de ese contrato.')
 D.n(4, 'Los certificados de los niveles aprobados en el contrato anterior conservan su validez y se entregan con esta acta: ____________________. El nivel en curso no aprobado no genera certificado; el estudiante continúa ese nivel en la suscripción.')
 D.n(5, 'EL ESTUDIANTE firma en este mismo acto el contrato de suscripción y su ANEXO DE CONDICIONES, con el plan y la modalidad marcados allí. La fecha de inicio de su primer periodo es el ____ de ________ de ______.')
-D.n(6, 'Ningún beneficio, beca o condición del contrato anterior se traslada a la suscripción, salvo el abono del numeral 2.')
+D.n(6, 'Ningún beneficio, beca o condición del contrato anterior se traslada a la suscripción, salvo el abono del numeral 2. En particular, EL ESTUDIANTE declara saber que la suscripción NO tiene garantía de aprendizaje por escrito ni ruta asegurada de A1 a B2: cada nivel se pasa aprobando el examen de nivel, a su propio ritmo, según el contrato de suscripción y su anexo de condiciones.')
 D.firmas([('EL SUSCRIPTOR / ESTUDIANTE', ''), ('REPRESENTANTE LEGAL (si aplica)', ''), ('POR LA ACADEMIA', '')])
 D.t('Anexos de esta acta: liquidación del contrato anterior · comprobante del pago del saldo · pagaré anulado (si lo hubo) · certificados entregados.', size=8.5, color=GRIS)
 D.pie()
