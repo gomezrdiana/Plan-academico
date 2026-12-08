@@ -93,7 +93,7 @@ En las modalidades (a) y (b), cada periodo mensual se paga POR ADELANTADO, a má
 
 ### 13. MEDIOS DE PAGO, CRÉDITO DE TERCEROS Y FACTURACIÓN
 
-Todo pago se efectúa exclusivamente en las cuentas bancarias oficiales de GLOBAL TEACHER S.A.S. informadas por escrito, por transferencia, débito automático, tarjeta débito o crédito sin recargo alguno para el ESTUDIANTE, o en efectivo únicamente en la sede contra recibo oficial. LA ACADEMIA no reconoce pagos a cuentas personales de funcionarios o terceros. El crédito otorgado al ESTUDIANTE o al SUSCRIPTOR por una cooperativa, banco o entidad con la que LA ACADEMIA tenga convenio, cuyo desembolso se efectúe directamente a LA ACADEMIA, se entiende como PAGO DE CONTADO para todos los efectos, incluida la modalidad (c); las obligaciones con esa entidad son ajenas a LA ACADEMIA. Solo se atienden reclamaciones de pago acreditadas con el recibo o la factura oficial.
+Todo pago se efectúa exclusivamente en las cuentas bancarias oficiales de GLOBAL TEACHER S.A.S. informadas por escrito, por transferencia, débito automático, tarjeta, o en la sede contra recibo oficial. LA ACADEMIA no reconoce pagos a cuentas personales de funcionarios o terceros. El crédito otorgado al ESTUDIANTE o al SUSCRIPTOR por una cooperativa, banco o entidad con la que LA ACADEMIA tenga convenio, cuyo desembolso se efectúe directamente a LA ACADEMIA, se entiende como PAGO DE CONTADO para todos los efectos, incluida la modalidad (c); las obligaciones con esa entidad son ajenas a LA ACADEMIA. Solo se atienden reclamaciones de pago acreditadas con el recibo o la factura oficial.
 
 ### 14. DERECHO DE RETRACTO Y PAGOS ANTERIORES AL INICIO
 
@@ -179,7 +179,7 @@ El ESTUDIANTE y EL SUSCRIPTOR declaran que, ANTES DE PAGAR Y DE FIRMAR, recibier
 | 7, 8 | 3, 4, 6, 7 | Reutilizadas con ajuste |
 | 9 | 9, 12, 31 | Nueva redacción: certificado por nivel, examen de nivel propio con derecho de examen, habilitación con revisión y plan de repaso de 4 semanas, reintentos sin límite pagando el derecho de examen (NO aplica la política de recuperación del programa de niveles), diploma de asistencia con advertencia |
 | 10 | 13 | Invertida: aquí NO hay garantía |
-| 11, 12, 13 | 20, 22, 23 | Tres modalidades con igual visibilidad; pago anticipado como condición de acceso; sin recargo por tarjeta; material de trabajo y libros (uno por uno en 2 cuotas; paquete solo de contado; en retiro solo los entregados) |
+| 11, 12, 13 | 20, 22, 23 | Tres modalidades con igual visibilidad; pago anticipado como condición de acceso; material de trabajo y libros (uno por uno en 2 cuotas; paquete solo de contado; en retiro solo los entregados) |
 | 14 | 21 | Retracto igual; saldo a favor antes del inicio |
 | 15 | 24, 25, 26 | Sin crédito directo ni cláusula aceleratoria; pagaré solo por lo exigible; Ley 2300 |
 | 16, 17, 18 | 28, 29 | Permanencia conforme al art. 41 de la Ley 1480: solo el beneficio recibido; prórroga mes a mes sin costo |
