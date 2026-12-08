@@ -57,7 +57,7 @@ SECCIONES = [
         ('Palabras prohibidas', '"Certificado cada 160 horas", "examen externo", "homologación", "suficiencia", "A2 en 6 meses", "sin intereses", "cupos limitados", "descuento".'),
     ]),
     ('REGLAS DEL CONTRATO', [
-        ('Cobro', 'Cada periodo se paga por adelantado. Sin pago no se pueden reservar sesiones.'),
+        ('Cobro', 'Cada periodo se paga por adelantado. Sin pago no se pueden reservar sesiones. Sin permanencia: si el mes no se paga en 5 días hábiles, no se debe y el contrato termina; volver es contrato nuevo al precio del día (se pierde el de lanzamiento), conservando horas, certificados y kit. Con permanencia: se liquida la cláusula 16 y volver también es contrato nuevo.'),
         ('Reservas', 'Hasta el viernes anterior; cambios hasta 24 horas antes. Sesión reservada y no asistida cuenta como usada y como inasistencia. Las no usadas no se acumulan.'),
         ('Sesión que no abre', 'Con menos de 4 reservas se cierra con aviso; el estudiante se reubica sin costo y la sesión se repone. Con más de 16 reservados se abre una segunda sesión.'),
         ('Cierre de fin de año', 'Del 18 de diciembre al inicio de clases de enero. Las 12 cuotas se pagan seguidas en su fecha; los 24 días del cierre se agregan al final del contrato. Es el único cierre: Semana Santa y mitad de año se opera.'),

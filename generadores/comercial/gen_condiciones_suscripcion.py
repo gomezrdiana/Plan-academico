@@ -121,7 +121,7 @@ D.tabla([
 D.t('Los valores no incluyen el material de trabajo anual ni los libros (punto 6), ni los exámenes de nivel que no estén incluidos en su plan (punto 5). Formas de pago: transferencia a las cuentas oficiales de la academia, crédito educativo con las entidades aliadas y las demás que le indique su asesor.', size=9, color=GRIS)
 
 D.h('4. Cómo funciona mes a mes')
-D.n(1, 'El contrato comprende doce periodos mensuales con servicio. Cada periodo se paga por adelantado, al inicio del periodo. Sin el pago del periodo no es posible reservar sesiones.')
+D.n(1, 'El contrato comprende doce periodos mensuales con servicio. Cada periodo se paga por adelantado, al inicio del periodo. Sin el pago del periodo no es posible reservar sesiones. Sin permanencia, el mes no pagado dentro de los 5 días hábiles siguientes a su fecha termina el contrato (punto 7).')
 D.n(2, 'Usted reserva sus sesiones de la semana siguiente hasta el viernes anterior, dentro del tope de su plan y según la parrilla publicada. Puede cambiar una reserva hasta 24 horas antes de la sesión. La sesión reservada y no asistida cuenta como sesión usada y como inasistencia.')
 D.n(3, 'Las sesiones no usadas en la semana o en el mes no se acumulan. Si la academia no puede ofrecer una sesión reservada (por ejemplo, porque se cierra una sesión con menos de 4 participantes), usted es reubicado sin costo en otra sesión del mismo nivel y esa sesión se repone.')
 D.n(4, 'Cada sesión admite hasta 16 participantes.')
@@ -151,7 +151,7 @@ d.add_page_break()
 D.h('7. Retiro, retracto y permanencia', before=0)
 D.n(1, 'Retracto: si contrató a distancia o con financiación, puede retractarse dentro de los 5 días hábiles siguientes a la firma, y la academia devuelve lo pagado en un plazo máximo de 15 días.')
 D.n(2, 'Contrato a 12 meses: si se retira antes de cumplirlos, se liquida únicamente el valor del beneficio recibido por la tarifa preferencial en los meses cursados, según la fórmula del contrato. Nunca se cobran las cuotas que faltan.')
-D.n(3, 'Sin permanencia: puede retirarse en cualquier momento avisando por escrito; no hay liquidación.')
+D.n(3, 'Sin permanencia: puede retirarse en cualquier momento avisando por escrito; no hay liquidación. Si un mes no se paga dentro de los 5 días hábiles siguientes a su fecha, no lo debe y el contrato termina. Volver después es un contrato nuevo al precio vigente ese día; conserva sus horas, certificados y material.')
 D.n(4, 'Pago anual: en caso de retiro, los meses cursados se liquidan a la tarifa sin permanencia y se devuelve el saldo.')
 D.n(5, 'Toda solicitud se presenta por escrito al correo de Experiencia al Cliente y se responde en un plazo máximo de 15 días hábiles.')
 
@@ -180,7 +180,7 @@ D.h('1. Lo que ya decidió gerencia y debe quedar en el contrato (no se negocia 
 D.tabla([
     ['Tema', 'Decisión', 'Lo que el abogado valida o redacta'],
     ['Objeto', 'Suscripción a 12 periodos mensuales con servicio para los programas registrados A1-B2 (Res. 2253 de 2025); sesiones de 2 h reservadas semanalmente según parrilla publicada; hasta 16 por sesión.', 'Redacción del objeto sin prometer nivel, resultado ni fecha de certificación.'],
-    ['Permanencia', 'Contrato a 12 meses con tarifa preferencial o alternativa sin permanencia al +45%. En retiro anticipado solo se cobra el beneficio recibido; nunca cuotas faltantes.', 'Fórmula de liquidación (Ley 1480 art. 41). Lectura recomendada en la revisión SIC: descuento mensual × meses cursados × (meses faltantes ÷ 12). Formato de elección con ambas tarifas a la vista.'],
+    ['Permanencia', 'Contrato a 12 meses con tarifa preferencial o alternativa sin permanencia al +45%. En retiro anticipado solo se cobra el beneficio recibido; nunca cuotas faltantes. Sin permanencia: el periodo no pagado a 5 días hábiles termina el contrato sin deuda; volver es contrato nuevo al precio del día (decisión 48, 8/12).', 'Fórmula de liquidación (Ley 1480 art. 41). Lectura recomendada en la revisión SIC: descuento mensual × meses cursados × (meses faltantes ÷ 12). Formato de elección con ambas tarifas a la vista.'],
     ['Pagaré', 'Solo por lo exigible (cuotas vencidas y liquidación), con carta de instrucciones y copia al estudiante. Nunca en blanco por 12 meses.', 'Texto del pagaré y carta de instrucciones.'],
     ['Retracto', '5 días hábiles en compra a distancia o financiada; devolución en 15 días.', 'Cláusula y aviso en el mensaje de venta (Ley 1480 art. 47; Ley 2439 de 2024).'],
     ['Pago anual', 'Paga 10 meses, recibe 12. Retiro: meses cursados a tarifa sin permanencia, se devuelve el resto.', 'Cláusula de liquidación del anual; tratamiento como ingreso diferido lo define el contador.'],

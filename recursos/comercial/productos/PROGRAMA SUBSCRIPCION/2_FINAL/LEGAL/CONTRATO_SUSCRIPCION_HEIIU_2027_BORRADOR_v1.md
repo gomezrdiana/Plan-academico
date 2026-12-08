@@ -89,7 +89,7 @@ Cada plan se ofrece en tres modalidades, con valores de igual visibilidad en el 
 
 ### 12. PAGO POR PERIODO ANTICIPADO Y CONDICIÓN DE ACCESO A LAS RESERVAS
 
-En las modalidades (a) y (b), cada periodo mensual se paga POR ADELANTADO, a más tardar el primer día del periodo, en las cuentas oficiales de LA ACADEMIA. El pago del periodo es CONDICIÓN DE ACCESO al servicio de ese periodo: mientras el periodo no esté pagado, el sistema de reservas no admite reservas del ESTUDIANTE, sin que ello constituya sanción. Los periodos no pagados en los que el ESTUDIANTE no reservó ni asistió no se causan a su cargo en la modalidad sin permanencia; en la modalidad con permanencia se rigen por la cláusula 16. El cierre de fin de año no suspende ni desplaza las fechas de pago; sus días se compensan al final del contrato conforme a la cláusula 3.
+En las modalidades (a) y (b), cada periodo mensual se paga POR ADELANTADO, a más tardar el primer día del periodo, en las cuentas oficiales de LA ACADEMIA. El pago del periodo es CONDICIÓN DE ACCESO al servicio de ese periodo: mientras el periodo no esté pagado, el sistema de reservas no admite reservas del ESTUDIANTE, sin que ello constituya sanción. Sin permanencia: si un periodo no se paga dentro de los cinco (5) días hábiles siguientes a su fecha, el ESTUDIANTE no debe nada por él y el contrato termina al vencer el último periodo pagado (cláusula 17). Con permanencia: el periodo no pagado se rige por la cláusula 16. El cierre de fin de año no suspende ni desplaza las fechas de pago; sus días se compensan al final del contrato conforme a la cláusula 3.
 
 ### 13. MEDIOS DE PAGO, CRÉDITO DE TERCEROS Y FACTURACIÓN
 
@@ -113,11 +113,11 @@ La mora en el pago de un periodo causado causa intereses moratorios a la tasa m�
 
 ### 17. TERMINACIÓN DEL CONTRATO SIN PERMANENCIA Y PRÓRROGA
 
-En la modalidad sin permanencia el ESTUDIANTE termina el contrato en cualquier momento, por escrito y por el mismo canal por el que contrató, sin liquidación ni penalidad; el servicio se presta hasta el fin del periodo pagado. Al vencer los doce periodos de cualquier modalidad, el contrato continúa MES A MES al mismo valor del último periodo y sin costo adicional, y el ESTUDIANTE puede terminarlo en cualquier momento por el mismo canal, sin penalidad. LA ACADEMIA informa al ESTUDIANTE, por escrito y con antelación, la fecha de vencimiento de los doce periodos.
+En la modalidad sin permanencia el ESTUDIANTE termina el contrato en cualquier momento, por escrito y por el mismo canal por el que contrató, sin liquidación ni penalidad; el servicio se presta hasta el fin del periodo pagado. El contrato también termina, sin deuda ni trámite, cuando un periodo no se paga en el plazo de la cláusula 12. Quien desea volver firma un contrato nuevo con los valores del ANEXO vigentes ese día; conserva sus horas asistidas y sus certificados y no vuelve a pagar el material de trabajo. Al vencer los doce periodos de cualquier modalidad, el contrato continúa MES A MES al mismo valor del último periodo y sin costo adicional, y el ESTUDIANTE puede terminarlo en cualquier momento por el mismo canal, sin penalidad. LA ACADEMIA informa al ESTUDIANTE, por escrito y con antelación, la fecha de vencimiento de los doce periodos.
 
 ### 18. ACTA DE PAZ Y SALVO Y CIERRE
 
-Toda terminación se documenta mediante ACTA DE PAZ Y SALVO Y CIERRE DE CONTRATO, con la cual se anula y se devuelve o destruye en presencia del SUSCRIPTOR el pagaré suscrito, cesa hacia el futuro la autorización de reporte respecto de este contrato y las partes se declaran a paz y salvo. Si el ESTUDIANTE deja de reservar y de pagar y no responde a dos (2) intentos de contacto escritos dentro de los cinco (5) días hábiles siguientes al último, LA ACADEMIA podrá dar por terminado el contrato y liquidarlo conforme a las cláusulas 16 o 17, según la modalidad.
+Toda terminación se documenta mediante ACTA DE PAZ Y SALVO Y CIERRE DE CONTRATO, con la cual se anula y se devuelve o destruye en presencia del SUSCRIPTOR el pagaré suscrito, cesa hacia el futuro la autorización de reporte respecto de este contrato y las partes se declaran a paz y salvo. En la modalidad con permanencia, si el ESTUDIANTE deja de reservar y de pagar y no responde a dos (2) intentos de contacto escritos dentro de los cinco (5) días hábiles siguientes al último, LA ACADEMIA podrá dar por terminado el contrato y liquidarlo conforme a la cláusula 16.
 
 ### 19. CAMBIO DE PLAN
 
