@@ -56,7 +56,7 @@ d = doc('HOJA DE CHEQUEO · ASESORA COMERCIAL', 'Programa por suscripción · un
     ('ANTES DEL PAGO · ENVÍA (WhatsApp o correo)', [
         'Página de venta (PDF)',
         'Condiciones del programa (PDF) + "léelas antes del pago"',
-        'Las dos tarifas dichas: 12 meses y sin permanencia',
+        'Las dos tarifas explicadas de palabra: 12 meses o sin permanencia (ya van en el PDF)',
         'Chat guardado (es la prueba)',
     ]),
     ('RECIBE DEL CLIENTE', [
