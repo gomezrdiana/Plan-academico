@@ -1,17 +1,17 @@
-CARPETA DEL CLIENTE - lo que se entrega a quien se matricula (7 de diciembre de 2026)
-Son COPIAS. Si algo cambia, se corrige en 2_FINAL y se vuelve a copiar aqui. Nada se firma hasta que el abogado devuelva el contrato.
+CARPETA DEL CLIENTE - lo que se entrega a quien se matricula (actualizada el 9 de diciembre de 2026)
+Son COPIAS. Si algo cambia, se corrige en 2_FINAL y se vuelve a copiar aqui. Gerencia decidio arrancar con estos documentos; cuando el abogado los revise, lo que cambie se aplica a los firmados con un otrosi.
 
 ANTES DE COMPRAR (lo manda la asesora por correo o WhatsApp)
   PAGINA_VENTA_PLANES_SUSCRIPCION.pdf ........ una hoja: los tres planes, las dos tarifas, como funciona
-  CONDICIONES_SUSCRIPCION_UNA_HOJA_v2.pdf .... condiciones completas (cara 1) y calendario anual 2027 (cara 2). Enviarla ANTES de recibir el pago: es la prueba de informacion previa
+  CONDICIONES_SUSCRIPCION_UNA_HOJA_v2.pdf .... una hoja OFICIO: condiciones (puntos 1 a 8) y calendario anual 2027 al final. Enviarla ANTES de recibir el pago y no borrar el chat: es la prueba de informacion previa
 
 EN LA MATRICULA (impreso, se firma en la sede o en digital)
-  CONTRATO_SUSCRIPCION_HEIIU_2027_PARA_FIRMA.pdf  una hoja: cara 1 datos, plan y firmas; cara 2 las 26 clausulas con iniciales
-  CONDICIONES_SUSCRIPCION_UNA_HOJA_v2.pdf ....... se entrega impresa (frente y vuelta) y se marca la casilla de anexos en el contrato
+  CONTRATO_SUSCRIPCION_HEIIU_2027_PARA_FIRMA.pdf  una hoja OFICIO (21,6 x 33 cm): cara 1 datos, plan y firmas; cara 2 las 26 clausulas con iniciales. El original queda en la academia; el cliente se lleva copia
+  CONDICIONES_SUSCRIPCION_UNA_HOJA_v2.pdf ....... se entrega impresa en oficio (frente y vuelta) y se marca la casilla de anexos en el contrato
 
 SOLO CUANDO APLICA
   ACTA_MIGRACION_NIVELES_A_SUSCRIPCION.pdf ..... estudiantes que vienen del programa de niveles (liquida el contrato anterior y abona lo pagado no cursado)
-  Pagare y carta de instrucciones .............. solo si paga en cuotas; lo redacta el abogado (PENDIENTE)
+  PAGARE_Y_CARTA_SUSCRIPCION_v1.pdf ............ contrato a 12 meses y pago anual financiado (sin permanencia NO lleva pagare). Dos hojas: pagare y carta de instrucciones; el cliente recibe copia de las dos. Se anula con el acta de paz y salvo
 
 La autorizacion de uso de imagen va como recuadro voluntario (SI/NO + firma propia) en la cara 1 del contrato; no es hoja aparte.
 
