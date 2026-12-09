@@ -80,7 +80,7 @@ d = doc('HOJA DE CHEQUEO · ASESORA COMERCIAL', 'Programa por suscripción · un
         'Copia del contrato',
         'Condiciones impresas (oficio, frente y vuelta)',
         'Copia del pagaré y la carta (solo con permanencia)',
-        'Kit de bienvenida (si pagó el material)',
+        'Le dijo que el kit de bienvenida se entrega en la PRIMERA CLASE, no hoy (el material se paga hoy)',
     ]),
     ('ENTREGA A LA ADMINISTRATIVA (carpeta)', [
         'Contrato original',
@@ -125,7 +125,7 @@ d = doc('HOJA DE CHEQUEO · ADMINISTRATIVA', 'Programa por suscripción · qué 
         'Número de contrato asignado',
         'Carpeta física + escaneo',
         'Alta en reservas; fecha de pago mensual anotada',
-        'Kit entregado anotado',
+        'Material pagado: kit en la lista de entrega de la primera clase (se compra con esa caja)',
         'Suma al conteo de matrículas (meta 60 / mínimo 30)',
     ]),
 ])
