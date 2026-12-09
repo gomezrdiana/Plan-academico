@@ -7,6 +7,7 @@ Cambios frente al v2, exigidos por el contrato de suscripcion (cl. 15, 16, 18 y 
 - Valor = periodos causados y no pagados + liquidacion de la cl. 16 o saldo del acta de migracion + intereses de mora. Sin gastos de cobranza.
 - Evento: mora de 30 dias en una suma exigible. Una sola cuota por el saldo exigible.
 - Se anula con el ACTA DE PAZ Y SALVO (cl. 18).
+- Lo firma SOLO el contrato a 12 meses (sin permanencia y pago anual de contado no llevan pagare; decision 50 corregida el 9/12).
 Salida: 2_FINAL/LEGAL/PAGARE_Y_CARTA_SUSCRIPCION_v1.docx (PDF con Word). Rayas ____ para lo variable; sin corchetes.
 """
 import os
