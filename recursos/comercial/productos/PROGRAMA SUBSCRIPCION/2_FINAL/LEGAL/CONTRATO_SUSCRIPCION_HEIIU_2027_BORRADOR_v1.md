@@ -1,4 +1,6 @@
 # CONTRATO DE SUSCRIPCIÓN AL PROGRAMA DE INGLÉS POR SESIONES — HEIIU ENGLISH ACADEMY
+
+> **Nota del 9/12 (decisión 55):** el contrato PARA FIRMA se condensó para subir la letra: el detalle operativo de las cláusulas 3, 4, 6, 8, 9, 11, 19, 20, 23 y 25 (mecánica de reservas, supletorio, habilitación, llegadas tarde, pasos de conducta, reliquidación del anual, kit) vive ahora en el ANEXO DE CONDICIONES, que pasa a dos páginas más el calendario. Este texto extendido conserva la redacción completa como referencia del abogado.
 ## BORRADOR v1.1 · 7/12/2026 (v1 del 4/12) · PENDIENTE VISTO BUENO DEL ABOGADO · NO SE FIRMA EN ESTA VERSIÓN
 
 > **Versión para firma (7/12):** `CONTRATO_SUSCRIPCION_HEIIU_2027_PARA_FIRMA.html` → `.pdf`: una hoja carta, cara 1 formulario de datos, plan y firmas; cara 2 las mismas 26 cláusulas condensadas, a dos columnas, con raya para iniciales al final de cada una. Este archivo es el texto extendido de referencia para el abogado; el que se imprime y se firma es el de una hoja.
