@@ -53,11 +53,11 @@ def doc(titulo, sub, bloques, nunca=None):
 
 # ===================== 1. ASESORA =====================
 d = doc('HOJA DE CHEQUEO · ASESORA COMERCIAL', 'Programa por suscripción · una por cada matrícula · se entrega a la administrativa con la carpeta', [
-    ('ANTES DEL PAGO · ENVÍA POR CORREO al estudiante o representante legal, CON COPIA a experiencialcliente@heiiu.com', [
+    ('ANTES DEL PAGO · ENVÍA POR CORREO al estudiante o representante legal, CON COPIA a suscripciones@heiiu.com', [
         'Página de venta (PDF)',
         'Condiciones del programa (PDF) + "léelas antes del pago"',
         'Las dos tarifas explicadas de palabra: 12 meses o sin permanencia (ya van en el PDF)',
-        'La copia a Experiencia al Cliente es la prueba; WhatsApp solo como refuerzo',
+        'La copia a suscripciones@ es la prueba; WhatsApp solo como refuerzo. Quejas van a experiencialcliente@, no aquí',
     ]),
     ('RECIBE DEL CLIENTE', [
         'Foto del documento de identidad',
@@ -118,7 +118,7 @@ d = doc('HOJA DE CHEQUEO · ADMINISTRATIVA', 'Programa por suscripción · qué 
     ('SOPORTES', [
         'Copia del documento de identidad',
         'Comprobante de pago a cuenta oficial, valor correcto (tarifa + material + libro)',
-        'Correo de condiciones en experiencialcliente@heiiu.com, con fecha anterior al pago',
+        'Correo de condiciones en suscripciones@heiiu.com, con fecha anterior al pago',
         'Hoja de chequeo de la asesora firmada',
     ]),
     ('REGISTRO', [
