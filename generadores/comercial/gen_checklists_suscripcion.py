@@ -73,18 +73,18 @@ d = doc('HOJA DE CHEQUEO · ASESORA COMERCIAL', 'Programa por suscripción · un
         'Recuadro uso de imagen: SÍ o NO + firma + C.C.',
         'Firmas con C.C.: suscriptor, estudiante, representante legal (menor), asesor',
         'Iniciales en las 26 cláusulas: estudiante (y representante legal si es menor)',
-        'Contrato a 12 meses: pagaré + carta firmados, huella',
+        'Pagaré + carta firmados, con huella: ÚNICAMENTE contrato con permanencia (12 meses). No aplica sin permanencia ni pago de contado',
         'Viene de niveles: acta de migración firmada',
     ]),
     ('ENTREGA AL CLIENTE', [
         'Copia del contrato',
         'Condiciones impresas (oficio, frente y vuelta)',
-        'Copia del pagaré y la carta (si aplica)',
+        'Copia del pagaré y la carta (solo con permanencia)',
         'Kit de bienvenida (si pagó el material)',
     ]),
     ('ENTREGA A LA ADMINISTRATIVA (carpeta)', [
         'Contrato original',
-        'Pagaré + carta originales (si aplica)',
+        'Pagaré + carta originales (solo con permanencia)',
         'Acta de migración (si aplica)',
         'Copia del documento',
         'Comprobante de pago',
@@ -105,7 +105,7 @@ d = doc('HOJA DE CHEQUEO · ADMINISTRATIVA', 'Programa por suscripción · qué 
         '26 iniciales en la cara 2',
         'Casilla "Anexos entregados" marcada',
     ]),
-    ('PAGARÉ (solo contrato a 12 meses)', [
+    ('PAGARÉ · únicamente contrato con permanencia; no aplica sin permanencia ni pago de contado', [
         'Pagaré firmado + huella',
         'Carta de instrucciones firmada + huella',
         '"Recibí copia" con iniciales',
