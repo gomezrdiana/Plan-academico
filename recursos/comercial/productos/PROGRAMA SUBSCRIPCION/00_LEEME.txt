@@ -13,3 +13,5 @@ PROGRAMA DE INGLES POR SUSCRIPCION - ORGANIZACION DE LA CARPETA (7 de diciembre 
 
 Para enviar por correo: PROGRAMA_SUSCRIPCION_FINAL_<fecha>.zip (contiene 2_FINAL y 3_CLIENTE; no va al repositorio).
 A quien se le manda que: gerencia y financiero -> GERENCIA_Y_FINANZAS; abogado -> LEGAL + 3_CLIENTE; docente lider -> ACADEMICO; asesora -> 3_CLIENTE.
+
+(9/12) 2_FINAL/COMERCIAL tambien tiene las dos hojas de chequeo por rol: CHECKLIST_ASESORA_SUSCRIPCION (que envia, recibe y entrega) y CHECKLIST_ADMINISTRATIVA_SUSCRIPCION (que debe llegar firmado antes de archivar). La asesora recibe la suya; la administrativa, la suya.
