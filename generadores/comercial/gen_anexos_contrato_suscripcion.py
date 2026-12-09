@@ -147,7 +147,11 @@ D.tabla([
     ['Saldo pagado y no cursado que se abona a la suscripción', '$________________'],
 ], [9.6, 7.8], bold_first=True)
 D.h('2. Acuerdo')
-D.n(1, 'EL SUSCRIPTOR paga el saldo a cargo del contrato anterior, por valor de $________________, así (marque una):  ____ de contado, a más tardar el ____ de ________ de ______, antes del inicio del primer periodo;  ____ en ______ cuotas mensuales (máximo tres) de $________________ cada una, que se pagan junto con las mensualidades de los periodos 1 a ____ de la suscripción. El paz y salvo del contrato anterior (numeral 3) se firma al completar el pago; mientras tanto su pagaré se conserva solo por ese saldo. Si una cuota no se paga, aplica la cláusula 12 del contrato de suscripción.')
+D.n(1, 'Lo que EL ESTUDIANTE debe del contrato anterior (lo cursado menos lo pagado) es $________________. Lo paga de una de estas formas (marque una):')
+D.t('(   ) No debe nada: el saldo es cero o quedó a su favor.', after=1)
+D.t('(   ) De contado, a más tardar el ____ de ________ de ______, antes del primer periodo de la suscripción.', after=1)
+D.t('(   ) En ______ cuotas mensuales (máximo tres) de $________________ cada una, que paga junto con las mensualidades de los periodos 1 a ____ de la suscripción.', after=1)
+D.t('El paz y salvo del contrato anterior (numeral 3) se firma cuando termina de pagar; hasta entonces el pagaré anterior se conserva solo por este saldo. Una cuota no pagada se maneja como un mes sin pago (cláusula 12 del contrato de suscripción).', after=3)
 D.n(2, 'El saldo pagado y no cursado, por valor de $________________, se ABONA a los periodos del contrato de suscripción en el orden de su causación: cubre completos los periodos ____ a ____ del plan ____________ y $________________ del periodo siguiente.')
 D.n(3, 'El contrato anterior queda terminado y, pagado el saldo del numeral 1, las partes se declaran a PAZ Y SALVO respecto de él. El pagaré suscrito con ese contrato, si lo hubo, se anula y se devuelve o destruye en ese momento en presencia del SUSCRIPTOR. Cesa hacia el futuro la autorización de reporte respecto de ese contrato.')
 D.n(4, 'Los certificados de los niveles aprobados en el contrato anterior conservan su validez y se entregan con esta acta: ____________________. El nivel en curso no aprobado no genera certificado; el estudiante continúa ese nivel en la suscripción.')
