@@ -133,7 +133,7 @@ El programa se ofrece a personas de la edad mínima registrada en el ANEXO DE CO
 
 ### 22. ESTUDIANTES PROVENIENTES DE OTRO PROGRAMA DE LA ACADEMIA
 
-Cuando el ESTUDIANTE provenga del programa de niveles de LA ACADEMIA, las partes suscriben un ACTA DE MIGRACIÓN en la que: (i) se liquida el contrato anterior; (ii) las sumas pagadas y no cursadas en ese contrato se ABONAN a los periodos de este contrato, en el orden de su causación; (iii) las sumas pendientes del contrato anterior se pagan antes del inicio del primer periodo de este; (iv) el contrato anterior se cierra a paz y salvo y los certificados de los niveles allí aprobados conservan su validez. El pagaré del contrato anterior se anula con esa acta.
+Cuando el ESTUDIANTE provenga del programa de niveles de LA ACADEMIA, las partes suscriben un ACTA DE MIGRACIÓN en la que: (i) se liquida el contrato anterior; (ii) las sumas pagadas y no cursadas en ese contrato se ABONAN a los periodos de este contrato, en el orden de su causación; (iii) se fija el saldo a cargo del ESTUDIANTE, igual a lo cursado (niveles aprobados a la tarifa individual pactada y nivel en curso en proporción a las horas) menos lo pagado, si es positivo; las cuotas del contrato anterior correspondientes a niveles no cursados no se cobran; ese saldo se paga antes del inicio del primer periodo o, por acuerdo escrito en el acta, hasta en tres (3) cuotas mensuales junto con las primeras mensualidades de este contrato; (iv) el contrato anterior se cierra a paz y salvo al completarse ese pago y los certificados de los niveles allí aprobados conservan su validez. El pagaré del contrato anterior se anula con el paz y salvo.
 
 ### 23. CONDUCTA Y PROCEDIMIENTO
 
