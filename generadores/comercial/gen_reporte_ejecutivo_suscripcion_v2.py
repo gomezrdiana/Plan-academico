@@ -107,7 +107,7 @@ tabla([
     ['Garantía', 'No la mencionaba', 'La suscripción no tiene garantía de aprendizaje; sigue solo en el programa de niveles', 'Decisión de gerencia'],
     ['Permanencia', 'Contrato 12 meses; alternativa +45%', 'Igual, y en retiro se cobra solo el descuento recibido; pagaré solo por lo exigible', 'Ley 1480 art. 41; cláusulas abusivas'],
     ['Pago anual', 'No existía', 'De contado paga 10 meses y recibe 12', 'Decisión de gerencia'],
-    ['Precio de lanzamiento', 'No existía', 'Quien firma hasta el 11/01/2027 paga $299.000 / $439.000 / $649.000 y lo conserva 12 meses; desde el 12/01 rigen $329.000 / $479.000 / $699.000. Exámenes, supletorio, libros y material suben ~10% desde el 12/01 y también quedan congelados 12 meses para quien firma antes (decisión 47). Próxima revisión: octubre de 2027', 'Decisión de gerencia 3/12; fecha publicada y cumplida, sin cupos limitados'],
+    ['Precio de lanzamiento', 'No existía', 'Quien firma hasta el 31/12/2026 paga $299.000 / $439.000 / $649.000 y lo conserva 12 meses; desde el 1/01 rigen $329.000 / $479.000 / $699.000. Exámenes, supletorio, libros y material suben ~10% desde el 1/01 y también quedan congelados 12 meses para quien firma antes (decisión 47). Próxima revisión: octubre de 2027', 'Decisión de gerencia 3/12; fecha publicada y cumplida, sin cupos limitados'],
     ['Calendario', 'Excel: apertura 19-31/01 (11 días)', 'Inicio 12/01/2027; cierre 18/12 al 11/01 no se cobra y no cuenta', 'Decisión de gerencia'],
     ['Unidad de venta', 'Horas por día', 'Sesiones de 2 horas por semana, con tope por día', 'Quien trabaja no tiene 4 horas seguidas; una sesión sí'],
     ['Operación de arranque', 'L-S 8-6, 5 docentes de planta, 12 por salón', 'L-V 8-12 y 2-6 más sábados 8-12, docentes por hora cátedra, hasta 16 por salón, sesiones por banda de niveles, los tres planes desde el 12/01', 'Los costos van detrás de los estudiantes'],
@@ -117,10 +117,10 @@ tabla([
 h('2. Los tres planes')
 tabla([
     ['', 'Explorer', 'Dreamer', 'Heiiuer'],
-    ['Precio de lanzamiento: contrato 12 meses firmado hasta el 11/01/2027', '$299.000', '$439.000', '$649.000'],
+    ['Precio de lanzamiento: contrato 12 meses firmado hasta el 31/12/2026', '$299.000', '$439.000', '$649.000'],
     ['   sin permanencia (+45%)', '$433.550', '$636.550', '$941.050'],
     ['   pago anual de contado (paga 10, recibe 12)', '$2.990.000', '$4.390.000', '$6.490.000'],
-    ['Precio desde el 12/01/2027: contrato 12 meses', '$329.000', '$479.000', '$699.000'],
+    ['Precio desde el 1/01/2027: contrato 12 meses', '$329.000', '$479.000', '$699.000'],
     ['   sin permanencia (+45%)', '$477.050', '$694.550', '$1.013.550'],
     ['   pago anual de contado', '$3.290.000', '$4.790.000', '$6.990.000'],
     ['Sesiones de 2 horas por semana', 'hasta 6', 'hasta 10', 'hasta 15'],
@@ -171,7 +171,7 @@ for x in [
     'Pago anual de contado: paga 10 meses y recibe 12. En retiro, los meses usados se liquidan a tarifa sin permanencia y se devuelve el resto.',
     'Cierre vacacional (18 de diciembre al inicio de clases de enero): no se cobra. Los 12 meses son 12 periodos con servicio.',
     'Mínimo de asistencia en sesiones por semana, sin cobro. Conteo semanal visible al estudiante.',
-    'La academia puede cerrar una sesión con menos de 4 reservas y reubicar al estudiante en otra del mismo nivel, sin costo; esa sesión se repone.',
+    'No hay mínimo de reservas: toda sesión publicada se dicta. Si la academia cancela una, reubica al estudiante sin costo y esa sesión se repone.',
     'Cierre vacacional publicado en el calendario anual: no se prestan clases; las 12 cuotas se pagan consecutivas en su fecha y los 24 días del cierre se agregan al final del contrato (decisión 41, 7/12: la caja de enero no se mueve).',
     'Horas no usadas no se acumulan, salvo las que la academia no pudo ofrecer, que se reponen.',
     'Prórroga: al vencer los 12 meses, mes a mes sin costo adicional, con cancelación por el mismo canal de la compra.',
@@ -216,7 +216,7 @@ tabla([
 ], [3.0, 7.4, 7.4])
 tabla([
     ['Regla de operación', 'Cómo'],
-    ['Sesión que abre', 'Con 4 reservas o más. Con menos, se cierra y los reservados se reubican con aviso el viernes'],
+    ['Sesión que abre', 'Toda sesión publicada, con las reservas que tenga (decisión del 11/12). Costo: la hora cátedra se paga por sesión dictada, tenga 1 o 16 estudiantes'],
     ['Sesión que se llena', 'Al pasar de 16 reservados se abre una segunda a la misma hora, en otro salón, con otro docente por hora cátedra. Con 2 estudiantes la sesión ya se paga'],
     ['Capacidad de la parrilla de enero', 'Unos 80 estudiantes entre Explorer y Dreamer (104 si todos fueran Explorer; 64 si todos fueran Dreamer). Techo físico: 5 salones a la vez'],
     ['Hora cátedra', '$18.000 desde el 12/01/2027 (antes $17.000). $20.000 en cada mes en que el docente cumpla: cero llegadas tarde (registro de la auxiliar), reportes y asistencia entregados el mismo día, y promedio de 8 o más estudiantes por sesión abierta. Un docente completo, a 40 h/semana, recibe unos $3.100.000 al mes a $18.000'],
@@ -272,7 +272,7 @@ tabla([
     ['Si arrancan 60 y entran 20 por mes', 'Empata en febrero; la caja baja menos de $3 M'],
     ['Meta y mínimo (decisión de gerencia, reversada el 3/12 noche)', 'Meta: 60 matrículas pagadas para el 12/01. El 18/12 ya no es fecha de cierre de la empresa: se sigue vendiendo en diciembre y enero. Mínimo para abrir el 12/01: 30 pagadas al 11/01; si no, se abre el 18/01 con lo que haya. La noche va a la mora de arriendo, no a los fijos. Fuente de la caja si enero arranca corto: sin identificar'],
 ], [7.2, 10.6], primera_col_bold=True)
-t('Complementarios (valores de lanzamiento; desde el 12/01/2027 suben a $165.000 / $165.000 / $220.000 / $330.000, supletorio $120.000, material $55.000, libros $235.000 / $235.000 / $180.000, paquete $550.000): exámenes de nivel $150.000 / $150.000 / $200.000 / $300.000, supletorio $110.000, tutoría $50.000 por hora, material de trabajo $50.000 por año, libros opcionales $215.000 / $215.000 / $165.000. La deuda acumulada de la proyección de pagos no se paga con los márgenes del programa en 2027: es una negociación aparte con el arrendador y el contador.', size=9, color=GRIS)
+t('Complementarios (valores de lanzamiento; desde el 1/01/2027 suben a $165.000 / $165.000 / $220.000 / $330.000, supletorio $120.000, material $55.000, libros $235.000 / $235.000 / $180.000, paquete $550.000): exámenes de nivel $150.000 / $150.000 / $200.000 / $300.000, supletorio $110.000, tutoría $50.000 por hora, material de trabajo $50.000 por año, libros opcionales $215.000 / $215.000 / $165.000. La deuda acumulada de la proyección de pagos no se paga con los márgenes del programa en 2027: es una negociación aparte con el arrendador y el contador.', size=9, color=GRIS)
 
 # ================= 8. PENDIENTES =================
 h('8. Qué falta para terminar el documento y arrancar')
@@ -293,5 +293,8 @@ tabla([
     ['Docente líder', 'Encargo escrito (ENCARGO_DOCENTE_LIDER_SUSCRIPCION): catálogo de escenarios por banda con módulos por nivel, rotación de dos semanas, hoja de ruta por escenario con mini explicación, estructura 20/100 de la sesión, ciclos de 12 semanas y cierre de ciclo, rol de arranque del A1, prueba de ubicación', 'antes del 12/01/2027'],
     ['Académico', 'Examen Heiiu por nivel con su rúbrica; conteo semanal de sesiones y horas por estudiante', 'antes del 12/01/2027'],
 ], [3.0, 11.3, 3.5])
+
+# parrafo final minimo: Word exige un parrafo tras la ultima tabla y, si no se controla, abre una pagina en blanco
+_p = d.paragraphs[-1]; _p.paragraph_format.space_before = Pt(0); _p.paragraph_format.space_after = Pt(0); _p.paragraph_format.line_spacing = Pt(1)
 
 d.save(OUT); print('OK', OUT)

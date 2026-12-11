@@ -121,7 +121,7 @@ D.tabla([
     ['12', '12 de diciembre de 2027', '11 de enero de 2028. Después se agregan los 24 días del cierre: el servicio termina el 4 de febrero de 2028'],
 ], [2.5, 6.0, 8.9], bold_first=True)
 D.t('Un contrato que empiece otro día del año sigue la misma regla: 12 cuotas mensuales en la misma fecha y, al final, se agregan los 24 días del cierre de fin de año.', size=9, color=GRIS)
-D.t('Las sesiones reservadas que la academia no pueda prestar (sesión cerrada por menos de 4 reservas, fuerza mayor) se reponen dentro de los 30 días siguientes, además del tope del plan.', size=9, color=GRIS, after=6)
+D.t('Las sesiones reservadas que la academia no pueda prestar (cancelación por parte de la academia, fuerza mayor) se reponen dentro de los 30 días siguientes, además del tope del plan.', size=9, color=GRIS, after=6)
 D.t('Publicado el ____ de ________ de 2026.   Por la academia: _______________________________', after=6)
 D.pie()
 D.save('CALENDARIO_ANUAL_2027_SUSCRIPCION')
