@@ -125,7 +125,7 @@ tabla([
     ['   pago anual de contado', '$3.290.000', '$4.790.000', '$6.990.000'],
     ['Sesiones de 2 horas por semana', 'hasta 6', 'hasta 10', 'hasta 15'],
     ['Máximo de sesiones por día', '2', '2', '3'],
-    ['Tope de horas al mes', '48', '80', '120 + 4 h de tutoría personal'],
+    ['Tope de horas al mes', '48', '80', '120 + 4 h de tutoría personal (presencial o virtual, según disponibilidad)'],
     ['Mínimo de asistencia (sesiones por semana)', '4', '8', '10'],
     ['Disponible desde', '12/01/2027', '12/01/2027', '12/01/2027 (usa 3 de las 4 franjas diarias de su banda)'],
     ['Si no cumple el mínimo', 'Aviso', 'El mes no suma horas para el examen', 'El mes no suma horas para el examen'],

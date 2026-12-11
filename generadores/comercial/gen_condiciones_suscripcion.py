@@ -95,7 +95,7 @@ D.tabla([
     ['', 'Explorer', 'Dreamer', 'Heiiuer'],
     ['Sesiones de 2 horas por semana', 'hasta 6', 'hasta 10', 'hasta 15'],
     ['Máximo de sesiones por día', '2', '2', '3'],
-    ['Horas de clase al mes', 'hasta 48', 'hasta 80', 'hasta 120, más 4 horas de tutoría personal'],
+    ['Horas de clase al mes', 'hasta 48', 'hasta 80', 'hasta 120, más 4 horas de tutoría personal individual (presencial o virtual, según disponibilidad)'],
     ['Mínimo de asistencia por semana', '4 sesiones', '8 sesiones', '10 sesiones'],
     ['Examen de nivel incluido (ver punto 5)', 'Ninguno', 'El examen del nivel A2', 'El examen del nivel B2'],
     ['Diplomas de asistencia por cada 160 horas', 'hasta 3 en el año', 'hasta 5 en el año', 'hasta 9 en el año'],

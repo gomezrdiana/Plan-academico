@@ -75,7 +75,7 @@ planes = [
         ('Hasta 10 sesiones por semana (1)', True, 10), 'máximo 2 al día · hasta 80 horas al mes',
         'Mínimo de asistencia: 8 sesiones por semana (2)', 'Incluye el examen del nivel A2 (3)', 'Libro del nivel (4)', 'Hasta 5 diplomas de asistencia al año (5)']),
     ('Heiiuer', NARF, 'Para quien quiere darla toda', [
-        ('Hasta 15 sesiones por semana (1)', True, 10), 'máximo 3 al día · hasta 120 horas al mes + 4 horas de tutoría personal',
+        ('Hasta 15 sesiones por semana (1)', True, 10), 'máximo 3 al día · hasta 120 horas al mes + 4 horas de tutoría personal (presencial o virtual)',
         'Mínimo de asistencia: 10 sesiones por semana (2)', 'Incluye el examen del nivel B2 (3)', 'Libros de A1, A2 y B1 incluidos (4)', 'Hasta 9 diplomas de asistencia al año (5)']),
 ]
 for j, (nombre, color, para, lineas) in enumerate(planes):
