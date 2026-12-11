@@ -85,7 +85,7 @@ class Doc:
 # =====================================================================
 D = Doc(10)
 D.cab('CALENDARIO ANUAL 2027 — PROGRAMA DE INGLÉS POR SUSCRIPCIÓN',
-      'Anexo del contrato de suscripción · Publicado antes de la matrícula · Horario de sesiones: lunes a viernes, 8:00 a. m. a 12:00 m. y 2:00 p. m. a 6:00 p. m.')
+      'Anexo del contrato de suscripción · Publicado antes de la matrícula · Horario de sesiones: lunes a viernes, 8:00 a. m. a 12:00 m. y 2:00 p. m. a 6:00 p. m.; sábados, 8:00 a. m. a 12:00 m.')
 D.h('1. Fechas del año', before=2)
 D.tabla([
     ['Qué', 'Cuándo', 'Efecto en el contrato'],
@@ -97,21 +97,21 @@ D.tabla([
     ['Vacaciones escolares de mitad de año', 'La academia opera con normalidad', 'Sin efecto'],
 ], [5.2, 6.0, 6.2], bold_first=True)
 
-D.h('2. Días festivos de 2027 entre semana (no hay sesiones)')
+D.h('2. Días festivos de 2027 (no hay sesiones)')
 D.t('El estudiante reserva otro día de esa misma semana dentro del tope de su plan. El contrato no se extiende por festivos.', size=9, color=GRIS)
 D.tabla([
-    ['Mes', 'Festivos entre semana'],
+    ['Mes', 'Festivos'],
     ['Enero', 'Lunes 11'],
     ['Marzo', 'Lunes 22 · Jueves 25 · Viernes 26 (Semana Santa)'],
-    ['Mayo', 'Lunes 10 · Lunes 31'],
+    ['Mayo', 'Sábado 1 · Lunes 10 · Lunes 31'],
     ['Junio', 'Lunes 7'],
     ['Julio', 'Lunes 5 · Lunes 12 (Virgen de Chiquinquirá, nuevo festivo) · Martes 20'],
-    ['Agosto', 'Lunes 16'],
+    ['Agosto', 'Sábado 7 · Lunes 16'],
     ['Octubre', 'Lunes 18'],
     ['Noviembre', 'Lunes 1 · Lunes 15'],
     ['Diciembre', 'Miércoles 8'],
 ], [3.0, 14.4], bold_first=True)
-D.t('El 1 de mayo y el 7 de agosto de 2027 caen en sábado y no afectan las sesiones; el 1 de enero y el 25 de diciembre quedan dentro del cierre de fin de año. La semana con más días sin sesión es la del 22 al 26 de marzo (3 festivos).', size=9, color=GRIS)
+D.t('El 1 de enero y el 25 de diciembre quedan dentro del cierre de fin de año. La semana con más días sin sesión es la del 22 al 26 de marzo (3 festivos).', size=9, color=GRIS)
 
 D.h('3. Cómo se cuenta un contrato que empieza el 12 de enero de 2027')
 D.tabla([

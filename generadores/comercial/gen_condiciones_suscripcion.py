@@ -88,7 +88,7 @@ D.t('Es un programa presencial de inglés con contrato a 12 meses, en el que ust
     'El contenido corresponde a los programas de inglés Nivel A1, A2, B1 y B2 registrados ante la Secretaría de Educación de Bucaramanga (Res. 2253 de 2025). '
     'Cada sesión se desarrolla como una situación real simulada (una entrevista, un hotel, una reunión de trabajo) en la que se practica el contenido del nivel. '
     'Las sesiones se organizan en dos bandas: Básica (niveles A1 y A2) y Avanzada (niveles B1 y B2). El escenario de la semana es el mismo para la banda y cada estudiante trabaja el contenido de su nivel con su libro. '
-    'Su nivel se asigna al ingreso con una prueba de ubicación. Las clases se dictan en la sede, de lunes a viernes, de 8:00 a. m. a 12:00 m. y de 2:00 p. m. a 6:00 p. m. Inicio de clases: 12 de enero de 2027.')
+    'Su nivel se asigna al ingreso con una prueba de ubicación. Las clases se dictan en la sede, de lunes a viernes, de 8:00 a. m. a 12:00 m. y de 2:00 p. m. a 6:00 p. m., y los sábados de 8:00 a. m. a 12:00 m. Inicio de clases: 12 de enero de 2027.')
 
 D.h('2. Los planes')
 D.tabla([
@@ -201,7 +201,7 @@ D.tabla([
 D.h('2. Puntos abiertos que el abogado debe resolver antes de la primera firma')
 for x in [
     'Fórmula de permanencia definitiva y texto del formato de elección (las dos tarifas con igual visibilidad; el estudiante marca).',
-    'Docentes de la parrilla fija por prestación de servicios: riesgo de relación laboral (horario fijo de lunes a viernes). Concepto y, si aplica, forma de contrato alternativa.',
+    'Docentes de la parrilla fija por prestación de servicios: riesgo de relación laboral (horario fijo de lunes a sábado). Concepto y, si aplica, forma de contrato alternativa.',
     'Anexo de comisiones de venta: 10% de cada cuota recaudada durante 6 meses (vendedor sin fijo) o 5% (con básico); 10%/5% del pago anual; pago contra recaudo después del retracto; naturaleza salarial u honorarios según contrato.',
     'Otrosí de hora cátedra: $18.000 desde el 12/01/2027; $20.000 el mes en que el docente cumpla puntualidad, reportes y promedio de 8 por sesión; condiciones medibles y no discrecionales.',
     'Texto del diploma de 160 horas con su pie: "Reconocimiento interno de asistencia. No es un certificado de aptitud ocupacional ni acredita nivel de inglés."',

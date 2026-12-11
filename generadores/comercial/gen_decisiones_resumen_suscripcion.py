@@ -41,7 +41,7 @@ SECCIONES = [
         ('Explorer', '$299.000 al mes · hasta 6 sesiones por semana, máximo 2 por día (48 h al mes) · mínimo 4 sesiones por semana · sin examen incluido · hasta 3 diplomas al año'),
         ('Dreamer', '$439.000 al mes · hasta 10 sesiones por semana, máximo 2 por día (80 h) · mínimo 8 por semana · incluye el examen de A2 · hasta 5 diplomas'),
         ('Heiiuer', '$649.000 al mes · hasta 15 sesiones, máximo 3 por día (120 h + 4 h de tutoría) · mínimo 10 por semana · incluye el examen de B2 y los tres libros · hasta 9 diplomas. Se vende desde el 12 de enero: cada banda tiene 4 sesiones al día'),
-        ('Horario y sede', 'Lunes a viernes, 8 a 12 y 2 a 6, en la sede. Hasta 16 estudiantes por sesión. Sin sábados en enero.'),
+        ('Horario y sede', 'Lunes a viernes, 8 a 12 y 2 a 6, y sábados de 8 a 12, en la sede. Hasta 16 estudiantes por sesión.'),
         ('Precio de lanzamiento', 'Quien firma hasta el 11 de enero de 2027 paga $299.000 / $439.000 / $649.000 y conserva el precio 12 meses. Desde el 12 de enero: $329.000 / $479.000 / $699.000. Exámenes, supletorio, libros y material también suben desde el 12 de enero (decisión 47) y también se congelan 12 meses para quien firma antes.'),
         ('Sin permanencia', '+45% sobre la tarifa mensual ($433.550 / $636.550; desde el 12/01 $477.050 / $694.550). Se ofrece con el mismo tamaño que la otra y se vende de verdad.'),
         ('Pago anual de contado', 'Paga 10 meses, recibe 12: $2.990.000 / $4.390.000 (desde el 12/01 $3.290.000 / $4.790.000). Una tercera parte se reserva en cuenta aparte.'),
@@ -74,7 +74,7 @@ SECCIONES = [
         ('Contrato', 'Contrato propio de 26 cláusulas (borrador para el abogado). El de 34 cláusulas queda para el programa de niveles. Intransferible; menores firman con representante legal. Sin pausas por viajes o trabajo; única excepción: incapacidad médica de la EPS de 15 días o más (sin cuota, se extiende, tope 45 días al año; pasado el tope el estudiante retoma o termina sin liquidación con devolución de los días pagados no usados).'),
     ]),
     ('OPERACIÓN DE ENERO', [
-        ('Qué se abre', 'Los tres planes. Parrilla de dos docentes: uno con la banda Básica (A1 y A2) en 4 franjas (8-10, 10-12, 2-4, 4-6) y otro con la banda Avanzada (B1 y B2) en las mismas 4 franjas.'),
+        ('Qué se abre', 'Los tres planes. Parrilla de dos docentes: uno con la banda Básica (A1 y A2) en 4 franjas (8-10, 10-12, 2-4, 4-6) y otro con la banda Avanzada (B1 y B2) en las mismas 4 franjas. Sábados: 2 franjas por banda (8-10 y 10-12).'),
         ('Mapa de contenidos', 'El docente líder entrega antes del 12 de enero: catálogo de escenarios por banda con sus módulos por nivel, regla de rotación de dos semanas, hoja de ruta por escenario con la mini explicación, prueba de ubicación y rol de arranque para el A1 que empieza de cero. Es lo que sostiene el certificado.'),
         ('Contra el aburrimiento', 'Cuatro ciclos de 12 semanas al año con escenarios que no se repiten; hitos visibles (diploma cada 160 h, examen y certificado por nivel); cierre de ciclo con presentación, video o encuentro de bandas.'),
         ('Docentes', 'Hora cátedra por prestación de servicios: $18.000 desde el 12 de enero (antes $17.000). $20.000 el mes en que cumpla las tres: cero llegadas tarde, reportes y asistencia el mismo día, promedio de 8 o más por sesión. Pasa a planta con dos meses seguidos de 100 horas abiertas.'),

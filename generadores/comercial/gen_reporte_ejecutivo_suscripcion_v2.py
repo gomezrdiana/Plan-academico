@@ -110,7 +110,7 @@ tabla([
     ['Precio de lanzamiento', 'No existía', 'Quien firma hasta el 11/01/2027 paga $299.000 / $439.000 / $649.000 y lo conserva 12 meses; desde el 12/01 rigen $329.000 / $479.000 / $699.000. Exámenes, supletorio, libros y material suben ~10% desde el 12/01 y también quedan congelados 12 meses para quien firma antes (decisión 47). Próxima revisión: octubre de 2027', 'Decisión de gerencia 3/12; fecha publicada y cumplida, sin cupos limitados'],
     ['Calendario', 'Excel: apertura 19-31/01 (11 días)', 'Inicio 12/01/2027; cierre 18/12 al 11/01 no se cobra y no cuenta', 'Decisión de gerencia'],
     ['Unidad de venta', 'Horas por día', 'Sesiones de 2 horas por semana, con tope por día', 'Quien trabaja no tiene 4 horas seguidas; una sesión sí'],
-    ['Operación de arranque', 'L-S 8-6, 5 docentes de planta, 12 por salón', 'L-V 8-12 y 2-6, docentes por hora cátedra, hasta 16 por salón, sesiones por banda de niveles, los tres planes desde el 12/01', 'Los costos van detrás de los estudiantes'],
+    ['Operación de arranque', 'L-S 8-6, 5 docentes de planta, 12 por salón', 'L-V 8-12 y 2-6 más sábados 8-12, docentes por hora cátedra, hasta 16 por salón, sesiones por banda de niveles, los tres planes desde el 12/01', 'Los costos van detrás de los estudiantes'],
 ], [2.3, 4.6, 5.6, 5.3])
 
 # ================= 2. PLANES =================
@@ -134,7 +134,7 @@ tabla([
     ['Diplomas de asistencia (160 h) en 12 meses', 'hasta 3', 'hasta 5', 'hasta 9'],
     ['Examen de nivel incluido', 'Ninguno: paga cada examen (A1 y A2 $150.000, B1 $200.000, B2 $300.000)', 'El examen de A2; los demás los paga', 'El examen de B2; los demás los paga'],
     ['Libros', 'Opcionales, aparte (en cuotas)', 'Opcionales, aparte (en cuotas)', 'Los tres incluidos'],
-    ['Horario', 'Lunes a viernes, 8 a 12 y 2 a 6', 'Lunes a viernes, 8 a 12 y 2 a 6', 'Lunes a viernes, 8 a 12 y 2 a 6'],
+    ['Horario', 'Lunes a viernes, 8 a 12 y 2 a 6; sábados, 8 a 12', 'Lunes a viernes, 8 a 12 y 2 a 6; sábados, 8 a 12', 'Lunes a viernes, 8 a 12 y 2 a 6; sábados, 8 a 12'],
 ], [5.0, 4.2, 4.3, 4.3], primera_col_bold=True)
 t('El estudiante reserva sus sesiones de la semana hasta el viernes anterior, dentro del tope de su plan; cambios hasta 24 horas antes. Las sesiones no usadas no se acumulan, '
   'salvo las que la academia no pudo ofrecer (sesión cerrada, cancelación, festivo), que se reponen. Hasta 16 estudiantes por salón. '
@@ -208,8 +208,8 @@ tabla([
 
 # ================= 6. ARRANQUE DE ENERO =================
 h('6. Arranque de enero: parrilla, docentes, comisiones y caja')
-t('Parrilla de lunes a viernes, por BANDAS (decisión del 4/12 con el docente líder): Básica (A1 y A2) y Avanzada (B1 y B2). Cada franja es un escenario distinto del catálogo; dentro de la sesión cada estudiante trabaja el contenido de su nivel con su hoja de ruta y un rol distinto. '
-  'Cada banda tiene 4 franjas al día, así que un Dreamer usa 2 y un Heiiuer 3. Dos docentes por hora cátedra; el de la banda Avanzada solo cobra las sesiones que abren.', after=3)
+t('Parrilla de lunes a sábado, por BANDAS (decisión del 4/12 con el docente líder): Básica (A1 y A2) y Avanzada (B1 y B2). Cada franja es un escenario distinto del catálogo; dentro de la sesión cada estudiante trabaja el contenido de su nivel con su hoja de ruta y un rol distinto. '
+  'Cada banda tiene 4 franjas al día de lunes a viernes y 2 el sábado (8-10 y 10-12), así que un Dreamer usa 2 y un Heiiuer 3. Dos docentes por hora cátedra; el de la banda Avanzada solo cobra las sesiones que abren.', after=3)
 tabla([
     ['Hora', 'Docente 1 · Banda Básica (A1 y A2)', 'Docente 2 · Banda Avanzada (B1 y B2)'],
     ['8 a 10', 'Escenario 1 del día', 'Escenario 1 del día'], ['10 a 12', 'Escenario 2 del día', 'Escenario 2 del día'], ['2 a 4', 'Escenario 3 del día', 'Escenario 3 del día'], ['4 a 6', 'Escenario 4 del día', 'Escenario 4 del día'],
