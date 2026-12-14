@@ -85,7 +85,7 @@ class Doc:
 # =====================================================================
 D = Doc(10)
 D.cab('CALENDARIO ANUAL 2027 — PROGRAMA DE INGLÉS POR SUSCRIPCIÓN',
-      'Anexo del contrato de suscripción · Publicado antes de la matrícula · Horario de sesiones: lunes a viernes, 8:00 a. m. a 12:00 m. y 2:00 p. m. a 6:00 p. m.; sábados, 8:00 a. m. a 12:00 m.')
+      'Anexo del contrato de suscripción · Publicado antes de la matrícula · Horario de sesiones: lunes a viernes, 8:00 a. m. a 12:00 m. y 2:00 p. m. a 8:30 p. m.; sábados, 8:00 a. m. a 12:00 m.')
 D.h('1. Fechas del año', before=2)
 D.tabla([
     ['Qué', 'Cuándo', 'Efecto en el contrato'],

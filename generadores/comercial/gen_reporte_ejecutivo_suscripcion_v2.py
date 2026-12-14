@@ -249,7 +249,7 @@ tabla([
 
 # ================= 7. OPERACION Y FINANZAS =================
 h('7. Finanzas: el modelo a régimen y el arranque real')
-t('Operación: lunes a sábado de 8:00 a. m. a 6:00 p. m., 26 días por mes regular; 5 salones en horas pico y 2-3 en franja valle; '
+t('Operación: lunes a viernes de 8:00 a. m. a 12:00 m. y de 2:00 p. m. a 8:30 p. m., sábados de 8:00 a. m. a 12:00 m., 26 días por mes regular; 5 salones en horas pico y 2-3 en franja valle; '
   '12 estudiantes por salón; capacidad de unos 210 suscriptores activos. 5 docentes de planta (salario base $2.800.000, factor 1,7) en dos turnos '
   'de 42 horas semanales sin horas extras, más hora cátedra a $22.000 para relevos y tutorías. Gastos fijos indirectos: $40.000.000 al mes.', after=3)
 fil = [['Rubro (mes regular)', 'Conservador (130 est.)', 'Base (180 est.)', 'Óptimo (210 est.)'],

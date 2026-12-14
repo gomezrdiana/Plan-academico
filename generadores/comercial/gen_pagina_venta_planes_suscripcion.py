@@ -63,7 +63,7 @@ def t(txt, size=9, color=None, center=False, bold=False, after=2):
 t('heiiu  · english academy', size=11, color=NAR, bold=True, center=True, after=0)
 t('INGLÉS POR SESIONES: ELIGE TU RITMO', size=18, color=NAR, bold=True, center=True, after=0)
 t('Programa por suscripción · Sesiones de 2 horas que usted reserva cada semana · Inicio de clases: 12 de enero de 2027', size=9.5, color=GRIS, center=True, after=0)
-t('Lunes a viernes, 8:00 a 12:00 y 2:00 a 6:00 · Sábados, 8:00 a 12:00 · La parrilla se amplía con nuevos horarios según la demanda y se anuncia con anticipación.', size=8.5, color=GRIS, center=True, after=5)
+t('Lunes a viernes, 8:00 a 12:00 y 2:00 a 8:30 · Sábados, 8:00 a 12:00 · La parrilla se amplía con nuevos horarios según la demanda y se anuncia con anticipación.', size=8.5, color=GRIS, center=True, after=5)
 
 # ---------- tres tarjetas ----------
 tb = d.add_table(rows=2, cols=3); tb.style = 'Table Grid'
