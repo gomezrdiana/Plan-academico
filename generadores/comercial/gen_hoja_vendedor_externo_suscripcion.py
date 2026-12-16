@@ -79,7 +79,7 @@ def tabla(filas, anchos, header=True, size=8.5):
 
 t('heiiu  ·  english academy', bold=True, size=11, color=NAR, center=True, after=0)
 t('HOJA DEL VENDEDOR EXTERNO · PROGRAMA DE INGLÉS POR SUSCRIPCIÓN', bold=True, size=13.5, color=NAR, center=True, after=0)
-t('Sin horario · por comisión de venta · vendedor independiente (sin sede, sin salario, sin exclusividad) · vigente desde el 16 de diciembre de 2026', size=8.5, color=GRIS, center=True, after=5)
+t('Sin horario · por comisión de venta · vendedor independiente · vigente desde el 16 de diciembre de 2026', size=8.5, color=GRIS, center=True, after=5)
 
 h('1. QUÉ VENDES')
 b('Un programa **presencial** de inglés por sesiones de 2 horas que el estudiante reserva cada semana (lunes a viernes 8:00 a 12:00 y 2:00 a 8:30; sábados 8:00 a 12:00; inicio 12 de enero de 2027). Tres planes y dos tarifas, siempre las dos a la vista: **contrato a 12 meses** (preferencial) y **sin permanencia**; también pago anual de contado (paga 10, recibe 12).')
@@ -89,7 +89,7 @@ tabla([['Plan (precio de lanzamiento, contratos firmados hasta el 31/12/2026)', 
       [7.6, 3.3, 3.3, 3.6])
 b('Desde el 1 de enero de 2027 rigen los precios nuevos de la página de venta (Explorer $329.000 · Dreamer $479.000 · Heiiuer $699.000 a 12 meses). Vendes **solo con las piezas oficiales** (página de venta y anexo de condiciones), sin cambiarles nada: **no hay descuentos** ni promociones que no estén escritas por la academia.')
 
-h('2. QUÉ GANAS: UN PORCENTAJE DE LA PRIMERA CUOTA DE LA MATRÍCULA, UNA SOLA VEZ')
+h('2. QUÉ GANAS: UN PORCENTAJE DE LA PRIMERA CUOTA DE LA MATRÍCULA · ÚNICO PAGO POR MATRÍCULA')
 b('Por cada **matrícula en firme** cobras un porcentaje de la **primera cuota** de la matrícula. **Contrato a 12 meses** ($299.000 / $439.000 / $649.000): el porcentaje depende de cuántas matrículas en firme cierres en el mes, **por tramos**; el contador vuelve a cero el día 1 de cada mes. **Sin permanencia** ($433.550 / $636.550 / $941.050): **12 % de su primera cuota, siempre**, no sube con los tramos (Explorer $52.026 · Dreamer $76.386 · Heiiuer $112.926); sí cuenta para el contador del mes. **Pago anual de contado: 10 %** del valor anual, sin tramos.')
 tabla([['Matrículas en firme en el mes (contrato a 12 meses)', 'Porcentaje de la primera cuota', 'Explorer (sobre $299.000)', 'Dreamer (sobre $439.000)', 'Heiiuer (sobre $649.000)', 'Anual de contado (10 %, sin tramos)'],
        ['De la 1.ª a la 15.ª', '17 %', pesos(299000 * .17), pesos(439000 * .17), pesos(649000 * .17), pesos(2990000 * .10) + ' · ' + pesos(4390000 * .10) + ' · ' + pesos(6490000 * .10)],
