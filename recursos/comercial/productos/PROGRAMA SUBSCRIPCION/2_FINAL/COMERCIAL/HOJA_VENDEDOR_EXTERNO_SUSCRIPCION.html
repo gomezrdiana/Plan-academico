@@ -34,6 +34,8 @@
   .card.t2 li::before { background: var(--ama); }
   .card.t3 li::before { background: #8f2b02; }
   .card li b { font-size: 9pt; }
+  .flat { background: var(--crema); border: 1px solid #f3d9c8; border-radius: 10px; padding: 4px 10px; font-size: 8.4pt; margin-bottom: 6px; }
+  .flat b { color: var(--nar); }
   .two { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 5px; }
   .three { display:grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 12px; margin-bottom: 4px; }
   table.precios { width:100%; border-collapse: collapse; margin-bottom: 3px; }
@@ -57,14 +59,14 @@
 <body>
   <header>
     <div class="logo">heiiu<small>· ENGLISH ACADEMY ·</small></div>
-    <h1>TU HOJA DE VENDEDOR EXTERNO<small>Vendedor independiente: sin horario, sin sede, sin salario, sin exclusividad · cobras solo por resultado · Programa de inglés por suscripción y programas por niveles · vigente desde el 16 de diciembre de 2026</small></h1>
+    <h1>TU HOJA DE VENDEDOR EXTERNO<small><b>Sin horario · por comisión de venta</b> · vendedor independiente (sin sede, sin salario, sin exclusividad) · Programa de inglés por suscripción y programas por niveles · vigente desde el 16 de diciembre de 2026</small></h1>
   </header>
 
-  <h2>CUÁNTO GANAS POR CADA MATRÍCULA EN FIRME DE LA SUSCRIPCIÓN · un porcentaje de la cuota mensual del plan a 12 meses · una sola vez · el contador vuelve a cero el día 1 de cada mes</h2>
+  <h2>CUÁNTO GANAS POR CADA MATRÍCULA EN FIRME DE LA SUSCRIPCIÓN · UN PORCENTAJE DE LA PRIMERA CUOTA DE LA MATRÍCULA · se paga una sola vez · el contador vuelve a cero el día 1 de cada mes</h2>
   <div class="cards">
     <div class="card t1">
       <div class="top"><div class="name">DE LA 1.ª A LA 15.ª DEL MES</div><div class="for">Tus primeras quince matrículas en firme</div></div>
-      <div class="big"><b>17%</b><span>de la cuota mensual del plan a 12 meses</span></div>
+      <div class="big"><b>17%</b><span>de la primera cuota · contrato a 12 meses</span></div>
       <ul>
         <li>Explorer (sobre $299.000) <b>$50.830</b></li>
         <li>Dreamer (sobre $439.000) <b>$74.630</b></li>
@@ -73,7 +75,7 @@
     </div>
     <div class="card t2">
       <div class="top"><div class="name">DE LA 16.ª A LA 30.ª DEL MES</div><div class="for">Cada una de esas quince, al porcentaje mayor</div></div>
-      <div class="big"><b>22%</b><span>de la cuota mensual del plan a 12 meses</span></div>
+      <div class="big"><b>22%</b><span>de la primera cuota · contrato a 12 meses</span></div>
       <ul>
         <li>Explorer <b>$65.780</b></li>
         <li>Dreamer <b>$96.580</b></li>
@@ -82,7 +84,7 @@
     </div>
     <div class="card t3">
       <div class="top"><div class="name">DE LA 31.ª EN ADELANTE</div><div class="for">Sin tope: cada matrícula adicional del mes</div></div>
-      <div class="big"><b>25%</b><span>de la cuota mensual del plan a 12 meses</span></div>
+      <div class="big"><b>25%</b><span>de la primera cuota · contrato a 12 meses</span></div>
       <ul>
         <li>Explorer <b>$74.750</b></li>
         <li>Dreamer <b>$109.750</b></li>
@@ -90,6 +92,7 @@
       </ul>
     </div>
   </div>
+  <div class="flat"><b>MATRÍCULA SIN PERMANENCIA: 12% de su primera cuota, siempre.</b> No sube con los tramos. Explorer (sobre $433.550) <b>$52.026</b> · Dreamer (sobre $636.550) <b>$76.386</b> · Heiiuer (sobre $941.050) <b>$112.926</b>. Sí cuenta para el contador del mes.</div>
 
   <div class="three">
     <div>
@@ -100,10 +103,10 @@
         <tr><td>Dreamer · hasta 10 sesiones por semana</td><td>$439.000</td><td>$636.550</td><td>$4.390.000</td></tr>
         <tr><td>Heiiuer · hasta 15 sesiones + 4 h de tutoría</td><td>$649.000</td><td>$941.050</td><td>$6.490.000</td></tr>
       </table>
-      <p class="pay">Desde el 1 de enero de 2027: Explorer $329.000 · Dreamer $479.000 · Heiiuer $699.000 (12 meses). Sesiones presenciales de 2 horas que el estudiante reserva cada semana; lunes a viernes 8:00 a 12:00 y 2:00 a 8:30, sábados 8:00 a 12:00; inicio de clases 12 de enero de 2027. Las dos tarifas se ofrecen siempre a la vista; tu comisión es la misma elija la que elija.</p>
+      <p class="pay">Desde el 1 de enero de 2027: Explorer $329.000 · Dreamer $479.000 · Heiiuer $699.000 (12 meses). Sesiones presenciales de 2 horas que el estudiante reserva cada semana; lunes a viernes 8:00 a 12:00 y 2:00 a 8:30, sábados 8:00 a 12:00; inicio de clases 12 de enero de 2027. Las dos tarifas se ofrecen siempre a la vista, con igual visibilidad.</p>
       <div class="box">
         <p><b>Pago anual de contado: 10%</b> del valor anual, sin tramos: Explorer $299.000 · Dreamer $439.000 · Heiiuer $649.000.</p>
-        <p><b>Programa completo por niveles (A1 a B2): 10%</b> del valor del programa, con la lista de precios vigente. De contado o con crédito de entidad aliada: en la liquidación siguiente. A cuotas financiadas por la academia: el 10% de cada cuota a medida que el estudiante la paga; si se retira o deja de pagar, no hay más comisión. No cuenta para el contador de la suscripción.</p>
+        <p><b>Programa completo por niveles (A1 a B2): 10%</b> del valor del programa, con la lista de precios vigente. De contado o con crédito de entidad aliada: en el pago semanal siguiente. A cuotas financiadas por la academia: el 10% de cada cuota a medida que el estudiante la paga; si se retira o deja de pagar, no hay más comisión. No cuenta para el contador de la suscripción.</p>
       </div>
     </div>
     <div>
@@ -113,13 +116,13 @@
         <li><b>Es tuya</b> si está registrada a tu nombre en la planilla antes de que el estudiante escriba o llame a la academia. Quien registra primero es el dueño. Los que llegan por la pauta, el bot o las líneas de la academia son de la academia.</li>
         <li><b>Ejemplo:</b> 20 matrículas Dreamer en el mes = 15 × $74.630 + 5 × $96.580 = <b>$1.602.350</b>. Con 35 en el mes: <b>$3.116.900</b>.</li>
         <li><b>Pago único.</b> Después de la primera cuota no hay nada más: ni por las cuotas siguientes, ni por renovaciones ni por cambios de plan. Y si el estudiante se retira, <b>no se te descuenta nada</b>.</li>
-        <li><b>Tu comisión siempre va sobre la tarifa CON permanencia</b> (contrato a 12 meses: $299.000 / $439.000 / $649.000). Si el estudiante elige la tarifa sin permanencia ($433.550 / $636.550 / $941.050), se calcula igual, sobre la cuota con permanencia: la diferencia es el precio del riesgo de que se retire, no una venta mayor.</li>
+        <li><b>Dos reglas, una por tarifa:</b> contrato a 12 meses = 17%, 22% o 25% de la primera cuota, según el tramo del mes. Sin permanencia = 12% de la primera cuota, siempre, en cualquier tramo.</li>
       </ol>
     </div>
     <div>
       <h2>CUÁNDO Y CÓMO SE PAGA</h2>
       <ol class="steps">
-        <li><b>Liquidación mensual</b> contra la planilla: en los primeros 5 días hábiles de cada mes se paga lo que quedó en firme el mes anterior. Si el retracto vence ya en el mes siguiente, entra en esa liquidación con el porcentaje del mes en que se firmó.</li>
+        <li><b>Pago semanal, después de la firma:</b> cada viernes se liquida contra la planilla lo que quedó en firme esa semana (contrato firmado + primer pago + 5 días hábiles de retracto vencidos). En la práctica: firmas una semana, cobras el viernes de la siguiente. El porcentaje es el del tramo del mes en que se firmó.</li>
         <li><b>Cuenta de cobro o factura</b> a nombre de Global Teacher S.A.S.; transferencia a tu cuenta. Como independiente, la seguridad social es tuya.</li>
         <li><b>La plata nunca pasa por tus manos</b> ni por tus cuentas: el estudiante paga directo a la academia, que le entrega el recibo. Tú no firmas nada por la academia.</li>
       </ol>
