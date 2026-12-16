@@ -183,10 +183,12 @@ HTML = f'''<!doctype html>
     <p>3. Las cajas de información (1.1, 1.2, 1.3) se enlazan entre sí: el cliente puede ir de cursos a precios, de precios a horarios y de horarios a cursos sin volver al inicio.</p>
     <p>4. “Volver al menú principal” existe solo en 1.5.</p>
     <p>5. <b>El bot agenda; lo que no agenda, lo contacta la asesora.</b> En C el bot intenta dos veces (la pregunta y una segunda con dos horarios concretos). Si la persona no elige, dice “después” o deja de responder, el lead pasa a la asesora ese mismo día con la nota “no agendó” y las respuestas de Q. Ningún lead se queda en el bot.</p>
+    <p>6. <b>Ningún chat se queda suelto antes de C.</b> Si en cualquier punto (leyendo cursos, precios u horarios; en Q; o en la pregunta abierta) la persona lleva 30 minutos sin responder, el bot manda un solo mensaje invitando a la asesoría personalizada. Si sigue callada, al final del día pasa a la asesora como lead frío, con lo que haya alcanzado a contar y el último paso en que quedó.</p>
   </div>
   <div class="box">
     <p><b>Lo que la asesora recibe del bot</b></p>
     <p>Las dos respuestas de Q (quién va a estudiar y para qué quiere el inglés) + el modo de contacto elegido con la cita: chat, videollamada, llamada o cita en la sede.</p>
+    <p>Y, al final de cada día, la lista de leads fríos (regla 6): nombre o número, último paso y lo que respondió.</p>
     <p><b>Textos</b></p>
     <p>Los textos de cada mensaje (información de cursos, precios, horarios, mensaje motivador, mensaje Q) los entrega gerencia aparte; este documento define la estructura y los botones.</p>
   </div>
