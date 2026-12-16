@@ -13,7 +13,7 @@ FORMALIZACION (decision 64, 16/12): el programa es presencial y la firma tambien
   El FORMULARIO lo usa la ASESORA para llenar el contrato a maquina (datos, plan, numero que le da la auxiliar) e imprimirlo para la firma; no se le envia al cliente para que lo llene.
 
 DEL 17 AL 23 DE DICIEMBRE DE 2026 (beneficio Segunda Estrella, decision 66)
-  TERMINOS_SEGUNDA_ESTRELLA_2026-12.pdf ....... media hoja con la regla (foto con la camiseta + primer pago del 17 al 23 + contrato a 12 meses firmado en sede = el segundo mes lo paga Heiiu). Se adjunta junto con la pagina de venta y las condiciones. La pagina de venta NO menciona la promocion: la promocion va solo en esta hoja.
+  TERMINOS_SEGUNDA_ESTRELLA_2026-12.pdf ....... media hoja con la regla (foto con la camiseta + primer pago del 17 al 23 + contrato a 12 meses firmado en sede = el segundo mes lo paga Heiiu). Se adjunta junto con la pagina de venta y las condiciones. La pagina de venta y el anexo de condiciones NO mencionan la promocion: la promocion va solo en esta hoja y, al firmar, en las Observaciones del contrato ("Beneficio Segunda Estrella: el segundo periodo mensual no se cobra. Un beneficio por estudiante, no acumulable.").
 
 SOLO CUANDO APLICA
   ACTA_MIGRACION_NIVELES_A_SUSCRIPCION.pdf ..... estudiantes que vienen del programa de niveles (liquida el contrato anterior y abona lo pagado no cursado)
