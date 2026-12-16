@@ -4,7 +4,7 @@ PROGRAMA DE INGLES POR SUSCRIPCION - ORGANIZACION DE LA CARPETA (7 de diciembre 
 
 2_FINAL ............. todo lo que concluimos (las fuentes; aqui se edita)
   GERENCIA_Y_FINANZAS   DECISIONES_GERENCIA (bitacora, fuente de verdad), DECISIONES_SUSCRIPCION_CUADRO (2 pag.), REPORTE_EJECUTIVO v2, PREGUNTAS_OBJECIONES_RIESGOS, Modelo financiero v2 (Excel)
-  LEGAL                 CONTRATO_PARA_FIRMA (una hoja, el que se firma) y su fuente .html; CONTRATO_BORRADOR_v1 (texto extendido con notas al abogado); CONDICIONES_UNA_HOJA_v2 (anexo) y su fuente;
+  LEGAL                 CONTRATO_PARA_FIRMA (una hoja, el que se firma) y su fuente .html; CONTRATO_PARA_FIRMA_FORMULARIO (el mismo con campos para llenar en Acrobat Reader; lo genera generadores/comercial/gen_contrato_suscripcion_formulario.py a partir del PDF: si cambia el contrato, se vuelve a correr); CONTRATO_BORRADOR_v1 (texto extendido con notas al abogado); CONDICIONES_UNA_HOJA_v2 (anexo) y su fuente;
                         CONDICIONES_HOJA_ESTUDIANTE_v1 (version larga, referencia); NOTAS_ABOGADO; ACTA_MIGRACION; ACTA_PAZ_Y_SALVO; CARTA_AVISO_VENCIMIENTO; CALENDARIO (suelto); REVISION_SIC; ETDH (internos, no circulan)
   ACADEMICO             ENCARGO_DOCENTE_LIDER y HOJAS_DE_NIVEL A1-B2 (para el docente lider)
   COMERCIAL             PAGINA_VENTA_PLANES (html = fuente, pdf = el que se entrega; _word = respaldo)
