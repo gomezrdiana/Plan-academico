@@ -159,18 +159,24 @@ HTML = f'''<!doctype html>
   .box {{ background: var(--crema); border: 1px solid #f3d9c8; border-radius: 10px; padding: 6px 9px; font-size: 8.4pt; }}
   .box b {{ color: var(--nar); }}
   .box p {{ margin: 0 0 3px; }}
+  .aviso {{ background: var(--crema); border: 1px solid #f3d9c8; border-radius: 8px; padding: 4px 8px; font-size: 7.8pt; margin: 2px 0 5px; }}
+  .msgs {{ column-count: 3; column-gap: 10px; }}
+  .msg {{ break-inside: avoid; border: 1px solid var(--linea); border-radius: 8px; padding: 4px 7px; margin-bottom: 6px; font-size: 7.7pt; line-height: 1.22; }}
+  .msg b {{ display:block; color: var(--nar); font-size: 8.2pt; margin-bottom: 2px; }}
+  .msg p {{ margin: 0 0 3px; }}
+  .msg i {{ display:block; color: var(--gris); font-size: 7.2pt; margin-bottom: 3px; }}
   footer {{ margin-top: 4px; font-size: 6pt; color: #777; text-align:center; line-height: 1.25; }}
 </style></head>
 <body>
 <header><div class="logo">heiiu<small>· ENGLISH ACADEMY ·</small></div>
-<h1>FLUJO DEL BOT DE WHATSAPP<small>Para construir en la plataforma · versión del 16 de diciembre de 2026 · hoja 1: el mapa · hoja 2: qué hace cada paso</small></h1></header>
+<h1>FLUJO DEL BOT DE WHATSAPP<small>Para construir en la plataforma · versión del 16 de diciembre de 2026 · hoja 1: el mapa · hoja 2: qué hace cada paso · hoja 3: textos propuestos</small></h1></header>
 {SVG}
 <div class="leyenda"><span><b>→ 1.2</b> a dónde lleva cada botón</span><span><b>Línea café</b> todo lo que pide asesor o asesoría entra a Q, y de Q pasa a C</span><span><b>Punteada</b> vuelve al inicio, o lead que no agendó</span><span>Las cajas 1.1, 1.2 y 1.3 se cruzan entre sí: desde cualquiera se llega a las otras dos o a la asesoría.</span></div>
 <footer>{PIE}</footer>
 
 <div class="pb"></div>
 <header><div class="logo">heiiu<small>· ENGLISH ACADEMY ·</small></div>
-<h1>QUÉ HACE CADA PASO<small>hoja 2 de 2 · flujo del bot de WhatsApp · 16 de diciembre de 2026</small></h1></header>
+<h1>QUÉ HACE CADA PASO<small>hoja 2 · flujo del bot de WhatsApp · 16 de diciembre de 2026</small></h1></header>
 <table>
 <tr><th style="width:15%">Paso</th><th style="width:37%">Qué hace / qué dice el bot</th><th style="width:33%">Botones</th><th style="width:15%">A dónde va</th></tr>
 {TABLA}
@@ -192,6 +198,22 @@ HTML = f'''<!doctype html>
     <p><b>Textos</b></p>
     <p>Los textos de cada mensaje (información de cursos, precios, horarios, mensaje motivador, mensaje Q) los entrega gerencia aparte; este documento define la estructura y los botones.</p>
   </div>
+</div>
+<footer>{PIE}</footer>
+<div class="pb"></div>
+<header><div class="logo">heiiu<small>· ENGLISH ACADEMY ·</small></div>
+<h1>TEXTOS PROPUESTOS PARA CADA MENSAJE<small>hoja 3 · propuesta de gerencia para el trafficker: él decide cómo los usa · cambios de fondo los aprueba gerencia</small></h1></header>
+<div class="aviso">Reglas de todos los textos: se tutea · nunca se promete resultado, empleo, visa, ni que sea fácil o rápido · no hay clase de prueba ni descuentos · las dos tarifas se muestran siempre juntas · la dirección de la sede solo se da con la cita confirmada · si el bot no sabe algo, no inventa: lo pasa al asesor.</div>
+<div class="msgs">
+<div class="msg"><b>1 · Bienvenida</b><p>¡Hola! Soy el asistente de Heiiu English Academy, en Bucaramanga. Cuéntanos cómo te podemos ayudar:</p><i>Botones: Info cursos · Precios · Horarios y modalidades · Quiero inscribirme · Tengo otras preguntas</i></div>
+<div class="msg"><b>1.1 · Info de cursos</b><p>Nuestro programa de inglés por suscripción funciona con sesiones presenciales de 2 horas que reservas cada semana, de lunes a sábado, en los horarios que te sirvan. Tienes tres planes según tu ritmo: Explorer (hasta 6 sesiones por semana), Dreamer (hasta 10) y Heiiuer (hasta 15, con 4 horas de tutoría personal al mes). Avanzas de A1 a B2 y presentas el examen de cada nivel cuando completes sus horas; el certificado del nivel se expide al aprobarlo. Inicio de clases: 12 de enero de 2027. Programas registrados ante la Secretaría de Educación de Bucaramanga.</p><p>¿Te gustaría conocer sobre…?</p><i>Botones: Conoce precios · Conoce horarios · Asesoría personalizada</i></div>
+<div class="msg"><b>1.2 · Info de precios</b><p>Estos son los precios de lanzamiento para quien firma hasta el 31 de diciembre. Tú eliges entre dos tarifas:</p><p>Contrato a 12 meses (mensual): Explorer $299.000 · Dreamer $439.000 · Heiiuer $649.000.<br>Sin permanencia (mensual, te retiras cuando quieras): Explorer $433.550 · Dreamer $636.550 · Heiiuer $941.050.<br>Anual de contado (pagas 10 meses y recibes 12): $2.990.000 · $4.390.000 · $6.490.000.</p><p>Los precios se conservan los 12 meses del contrato. No incluyen los libros ni el material de trabajo. Formas de pago: transferencia a las cuentas de la academia o crédito educativo con las entidades aliadas. Desde el 1 de enero rigen precios nuevos.</p><p>¿Te gustaría saber más sobre…?</p><i>Botones: Nuestros programas · Nuestros horarios y modalidades · Asesoría personalizada</i></div>
+<div class="msg"><b>1.3 · Info de horarios y modalidades</b><p>Las sesiones son presenciales, en nuestra sede en Bucaramanga, y duran 2 horas: de lunes a viernes de 8:00 a 12:00 y de 2:00 a 8:30 p. m., y los sábados de 8:00 a 12:00. Cada semana reservas las sesiones de tu plan en los horarios que te sirvan (máximo 2 al día; 3 en Heiiuer). Inicio de clases: 12 de enero de 2027.</p><p>¿Te gustaría saber más sobre…?</p><i>Botones: Nuestros programas · Nuestros precios · Asesoría personalizada</i></div>
+<div class="msg"><b>1.4 · Quiero inscribirme</b><p>¡Increíble! Decidirte es el paso que más cuesta, y ya lo diste. Desde aquí te acompañamos. ¿Cómo seguimos?</p><i>Botones: Matricularme con un asesor · Quiero información de pago</i><p>Si toca “información de pago”, antes de Q: La matrícula se formaliza en la sede: firmas el contrato y haces el primer pago por transferencia a las cuentas de la academia o con crédito educativo de las entidades aliadas. Un asesor te acompaña en todo el proceso. Antes, dos preguntas rápidas:</p></div>
+<div class="msg"><b>1.5 · Tengo otras preguntas</b><p>Claro, escríbeme tu pregunta y te respondo.</p><p>El bot responde solo con la información de las piezas oficiales (página de venta, condiciones, este documento). Si no la tiene: Esa pregunta te la responde mejor un asesor. Siempre cierra así: Si quieres, un asesor te lo explica con calma. ¿Hablamos?</p><i>Botones: Hablar con un asesor · Volver al menú principal</i></div>
+<div class="msg"><b>Q · El bot perfila</b><p>Para que el asesor te atienda como mereces, cuéntame en un solo mensaje:<br>1. ¿Para quién es el inglés? (para ti, para tu hijo o hija, para tu equipo de trabajo)<br>2. ¿Para qué quieres aprenderlo? (trabajo, viaje, estudio, un reto personal)</p><i>Respuesta libre. Con la respuesta, el bot pasa a C.</i></div>
+<div class="msg"><b>C · Modo de contacto y cita</b><p>¡Gracias! Ahora dime cómo prefieres que te contacte el asesor, y el día y la hora que te sirvan:</p><i>Botones: Continuar por chat · Agendar una videollamada · Agendar llamada telefónica · Agendar cita en la sede</i><p>Segundo intento (si no elige o no responde): Para no dejarlo en el aire, te propongo dos opciones: (los dos espacios libres más próximos). ¿Cuál te sirve?</p><p>Cierre agendado: Listo, quedaste agendado para el (día) a las (hora) por (medio). El asesor te contacta a esa hora. Si es cita en la sede, aquí sí va la dirección: Cra. 27 # 48-49, barrio Sotomayor, Bucaramanga.</p><p>No agendó: Perfecto, un asesor te escribe hoy mismo por aquí. (y el lead pasa a la asesora con la nota “no agendó”)</p></div>
+<div class="msg"><b>Empujón a los 30 minutos (regla 6)</b><p>¿Sigues ahí? Si prefieres, un asesor te resuelve todo en una llamada corta. Escríbeme “asesor” y lo agendamos.</p><i>Un solo envío. Si no responde, al final del día pasa a la asesora como lead frío.</i></div>
 </div>
 <footer>{PIE}</footer>
 </body></html>'''
