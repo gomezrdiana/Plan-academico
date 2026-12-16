@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Flujo del bot de WhatsApp · 16/12/2026</title>
+<style>
+  @page { size: Letter landscape; margin: 7mm 9mm; }
+  :root { --nar:#E54C09; --ama:#FBC900; --crema:#FFF8E7; --gris:#5f5f5f; --linea:#e8e2d6; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", Calibri, Arial, sans-serif; color:#222; font-size: 9pt; line-height: 1.25; }
+  header { display:flex; align-items:flex-end; justify-content:space-between; border-bottom: 3px solid var(--nar); padding-bottom: 4px; margin-bottom: 5px; }
+  .logo { font-weight: 800; font-size: 18pt; color: var(--nar); line-height: 1; }
+  .logo small { display:block; font-weight: 400; font-size: 7pt; color: var(--gris); letter-spacing: 2px; margin-top: 2px; }
+  h1 { margin:0; font-size: 16pt; color: var(--nar); font-weight: 800; text-align:right; line-height:1; }
+  h1 small { display:block; font-size: 8pt; color: var(--gris); font-weight: 400; margin-top: 3px; }
+  svg { width: 100%; height: auto; display:block; }
+  .tt { font: 700 9.5px "Segoe UI", Arial; fill:#fff; }
+  .dice { font: italic 8.4px "Segoe UI", Arial; fill:#444; }
+  .op { font: 8.8px "Segoe UI", Arial; fill:#222; }
+  .dest { font: 700 8.4px "Segoe UI", Arial; fill:#E54C09; }
+  .nota { font: italic 7.6px "Segoe UI", Arial; fill:#5f5f5f; }
+  .leyenda { display:flex; gap: 18px; font-size: 7.8pt; color: var(--gris); margin-top: 3px; }
+  .leyenda b { color: var(--nar); }
+  .pb { page-break-before: always; }
+  h2 { font-size: 10.5pt; color: var(--nar); margin: 6px 0 3px; }
+  table { width:100%; border-collapse: collapse; }
+  th, td { border: 1px solid var(--linea); padding: 3px 6px; text-align:left; vertical-align: top; font-size: 8.4pt; }
+  th { background: var(--crema); font-size: 7.8pt; }
+  td.n { font-weight: 800; white-space: nowrap; }
+  .reglas { display:grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; }
+  .box { background: var(--crema); border: 1px solid #f3d9c8; border-radius: 10px; padding: 6px 9px; font-size: 8.4pt; }
+  .box b { color: var(--nar); }
+  .box p { margin: 0 0 3px; }
+  footer { margin-top: 4px; font-size: 6pt; color: #777; text-align:center; line-height: 1.25; }
+</style></head>
+<body>
+<header><div class="logo">heiiu<small>· ENGLISH ACADEMY ·</small></div>
+<h1>FLUJO DEL BOT DE WHATSAPP<small>Para construir en la plataforma · versión del 16 de diciembre de 2026 · hoja 1: el mapa · hoja 2: qué hace cada paso</small></h1></header>
+<svg viewBox="0 0 1000 560" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E54C09"/></marker><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8f2b02"/></marker></defs>
+<path d="M266,238 C298.0,238 298.0,25 330,25" fill="none" stroke="#E54C09" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M266,254 C298.0,254 298.0,133 330,133" fill="none" stroke="#E54C09" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M266,270 C298.0,270 298.0,241 330,241" fill="none" stroke="#E54C09" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M266,286 C298.0,286 298.0,349 330,349" fill="none" stroke="#E54C09" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M266,302 C298.0,302 298.0,443 330,443" fill="none" stroke="#E54C09" stroke-width="1.4" marker-end="url(#m)"/>
+<path d="M660,94 L700,94" fill="none" stroke="#8f2b02" stroke-width="1.4"/>
+<circle cx="700" cy="94" r="2.6" fill="#8f2b02"/>
+<path d="M660,202 L700,202" fill="none" stroke="#8f2b02" stroke-width="1.4"/>
+<circle cx="700" cy="202" r="2.6" fill="#8f2b02"/>
+<path d="M660,310 L700,310" fill="none" stroke="#8f2b02" stroke-width="1.4"/>
+<circle cx="700" cy="310" r="2.6" fill="#8f2b02"/>
+<path d="M660,386 L700,386" fill="none" stroke="#8f2b02" stroke-width="1.4"/>
+<circle cx="700" cy="386" r="2.6" fill="#8f2b02"/>
+<path d="M660,402 L700,402" fill="none" stroke="#8f2b02" stroke-width="1.4"/>
+<circle cx="700" cy="402" r="2.6" fill="#8f2b02"/>
+<path d="M660,480 L700,480" fill="none" stroke="#8f2b02" stroke-width="1.4"/>
+<circle cx="700" cy="480" r="2.6" fill="#8f2b02"/>
+<path d="M700,94 L700,480" fill="none" stroke="#8f2b02" stroke-width="1.4"/>
+<path d="M700,99.0 L730,99.0" fill="none" stroke="#8f2b02" stroke-width="1.4" marker-end="url(#mg)"/>
+<circle cx="700" cy="99.0" r="2.6" fill="#8f2b02"/>
+<text x="700" y="557" class="nota" text-anchor="middle">↑ toda “asesoría” o “asesor” entra por aquí a C</text>
+<path d="M860.0,158 L860.0,232" fill="none" stroke="#8f2b02" stroke-width="1.6" marker-end="url(#mg)"/>
+<text x="866.0" y="199.0" class="nota">cualquiera de los tres</text>
+<path d="M860.0,360 L860.0,428" fill="none" stroke="#8f2b02" stroke-width="1.6" marker-end="url(#mg)"/>
+<text x="866.0" y="398.0" class="nota">con las respuestas</text>
+<path d="M330,496 C 300,496 300,350 226,340" fill="none" stroke="#5f5f5f" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#m)"/>
+<rect x="16" y="190" width="250" height="150" rx="10" fill="#fff" stroke="#e8e2d6" stroke-width="1.2"/>
+<rect x="16" y="190" width="250" height="22" rx="10" fill="#E54C09"/>
+<rect x="16" y="202" width="250" height="10" fill="#E54C09"/>
+<text x="25" y="205.5" class="tt">1 · Mensaje de bienvenida</text>
+<text x="25" y="226" class="dice">“Cuéntanos cómo te podemos ayudar”</text>
+<rect x="26" y="234" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="40" y="242" class="op">Info cursos</text><text x="257" y="242" class="dest" text-anchor="end">→ 1.1</text>
+<rect x="26" y="250" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="40" y="258" class="op">Precios</text><text x="257" y="258" class="dest" text-anchor="end">→ 1.2</text>
+<rect x="26" y="266" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="40" y="274" class="op">Horarios y modalidades</text><text x="257" y="274" class="dest" text-anchor="end">→ 1.3</text>
+<rect x="26" y="282" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="40" y="290" class="op">Quiero inscribirme</text><text x="257" y="290" class="dest" text-anchor="end">→ 1.4</text>
+<rect x="26" y="298" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="40" y="306" class="op">Tengo otras preguntas</text><text x="257" y="306" class="dest" text-anchor="end">→ 1.5</text>
+<rect x="330" y="14" width="330" height="96" rx="10" fill="#fff" stroke="#e8e2d6" stroke-width="1.2"/>
+<rect x="330" y="14" width="330" height="22" rx="10" fill="#f0661f"/>
+<rect x="330" y="26" width="330" height="10" fill="#f0661f"/>
+<text x="339" y="29.5" class="tt">1.1 · Info de cursos</text>
+<text x="339" y="50" class="dice">“¿Te gustaría conocer sobre…?”</text>
+<rect x="340" y="58" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="66" class="op">Conoce precios</text><text x="651" y="66" class="dest" text-anchor="end">→ 1.2</text>
+<rect x="340" y="74" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="82" class="op">Conoce horarios</text><text x="651" y="82" class="dest" text-anchor="end">→ 1.3</text>
+<rect x="340" y="90" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="98" class="op">Asesoría personalizada</text><text x="651" y="98" class="dest" text-anchor="end">→ C</text>
+<rect x="330" y="122" width="330" height="96" rx="10" fill="#fff" stroke="#e8e2d6" stroke-width="1.2"/>
+<rect x="330" y="122" width="330" height="22" rx="10" fill="#f0661f"/>
+<rect x="330" y="134" width="330" height="10" fill="#f0661f"/>
+<text x="339" y="137.5" class="tt">1.2 · Info de precios</text>
+<text x="339" y="158" class="dice">“¿Te gustaría saber más sobre…?”</text>
+<rect x="340" y="166" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="174" class="op">Nuestros programas</text><text x="651" y="174" class="dest" text-anchor="end">→ 1.1</text>
+<rect x="340" y="182" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="190" class="op">Nuestros horarios y modalidades</text><text x="651" y="190" class="dest" text-anchor="end">→ 1.3</text>
+<rect x="340" y="198" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="206" class="op">Asesoría personalizada</text><text x="651" y="206" class="dest" text-anchor="end">→ C</text>
+<rect x="330" y="230" width="330" height="96" rx="10" fill="#fff" stroke="#e8e2d6" stroke-width="1.2"/>
+<rect x="330" y="230" width="330" height="22" rx="10" fill="#f0661f"/>
+<rect x="330" y="242" width="330" height="10" fill="#f0661f"/>
+<text x="339" y="245.5" class="tt">1.3 · Info de horarios y modalidades</text>
+<text x="339" y="266" class="dice">“¿Te gustaría saber más sobre…?”</text>
+<rect x="340" y="274" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="282" class="op">Nuestros programas</text><text x="651" y="282" class="dest" text-anchor="end">→ 1.1</text>
+<rect x="340" y="290" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="298" class="op">Nuestros precios</text><text x="651" y="298" class="dest" text-anchor="end">→ 1.2</text>
+<rect x="340" y="306" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="314" class="op">Asesoría personalizada</text><text x="651" y="314" class="dest" text-anchor="end">→ C</text>
+<rect x="330" y="338" width="330" height="82" rx="10" fill="#fff" stroke="#e8e2d6" stroke-width="1.2"/>
+<rect x="330" y="338" width="330" height="22" rx="10" fill="#f0661f"/>
+<rect x="330" y="350" width="330" height="10" fill="#f0661f"/>
+<text x="339" y="353.5" class="tt">1.4 · Quiero inscribirme</text>
+<text x="339" y="374" class="dice">Mensaje motivador (“¡Increíble!”)</text>
+<rect x="340" y="382" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="390" class="op">Matricularme con un asesor</text><text x="651" y="390" class="dest" text-anchor="end">→ C</text>
+<rect x="340" y="398" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="406" class="op">Quiero información de pago</text><text x="651" y="406" class="dest" text-anchor="end">→ C</text>
+<rect x="330" y="432" width="330" height="118" rx="10" fill="#fff" stroke="#e8e2d6" stroke-width="1.2"/>
+<rect x="330" y="432" width="330" height="22" rx="10" fill="#f0661f"/>
+<rect x="330" y="444" width="330" height="10" fill="#f0661f"/>
+<text x="339" y="447.5" class="tt">1.5 · Tengo otras preguntas</text>
+<text x="339" y="468" class="dice">Pregunta abierta. La respuesta del bot SIEMPRE lleva a hablar con un asesor.</text>
+<rect x="340" y="476" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="484" class="op">Hablar con un asesor</text><text x="651" y="484" class="dest" text-anchor="end">→ C</text>
+<rect x="340" y="492" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="354" y="500" class="op">Volver al menú principal</text><text x="651" y="500" class="dest" text-anchor="end">→ 1</text>
+<rect x="730" y="40" width="260" height="118" rx="10" fill="#fff" stroke="#e8e2d6" stroke-width="1.2"/>
+<rect x="730" y="40" width="260" height="22" rx="10" fill="#8f2b02"/>
+<rect x="730" y="52" width="260" height="10" fill="#8f2b02"/>
+<text x="739" y="55.5" class="tt">C · Modo de contacto</text>
+<text x="739" y="76" class="dice">“¿Cómo prefieres que te contactemos?”</text>
+<rect x="740" y="84" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="754" y="92" class="op">Continuar por chat</text><text x="981" y="92" class="dest" text-anchor="end">→ Q</text>
+<rect x="740" y="100" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="754" y="108" class="op">Agendar una videollamada</text><text x="981" y="108" class="dest" text-anchor="end">→ Q</text>
+<rect x="740" y="116" width="8" height="8" rx="1.5" fill="none" stroke="#5f5f5f" stroke-width="1"/><text x="754" y="124" class="op">Agendar llamada telefónica</text><text x="981" y="124" class="dest" text-anchor="end">→ Q</text>
+<rect x="730" y="232" width="260" height="128" rx="10" fill="#fff" stroke="#e8e2d6" stroke-width="1.2"/>
+<rect x="730" y="232" width="260" height="22" rx="10" fill="#8f2b02"/>
+<rect x="730" y="244" width="260" height="10" fill="#8f2b02"/>
+<text x="739" y="247.5" class="tt">Q · El bot pregunta, en UN solo mensaje</text>
+<text x="739" y="268" class="dice">Antes de pasar a la asesora, en un único mensaje:</text>
+<circle cx="744" cy="280.5" r="3" fill="#E54C09"/><text x="754" y="284" class="op">Perfil del estudiante (quién va a estudiar)</text>
+<circle cx="744" cy="296.5" r="3" fill="#E54C09"/><text x="754" y="300" class="op">Disponibilidad horaria para estudiar</text>
+<circle cx="744" cy="312.5" r="3" fill="#E54C09"/><text x="754" y="316" class="op">Motivaciones e intereses</text>
+<rect x="730" y="428" width="260" height="70" rx="10" fill="#fff" stroke="#e8e2d6" stroke-width="1.2"/>
+<rect x="730" y="428" width="260" height="22" rx="10" fill="#3a2a00"/>
+<rect x="730" y="440" width="260" height="10" fill="#3a2a00"/>
+<text x="739" y="443.5" class="tt">Asesora comercial</text>
+<text x="739" y="464" class="dice">Recibe el resumen de Q y el modo de contacto elegido.</text>
+</svg>
+<div class="leyenda"><span><b>→ 1.2</b> a dónde lleva cada botón</span><span><b>Línea café</b> todo lo que pide asesor o asesoría entra a C</span><span><b>Punteada</b> vuelve al inicio</span><span>Las cajas 1.1, 1.2 y 1.3 se cruzan entre sí: desde cualquiera se llega a las otras dos o a la asesoría.</span></div>
+<footer>Global Teacher S.A.S. · NIT 900.422.478-2 · Heiiu English Academy · Licencia de funcionamiento Res. 1683 de 2012 · Programas de inglés A1, A2, B1 y B2 registrados mediante Res. 2253 del 26 de agosto de 2025, Secretaría de Educación de Bucaramanga · Certificado de conocimientos académicos por nivel · Institución sujeta a inspección y vigilancia · 317 717 3641</footer>
+
+<div class="pb"></div>
+<header><div class="logo">heiiu<small>· ENGLISH ACADEMY ·</small></div>
+<h1>QUÉ HACE CADA PASO<small>hoja 2 de 2 · flujo del bot de WhatsApp · 16 de diciembre de 2026</small></h1></header>
+<table>
+<tr><th style="width:15%">Paso</th><th style="width:37%">Qué hace / qué dice el bot</th><th style="width:33%">Botones</th><th style="width:15%">A dónde va</th></tr>
+<tr><td class="n">1 · Bienvenida</td><td>Saluda y pregunta: “Cuéntanos cómo te podemos ayudar”.</td><td>Info cursos · Precios · Horarios y modalidades · Quiero inscribirme · Tengo otras preguntas</td><td>1.1 · 1.2 · 1.3 · 1.4 · 1.5</td></tr>
+<tr><td class="n">1.1 · Info de cursos</td><td>Envía la información de los cursos y pregunta: “¿Te gustaría conocer sobre…?”</td><td>Conoce precios · Conoce horarios · Asesoría personalizada</td><td>1.2 · 1.3 · C</td></tr>
+<tr><td class="n">1.2 · Info de precios</td><td>Envía los precios y pregunta: “¿Te gustaría saber más sobre…?”</td><td>Nuestros programas · Nuestros horarios y modalidades · Asesoría personalizada</td><td>1.1 · 1.3 · C</td></tr>
+<tr><td class="n">1.3 · Info de horarios</td><td>Envía horarios y modalidades y pregunta: “¿Te gustaría saber más sobre…?”</td><td>Nuestros programas · Nuestros precios · Asesoría personalizada</td><td>1.1 · 1.2 · C</td></tr>
+<tr><td class="n">1.4 · Quiero inscribirme</td><td>Mensaje motivador (“¡Increíble!”) y ofrece dos caminos.</td><td>Matricularme con un asesor · Quiero información de pago</td><td>C · C</td></tr>
+<tr><td class="n">1.5 · Otras preguntas</td><td>Deja escribir libre. Responde y SIEMPRE cierra invitando a hablar con un asesor.</td><td>Hablar con un asesor · Volver al menú principal</td><td>C · 1</td></tr>
+<tr><td class="n">C · Modo de contacto</td><td>Pregunta cómo prefiere que lo contactemos.</td><td>Continuar por chat · Agendar una videollamada · Agendar llamada telefónica</td><td>Q (los tres)</td></tr>
+<tr><td class="n">Q · Investigación</td><td>En UN solo mensaje pide: perfil del estudiante (quién va a estudiar), disponibilidad horaria para estudiar, motivaciones e intereses.</td><td>(respuesta libre)</td><td>Asesora</td></tr>
+<tr><td class="n">Asesora</td><td>Recibe el modo de contacto elegido y las respuestas de Q. Si pidió videollamada o llamada, con la cita agendada.</td><td>—</td><td>fin del bot</td></tr>
+</table>
+<div class="reglas">
+  <div class="box">
+    <p><b>Reglas del flujo</b></p>
+    <p>1. Todo camino termina en la asesora: cada caja tiene un botón de asesoría o asesor, y la pregunta abierta (1.5) siempre cierra invitando a hablar con uno.</p>
+    <p>2. Los tres modos de contacto (chat, videollamada, llamada) pasan por Q antes de llegar a la asesora. Q es UN solo mensaje con las tres preguntas, no tres mensajes.</p>
+    <p>3. Las cajas de información (1.1, 1.2, 1.3) se enlazan entre sí: el cliente puede ir de cursos a precios, de precios a horarios y de horarios a cursos sin volver al inicio.</p>
+    <p>4. “Volver al menú principal” existe solo en 1.5.</p>
+  </div>
+  <div class="box">
+    <p><b>Lo que la asesora recibe del bot</b></p>
+    <p>Modo de contacto elegido (y la cita, si agendó videollamada o llamada) + las tres respuestas de Q: quién va a estudiar, en qué horario puede estudiar y qué lo motiva.</p>
+    <p><b>Textos</b></p>
+    <p>Los textos de cada mensaje (información de cursos, precios, horarios, mensaje motivador, mensaje Q) los entrega gerencia aparte; este documento define la estructura y los botones.</p>
+  </div>
+</div>
+<footer>Global Teacher S.A.S. · NIT 900.422.478-2 · Heiiu English Academy · Licencia de funcionamiento Res. 1683 de 2012 · Programas de inglés A1, A2, B1 y B2 registrados mediante Res. 2253 del 26 de agosto de 2025, Secretaría de Educación de Bucaramanga · Certificado de conocimientos académicos por nivel · Institución sujeta a inspección y vigilancia · 317 717 3641</footer>
+</body></html>
