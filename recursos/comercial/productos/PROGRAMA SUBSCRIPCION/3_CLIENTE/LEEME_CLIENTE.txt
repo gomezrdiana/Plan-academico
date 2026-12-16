@@ -7,7 +7,18 @@ ANTES DE COMPRAR (lo manda la asesora por CORREO al estudiante o al representant
 
 EN LA MATRICULA (impreso, se firma en la sede o en digital)
   CONTRATO_SUSCRIPCION_HEIIU_2027_PARA_FIRMA.pdf  una hoja OFICIO (21,6 x 33 cm): cara 1 datos, plan y firmas; cara 2 las 26 clausulas con iniciales. El original queda en la academia; el cliente se lleva copia
-  CONTRATO_SUSCRIPCION_HEIIU_2027_PARA_FIRMA_FORMULARIO.pdf  el MISMO contrato con campos para llenar en Adobe Acrobat Reader (datos, fechas, casillas del plan y anexos; se guarda con los datos). Las firmas y las iniciales de las clausulas siguen a mano. Se llena, se imprime y se firma; o se llena antes de la cita
+  CONTRATO_SUSCRIPCION_HEIIU_2027_PARA_FIRMA_FORMULARIO.pdf  el MISMO contrato con campos para llenar en Adobe Acrobat Reader: datos, fechas, casillas del plan y anexos, y las iniciales de las 26 clausulas (131 campos). Se guarda con los datos.
+
+MATRICULA A DISTANCIA (la persona llena y firma en su casa y lo devuelve por correo)
+  1. La asesora envia por CORREO el FORMULARIO + CONDICIONES_UNA_HOJA_v2 + PAGINA_VENTA, con copia a suscripciones@heiiu.com, y el texto de abajo.
+  2. La persona lo abre en Adobe Acrobat Reader (gratis: computador o la app del celular). NO en el visor de WhatsApp ni en la vista previa del telefono: ahi se ve pero no se guarda.
+  3. Llena los campos, escribe sus iniciales al final de cada clausula del reverso, y firma con "Rellenar y firmar" (Fill & Sign) de Acrobat Reader: dibuja su firma o la pone con el dedo en el celular. Si es menor de edad, firma tambien el representante legal.
+  4. Guarda el archivo y lo responde al MISMO correo (el correo con fecha y remitente es la constancia de envio). La asesora revisa que no falte nada, gerencia firma "Por GLOBAL TEACHER S.A.S." y se devuelve la copia firmada por las dos partes.
+  5. El PAGARE (solo contrato a 12 meses) NO se firma a distancia: se firma en la sede, en la primera visita, antes de la primera sesion. Sin pagare firmado no se reserva.
+
+  Texto para el correo (la asesora lo copia tal cual):
+  "Le adjunto el contrato del programa por suscripcion, el anexo de condiciones y la hoja de planes. El contrato se puede llenar desde su casa: abralo con Adobe Acrobat Reader (gratis, en computador o en la app del celular), complete los campos, escriba sus iniciales al final de cada clausula del reverso y firme con la opcion Rellenar y firmar. Guarde el archivo y respondanos a este mismo correo con el contrato adjunto. Le enviaremos la copia firmada por la academia. El contrato queda en firme con el primer pago; si elige el contrato a 12 meses, el pagare se firma en la sede en su primera visita."
+
   CONDICIONES_SUSCRIPCION_UNA_HOJA_v2.pdf ....... se entrega impresa en oficio (frente y vuelta) y se marca la casilla de anexos en el contrato
 
 SOLO CUANDO APLICA

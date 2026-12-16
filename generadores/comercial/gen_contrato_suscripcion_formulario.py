@@ -129,7 +129,7 @@ def main():
         lines, checks, dates = [], [], []
         for g in page.get_drawings():
             r = g['rect']
-            if r.height <= 1.6 and 12 <= r.width <= 565 and r.y0 > 80:
+            if r.height <= 1.6 and 12 <= r.width <= 565 and (r.y0 > 80 or pn == 1):
                 lines.append(r)
             elif 7 <= r.width <= 8 and 7 <= r.height <= 8:
                 checks.append(r)
@@ -148,6 +148,12 @@ def main():
             lab = label_left(words, r.x0, r.y0 - 10, r.y0 + 1)
             sec = section_of(r.y0, bands) if pn == 0 else 'reverso'
             if pn == 1 and not re.search(r'Nombre del estudiante|^Fecha', lab):
+                if r.width <= 60 and not lab.lower().startswith('firma'):
+                    # raya corta al final de una clausula: campo de iniciales
+                    n_cl = sum(1 for k in seen if k.startswith('reverso_iniciales_')) + 1
+                    page.add_widget(text_widget(fitz.Rect(r.x0 + 0.5, r.y0 - 8.5, r.x1 - 0.5, r.y0 + 1), unique(f'reverso_iniciales_{n_cl:02d}'),
+                                                f'Iniciales, cláusula {n_cl}', maxlen=6, fontsize=6.5))
+                    total += 1
                 continue
             if sec == 'firmas' and not re.search(r'C\.C\.|Documento|Fecha|Lugar', lab):
                 continue  # rayas de firma: a mano
