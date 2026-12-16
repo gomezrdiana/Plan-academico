@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Hoja del vendedor externo</title>
+<style>
+  @page { size: Letter landscape; margin: 6mm 8mm; }
+  :root { --nar:#E54C09; --ama:#FBC900; --crema:#FFF8E7; --gris:#5f5f5f; --linea:#e8e2d6; --tinta:#222; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", Calibri, Arial, sans-serif; color: var(--tinta); font-size: 8.4pt; line-height: 1.2; }
+  header { display:flex; align-items:flex-end; justify-content:space-between; border-bottom: 3px solid var(--nar); padding-bottom: 4px; margin-bottom: 6px; }
+  .logo { font-weight: 800; font-size: 20pt; color: var(--nar); letter-spacing: -0.5px; line-height: 1; }
+  .logo small { display:block; font-weight: 400; font-size: 7.5pt; color: var(--gris); letter-spacing: 2px; margin-top: 2px; }
+  h1 { margin:0; font-size: 19pt; color: var(--nar); font-weight: 800; letter-spacing: -0.3px; text-align:right; line-height:1; }
+  h1 small { display:block; font-size: 8.3pt; color: var(--gris); font-weight: 400; margin-top: 3px; letter-spacing: 0; }
+  h2 { font-size: 9.6pt; color: var(--nar); margin: 0 0 3px; font-weight: 800; letter-spacing: .2px; }
+  .cards { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 6px; }
+  .card { border-radius: 12px; overflow:hidden; border: 1px solid var(--linea); background: #fff; }
+  .card .top { padding: 6px 10px 5px; color:#fff; }
+  .card.t1 .top { background: linear-gradient(135deg, #f0661f, var(--nar)); }
+  .card.t2 .top { background: linear-gradient(135deg, #ffd43b, var(--ama)); color: #3a2a00; }
+  .card.t3 .top { background: linear-gradient(135deg, #c93f05, #8f2b02); }
+  .card .top .name { font-size: 12.5pt; font-weight: 800; line-height: 1; }
+  .card .top .for { font-size: 7.8pt; opacity: .92; margin-top: 2px; }
+  .card .big { display:flex; align-items:baseline; gap: 6px; padding: 4px 10px 0; }
+  .card .big b { font-size: 24pt; font-weight: 800; color: var(--nar); line-height: 1; }
+  .card.t2 .big b { color: #b58600; }
+  .card.t3 .big b { color: #8f2b02; }
+  .card .big span { font-size: 8pt; color: var(--gris); }
+  .card ul { list-style:none; margin: 0; padding: 2px 10px 5px; }
+  .card li { padding: 2px 0 2px 14px; position: relative; border-top: 1px dashed var(--linea); font-size: 8.2pt; display:flex; justify-content:space-between; }
+  .card li:first-child { border-top: 0; }
+  .card li::before { content:""; position:absolute; left:0; top: 8px; width: 7px; height: 7px; border-radius: 50%; background: var(--nar); }
+  .card.t2 li::before { background: var(--ama); }
+  .card.t3 li::before { background: #8f2b02; }
+  .card li b { font-size: 9pt; }
+  .two { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 5px; }
+  .three { display:grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 12px; margin-bottom: 4px; }
+  table.precios { width:100%; border-collapse: collapse; margin-bottom: 3px; }
+  table.precios th, table.precios td { border: 1px solid var(--linea); padding: 2px 5px; text-align:center; font-size: 8.4pt; font-weight: 700; }
+  table.precios th { background: var(--crema); font-size: 7.4pt; line-height: 1.15; }
+  table.precios td:first-child { text-align:left; font-weight: 800; }
+  .pay { font-size: 7.4pt; color: var(--gris); margin: 0 0 4px; }
+  ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; }
+  ol.steps li { counter-increment: s; position: relative; padding: 1px 0 5px 26px; font-size: 8.2pt; min-height: 22px; }
+  ol.steps li::before { content: counter(s); position:absolute; left:0; top:0; width: 19px; height: 19px; border-radius: 50%; background: var(--nar); color:#fff; font-weight: 800; font-size: 9pt; display:flex; align-items:center; justify-content:center; }
+  .box { background: var(--crema); border: 1px solid #f3d9c8; border-radius: 10px; padding: 6px 9px; font-size: 8.2pt; }
+  .box b { color: var(--nar); }
+  .box p { margin: 0 0 3px; }
+  .no { background:#fff; border:1px solid var(--linea); border-radius: 10px; padding: 6px 9px; font-size: 8.2pt; }
+  .no p { margin: 0 0 3px; }
+  .chip { display:inline-block; padding: 1px 7px; border-radius: 999px; font-weight: 700; font-size: 7.8pt; background: #fde9df; color: #8f2b02; margin: 1px 2px 1px 0; }
+  .firma { border-top: 1px solid var(--linea); margin-top: 4px; padding-top: 4px; font-size: 8pt; color: var(--gris); display:flex; justify-content:space-between; }
+  footer { margin-top: 2px; font-size: 6pt; color: #777; text-align:center; line-height: 1.25; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">heiiu<small>· ENGLISH ACADEMY ·</small></div>
+    <h1>TU HOJA DE VENDEDOR EXTERNO<small>Vendedor independiente: sin horario, sin sede, sin salario, sin exclusividad · cobras solo por resultado · Programa de inglés por suscripción y programas por niveles · vigente desde el 16 de diciembre de 2026</small></h1>
+  </header>
+
+  <h2>CUÁNTO GANAS POR CADA MATRÍCULA EN FIRME DE LA SUSCRIPCIÓN · un porcentaje de la cuota mensual del plan a 12 meses · una sola vez · el contador vuelve a cero el día 1 de cada mes</h2>
+  <div class="cards">
+    <div class="card t1">
+      <div class="top"><div class="name">DE LA 1.ª A LA 15.ª DEL MES</div><div class="for">Tus primeras quince matrículas en firme</div></div>
+      <div class="big"><b>17%</b><span>de la cuota mensual del plan a 12 meses</span></div>
+      <ul>
+        <li>Explorer (sobre $299.000) <b>$50.830</b></li>
+        <li>Dreamer (sobre $439.000) <b>$74.630</b></li>
+        <li>Heiiuer (sobre $649.000) <b>$110.330</b></li>
+      </ul>
+    </div>
+    <div class="card t2">
+      <div class="top"><div class="name">DE LA 16.ª A LA 30.ª DEL MES</div><div class="for">Cada una de esas quince, al porcentaje mayor</div></div>
+      <div class="big"><b>22%</b><span>de la cuota mensual del plan a 12 meses</span></div>
+      <ul>
+        <li>Explorer <b>$65.780</b></li>
+        <li>Dreamer <b>$96.580</b></li>
+        <li>Heiiuer <b>$142.780</b></li>
+      </ul>
+    </div>
+    <div class="card t3">
+      <div class="top"><div class="name">DE LA 31.ª EN ADELANTE</div><div class="for">Sin tope: cada matrícula adicional del mes</div></div>
+      <div class="big"><b>25%</b><span>de la cuota mensual del plan a 12 meses</span></div>
+      <ul>
+        <li>Explorer <b>$74.750</b></li>
+        <li>Dreamer <b>$109.750</b></li>
+        <li>Heiiuer <b>$162.250</b></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="three">
+    <div>
+      <h2>QUÉ VENDES</h2>
+      <table class="precios">
+        <tr><th>Plan (precio de lanzamiento, firmando hasta el 31/12/2026)</th><th>Contrato 12 meses<br>(mensual)</th><th>Sin permanencia<br>(mensual)</th><th>Anual de contado<br>(paga 10, recibe 12)</th></tr>
+        <tr><td>Explorer · hasta 6 sesiones por semana</td><td>$299.000</td><td>$433.550</td><td>$2.990.000</td></tr>
+        <tr><td>Dreamer · hasta 10 sesiones por semana</td><td>$439.000</td><td>$636.550</td><td>$4.390.000</td></tr>
+        <tr><td>Heiiuer · hasta 15 sesiones + 4 h de tutoría</td><td>$649.000</td><td>$941.050</td><td>$6.490.000</td></tr>
+      </table>
+      <p class="pay">Desde el 1 de enero de 2027: Explorer $329.000 · Dreamer $479.000 · Heiiuer $699.000 (12 meses). Sesiones presenciales de 2 horas que el estudiante reserva cada semana; lunes a viernes 8:00 a 12:00 y 2:00 a 8:30, sábados 8:00 a 12:00; inicio de clases 12 de enero de 2027. Las dos tarifas se ofrecen siempre a la vista; tu comisión es la misma elija la que elija.</p>
+      <div class="box">
+        <p><b>Pago anual de contado: 10%</b> del valor anual, sin tramos: Explorer $299.000 · Dreamer $439.000 · Heiiuer $649.000.</p>
+        <p><b>Programa completo por niveles (A1 a B2): 10%</b> del valor del programa, con la lista de precios vigente. De contado o con crédito de entidad aliada: en la liquidación siguiente. A cuotas financiadas por la academia: el 10% de cada cuota a medida que el estudiante la paga; si se retira o deja de pagar, no hay más comisión. No cuenta para el contador de la suscripción.</p>
+      </div>
+    </div>
+    <div>
+      <h2>CÓMO SE CUENTA</h2>
+      <ol class="steps">
+        <li><b>Matrícula en firme</b> = contrato firmado en la sede + primer pago en las cuentas de la academia + 5 días hábiles de retracto vencidos. Si el estudiante se retracta en esos 5 días, no hubo matrícula y no hay comisión.</li>
+        <li><b>Es tuya</b> si está registrada a tu nombre en la planilla antes de que el estudiante escriba o llame a la academia. Quien registra primero es el dueño. Los que llegan por la pauta, el bot o las líneas de la academia son de la academia.</li>
+        <li><b>Ejemplo:</b> 20 matrículas Dreamer en el mes = 15 × $74.630 + 5 × $96.580 = <b>$1.602.350</b>. Con 35 en el mes: <b>$3.116.900</b>.</li>
+        <li><b>Pago único.</b> Después de la primera cuota no hay nada más: ni por las cuotas siguientes, ni por renovaciones ni por cambios de plan. Y si el estudiante se retira, <b>no se te descuenta nada</b>.</li>
+        <li><b>Por qué la misma comisión con o sin permanencia:</b> la diferencia de la tarifa sin permanencia es el precio del riesgo de que el estudiante se retire, no una venta mayor.</li>
+      </ol>
+    </div>
+    <div>
+      <h2>CUÁNDO Y CÓMO SE PAGA</h2>
+      <ol class="steps">
+        <li><b>Liquidación mensual</b> contra la planilla: en los primeros 5 días hábiles de cada mes se paga lo que quedó en firme el mes anterior. Si el retracto vence ya en el mes siguiente, entra en esa liquidación con el porcentaje del mes en que se firmó.</li>
+        <li><b>Cuenta de cobro o factura</b> a nombre de Global Teacher S.A.S.; transferencia a tu cuenta. Como independiente, la seguridad social es tuya.</li>
+        <li><b>La plata nunca pasa por tus manos</b> ni por tus cuentas: el estudiante paga directo a la academia, que le entrega el recibo. Tú no firmas nada por la academia.</li>
+      </ol>
+      <h2>LO QUE NO SE NEGOCIA</h2>
+      <div class="no">
+        <p><span class="chip">Sin promesas</span> de resultado, empleo, visa, "fácil", "rápido", "divertido" ni profesores nativos. Se vende entrenamiento y disciplina; el estudiante firma advertido.</p>
+        <p><span class="chip">Precio de lista</span> y solo con las piezas oficiales (página de venta y anexo de condiciones), sin cambiarles nada. Una promesa no autorizada o un descuento inventado <b>termina el acuerdo y esa venta no comisiona</b>.</p>
+        <p><span class="chip">Tu trabajo termina en la cita</span>: agendas con la academia la prueba de ubicación y acompañas al estudiante hasta que firme; el contrato lo cierra la academia en la sede. Cualquiera termina el acuerdo con 5 días de aviso; lo causado se paga. Resultados: viernes, 10 minutos, planilla abierta.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="firma"><span>Recibí y acepto estas condiciones. &nbsp; Nombre: ______________________________ &nbsp; C.C.: ______________ &nbsp; Firma: ____________________ &nbsp; Fecha: ____ / ____ / ________</span></div>
+  <footer>Global Teacher S.A.S. · NIT 900.422.478-2 · Heiiu English Academy · Licencia de funcionamiento Res. 1683 de 2012 · Programas de inglés A1, A2, B1 y B2 registrados mediante Res. 2253 del 26 de agosto de 2025, Secretaría de Educación de Bucaramanga · Certificado de conocimientos académicos por nivel · Institución sujeta a inspección y vigilancia · Cra. 27 # 48-49, Sotomayor, Bucaramanga · 317 717 3641</footer>
+</body>
+</html>

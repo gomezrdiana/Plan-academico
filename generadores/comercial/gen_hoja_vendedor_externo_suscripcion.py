@@ -2,7 +2,7 @@
 """HOJA DEL VENDEDOR EXTERNO (freelance) - programa por suscripcion. Decision 65 (16/12/2026):
 comision unica sobre el PRIMER pago de cada matricula en firme, por tramos segun el numero de
 matriculas del mes: 1-15 = 17 %, 16-30 = 22 %, 31+ = 25 %. Nada despues del primer pago.
-Salida: 2_FINAL/COMERCIAL/HOJA_VENDEDOR_EXTERNO_SUSCRIPCION.docx (PDF con Word). Una hoja.
+Salida: 2_FINAL/COMERCIAL/HOJA_VENDEDOR_EXTERNO_SUSCRIPCION_word.docx (RESPALDO; la pieza que se entrega es el .html renderizado con Edge a .pdf).
 """
 import os
 from docx import Document
@@ -90,12 +90,12 @@ tabla([['Plan (precio de lanzamiento, contratos firmados hasta el 31/12/2026)', 
 b('Desde el 1 de enero de 2027 rigen los precios nuevos de la página de venta (Explorer $329.000 · Dreamer $479.000 · Heiiuer $699.000 a 12 meses). Vendes **solo con las piezas oficiales** (página de venta y anexo de condiciones), sin cambiarles nada: **no hay descuentos** ni promociones que no estén escritas por la academia.')
 
 h('2. QUÉ GANAS: UN PORCENTAJE DEL PRIMER PAGO, UNA SOLA VEZ')
-b('Por cada **matrícula en firme** cobras un porcentaje de la **primera cuota mensual** del estudiante (la tarifa que eligió: 12 meses o sin permanencia). El porcentaje depende de cuántas matrículas en firme cierres en el mes, **por tramos**: el contador vuelve a cero el día 1 de cada mes. **Pago anual de contado: 10 %** del valor anual, sin tramos.')
-tabla([['Matrículas en firme en el mes', 'Porcentaje', 'Explorer 12 meses', 'Dreamer 12 meses', 'Heiiuer 12 meses', 'Dreamer sin permanencia', 'Anual de contado (10 %)'],
-       ['De la 1.ª a la 15.ª', '17 %', pesos(299000 * .17), pesos(439000 * .17), pesos(649000 * .17), pesos(636550 * .17), pesos(2990000 * .10) + ' · ' + pesos(4390000 * .10) + ' · ' + pesos(6490000 * .10) + ' (Explorer · Dreamer · Heiiuer)'],
-       ['De la 16.ª a la 30.ª', '22 %', pesos(299000 * .22), pesos(439000 * .22), pesos(649000 * .22), pesos(636550 * .22), 'sin tramos'],
-       ['De la 31.ª en adelante', '25 %', pesos(299000 * .25), pesos(439000 * .25), pesos(649000 * .25), pesos(636550 * .25), 'sin tramos']],
-      [3.6, 1.7, 2.1, 2.1, 2.1, 2.6, 2.8], size=8)
+b('Por cada **matrícula en firme** cobras un porcentaje de la **cuota mensual del plan a 12 meses**, elija el estudiante la tarifa que elija: la diferencia de la tarifa sin permanencia es el precio del **riesgo** de que el estudiante se retire, no una venta mayor, y por eso no comisiona. El porcentaje depende de cuántas matrículas en firme cierres en el mes, **por tramos**: el contador vuelve a cero el día 1 de cada mes. **Pago anual de contado: 10 %** del valor anual, sin tramos.')
+tabla([['Matrículas en firme en el mes', 'Porcentaje', 'Explorer (sobre $299.000)', 'Dreamer (sobre $439.000)', 'Heiiuer (sobre $649.000)', 'Anual de contado (10 %, sin tramos)'],
+       ['De la 1.ª a la 15.ª', '17 %', pesos(299000 * .17), pesos(439000 * .17), pesos(649000 * .17), pesos(2990000 * .10) + ' · ' + pesos(4390000 * .10) + ' · ' + pesos(6490000 * .10)],
+       ['De la 16.ª a la 30.ª', '22 %', pesos(299000 * .22), pesos(439000 * .22), pesos(649000 * .22), '(Explorer · Dreamer · Heiiuer)'],
+       ['De la 31.ª en adelante', '25 %', pesos(299000 * .25), pesos(439000 * .25), pesos(649000 * .25), '']],
+      [3.8, 1.8, 2.6, 2.6, 2.6, 3.8], size=8)
 ej20 = comision_mes(20, 439000); ej35 = comision_mes(35, 439000)
 b(f'Ejemplo: 20 matrículas Dreamer a 12 meses en un mes = 15 × {pesos(439000*.17)} + 5 × {pesos(439000*.22)} = **{pesos(ej20)}**. Con 35: **{pesos(ej35)}**.')
 b('**Pago único.** Después de la primera cuota no hay nada más: ni por las cuotas siguientes, ni por renovaciones, ni por cambios de plan. Y si el estudiante se retira, **no se te descuenta nada**: lo cobrado queda cobrado.')
@@ -106,18 +106,16 @@ b('**De contado** (o con crédito educativo de las entidades aliadas, que le pag
 
 h('3. QUÉ ES UNA MATRÍCULA EN FIRME (lo único que comisiona)')
 b('**Contrato firmado en la sede** + **primer pago** en las cuentas oficiales de la academia + **5 días hábiles de retracto vencidos** sin que el estudiante se retracte. Si se retracta dentro de esos 5 días, no hubo matrícula y no hay comisión.')
-b('El estudiante está **registrado a tu nombre en la planilla antes** de que escriba o llame a la academia: quien registra primero es el dueño. Los clientes que llegan por la pauta, el bot o las líneas de la academia son de la academia, no comisionan para ti.')
-b('La plata **nunca pasa por tus manos ni por tus cuentas**: el estudiante paga directo a la academia y la academia le entrega el recibo.')
+b('El estudiante está **registrado a tu nombre en la planilla antes** de que escriba o llame a la academia: quien registra primero es el dueño. Los clientes que llegan por la pauta, el bot o las líneas de la academia son de la academia, no comisionan para ti. La plata **nunca pasa por tus manos ni por tus cuentas**: el estudiante paga directo a la academia, que le entrega el recibo.')
 
 h('4. CÓMO Y CUÁNDO SE PAGA')
 b('Liquidación **mensual** contra la planilla: en los primeros 5 días hábiles de cada mes se paga lo que quedó en firme el mes anterior (si el retracto vence ya en el mes siguiente, entra en esa liquidación, con el porcentaje del mes en que se firmó). Cobras con **cuenta de cobro o factura** a nombre de Global Teacher S.A.S., por transferencia; como independiente, la seguridad social es tuya.')
 
 h('5. LO QUE NO SE NEGOCIA')
 b('**Ninguna promesa** de resultado, empleo, visa, "fácil", "rápido", "divertido" ni profesores nativos. Se vende entrenamiento y disciplina; el estudiante firma advertido. Una promesa no autorizada o un descuento inventado **termina el acuerdo y esa venta no comisiona**.')
-b('Tu trabajo termina en la **cita**: agendas con la academia la prueba de ubicación del estudiante y lo acompañas hasta que firme. El contrato lo llena y lo firma la academia con el estudiante, en la sede.')
-b('Cualquiera de las partes termina este acuerdo con **5 días de aviso** por escrito; las comisiones ya causadas se pagan en la liquidación siguiente. Reunión de resultados: viernes, 10 minutos, con la planilla abierta.')
+b('Tu trabajo termina en la **cita**: agendas con la academia la prueba de ubicación del estudiante y lo acompañas hasta que firme; el contrato lo llena y lo firma la academia con el estudiante, en la sede. Cualquiera de las partes termina este acuerdo con **5 días de aviso** por escrito; las comisiones ya causadas se pagan en la liquidación siguiente. Reunión de resultados: viernes, 10 minutos, con la planilla abierta.')
 
 t('Recibí y acepto estas condiciones.     Nombre: _______________________________     C.C.: _______________     Firma: _______________________     Fecha: ____ / ____ / ________', size=8.5, color=GRIS, before=5, after=0)
 t('Global Teacher S.A.S. · NIT 900.422.478-2 · Heiiu English Academy · Licencia Res. 1683 de 2012 · Programas de inglés A1 a B2, Res. 2253 del 26/08/2025, Secretaría de Educación de Bucaramanga · Certificado de conocimientos académicos por nivel · Inspección y vigilancia', size=6, color=GRIS, before=2, after=0, center=True)
 
-p = os.path.join(OUT, 'HOJA_VENDEDOR_EXTERNO_SUSCRIPCION.docx'); d.save(p); print('OK', p)
+p = os.path.join(OUT, 'HOJA_VENDEDOR_EXTERNO_SUSCRIPCION_word.docx'); d.save(p); print('OK', p)
