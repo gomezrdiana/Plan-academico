@@ -18,32 +18,32 @@ BOX = {
  '1.3': (330, 230, 330, 96),
  '1.4': (330, 338, 330, 82),
  '1.5': (330, 432, 330, 118),
- 'C':   (730, 40,  260, 118),
- 'Q':   (730, 232, 260, 128),
+ 'Q':   (730, 40,  260, 100),
+ 'C':   (730, 212, 260, 134),
  'A':   (730, 428, 260, 70),
 }
 TITULO = {
  '1': '1 · Mensaje de bienvenida', '1.1': '1.1 · Info de cursos', '1.2': '1.2 · Info de precios',
  '1.3': '1.3 · Info de horarios y modalidades', '1.4': '1.4 · Quiero inscribirme', '1.5': '1.5 · Tengo otras preguntas',
- 'C': 'C · Modo de contacto', 'Q': 'Q · El bot pregunta, en UN solo mensaje', 'A': 'Asesora comercial',
+ 'Q': 'Q · El bot perfila: dos preguntas', 'C': 'C · Modo de contacto y cita', 'A': 'Asesora comercial: cierra',
 }
 DICE = {
  '1': '“Cuéntanos cómo te podemos ayudar”', '1.1': '“¿Te gustaría conocer sobre…?”', '1.2': '“¿Te gustaría saber más sobre…?”',
  '1.3': '“¿Te gustaría saber más sobre…?”', '1.4': 'Mensaje motivador (“¡Increíble!”)',
  '1.5': 'Pregunta abierta. La respuesta del bot SIEMPRE lleva a hablar con un asesor.',
- 'C': '“¿Cómo prefieres que te contactemos?”', 'Q': 'Antes de pasar a la asesora, en un único mensaje:',
- 'A': 'Recibe el resumen de Q y el modo de contacto elegido.',
+ 'Q': 'Antes de hablar de contacto, en un solo mensaje:', 'C': '“¿Cómo quieres que te contacte el asesor?” y agenda:',
+ 'A': 'Recibe las dos respuestas de Q y la cita o el modo de contacto.',
 }
 # opciones: (texto, destino)
 OPC = {
  '1':   [('Info cursos', '1.1'), ('Precios', '1.2'), ('Horarios y modalidades', '1.3'), ('Quiero inscribirme', '1.4'), ('Tengo otras preguntas', '1.5')],
- '1.1': [('Conoce precios', '1.2'), ('Conoce horarios', '1.3'), ('Asesoría personalizada', 'C')],
- '1.2': [('Nuestros programas', '1.1'), ('Nuestros horarios y modalidades', '1.3'), ('Asesoría personalizada', 'C')],
- '1.3': [('Nuestros programas', '1.1'), ('Nuestros precios', '1.2'), ('Asesoría personalizada', 'C')],
- '1.4': [('Matricularme con un asesor', 'C'), ('Quiero información de pago', 'C')],
- '1.5': [('Hablar con un asesor', 'C'), ('Volver al menú principal', '1')],
- 'C':   [('Continuar por chat', 'Q'), ('Agendar una videollamada', 'Q'), ('Agendar llamada telefónica', 'Q')],
- 'Q':   [('Perfil del estudiante (quién va a estudiar)', ''), ('Disponibilidad horaria para estudiar', ''), ('Motivaciones e intereses', '')],
+ '1.1': [('Conoce precios', '1.2'), ('Conoce horarios', '1.3'), ('Asesoría personalizada', 'Q')],
+ '1.2': [('Nuestros programas', '1.1'), ('Nuestros horarios y modalidades', '1.3'), ('Asesoría personalizada', 'Q')],
+ '1.3': [('Nuestros programas', '1.1'), ('Nuestros precios', '1.2'), ('Asesoría personalizada', 'Q')],
+ '1.4': [('Matricularme con un asesor', 'Q'), ('Quiero información de pago', 'Q')],
+ '1.5': [('Hablar con un asesor', 'Q'), ('Volver al menú principal', '1')],
+ 'Q':   [('1. Perfil: ¿para quién es el inglés? (quién va a estudiar)', 'C'), ('2. Motivo: ¿para qué quiere aprender inglés?', 'C')],
+ 'C':   [('Continuar por chat', 'A'), ('Agendar una videollamada', 'A'), ('Agendar llamada telefónica', 'A'), ('Agendar cita en la sede', 'A')],
  'A':   [],
 }
 COLOR = {'1': NAR, '1.1': '#f0661f', '1.2': '#f0661f', '1.3': '#f0661f', '1.4': '#f0661f', '1.5': '#f0661f', 'C': '#8f2b02', 'Q': '#8f2b02', 'A': '#3a2a00'}
@@ -85,21 +85,21 @@ for i, (_, dest) in enumerate(OPC['1']):
 xb = BOX['1.1'][0] + BOX['1.1'][2]; xbus = 700
 for k in ('1.1', '1.2', '1.3', '1.4', '1.5'):
     for i, (_, dest) in enumerate(OPC[k]):
-        if dest == 'C':
+        if dest == 'Q':
             y = fila_y(k, i)
             svg.append(f'<path d="M{xb},{y} L{xbus},{y}" fill="none" stroke="#8f2b02" stroke-width="1.4"/>')
             svg.append(f'<circle cx="{xbus}" cy="{y}" r="2.6" fill="#8f2b02"/>')
-ytop = fila_y('1.1', 2); ybot = fila_y('1.5', 0); yc = BOX['C'][1] + BOX['C'][3] / 2
+ytop = fila_y('1.1', 2); ybot = fila_y('1.5', 0); yc = BOX['Q'][1] + BOX['Q'][3] / 2
 svg.append(f'<path d="M{xbus},{ytop} L{xbus},{ybot}" fill="none" stroke="#8f2b02" stroke-width="1.4"/>')
-svg.append(f'<path d="M{xbus},{yc} L{BOX["C"][0]},{yc}" fill="none" stroke="#8f2b02" stroke-width="1.4" marker-end="url(#mg)"/>')
+svg.append(f'<path d="M{xbus},{yc} L{BOX["Q"][0]},{yc}" fill="none" stroke="#8f2b02" stroke-width="1.4" marker-end="url(#mg)"/>')
 svg.append(f'<circle cx="{xbus}" cy="{yc}" r="2.6" fill="#8f2b02"/>')
-svg.append(f'<text x="{xbus}" y="557" class="nota" text-anchor="middle">↑ toda “asesoría” o “asesor” entra por aquí a C</text>')
-# C -> Q -> A
-cx = BOX['C'][0] + BOX['C'][2] / 2
-svg.append(f'<path d="M{cx},{BOX["C"][1]+BOX["C"][3]} L{cx},{BOX["Q"][1]}" fill="none" stroke="#8f2b02" stroke-width="1.6" marker-end="url(#mg)"/>')
-svg.append(f'<text x="{cx+6}" y="{(BOX["C"][1]+BOX["C"][3]+BOX["Q"][1])/2+4}" class="nota">cualquiera de los tres</text>')
-svg.append(f'<path d="M{cx},{BOX["Q"][1]+BOX["Q"][3]} L{cx},{BOX["A"][1]}" fill="none" stroke="#8f2b02" stroke-width="1.6" marker-end="url(#mg)"/>')
-svg.append(f'<text x="{cx+6}" y="{(BOX["Q"][1]+BOX["Q"][3]+BOX["A"][1])/2+4}" class="nota">con las respuestas</text>')
+svg.append(f'<text x="{xbus}" y="557" class="nota" text-anchor="middle">↑ toda “asesoría” o “asesor” entra por aquí a Q</text>')
+# Q -> C -> A
+cx = BOX['Q'][0] + BOX['Q'][2] / 2
+svg.append(f'<path d="M{cx},{BOX["Q"][1]+BOX["Q"][3]} L{cx},{BOX["C"][1]}" fill="none" stroke="#8f2b02" stroke-width="1.6" marker-end="url(#mg)"/>')
+svg.append(f'<text x="{cx+6}" y="{(BOX["Q"][1]+BOX["Q"][3]+BOX["C"][1])/2+4}" class="nota">con las dos respuestas</text>')
+svg.append(f'<path d="M{cx},{BOX["C"][1]+BOX["C"][3]} L{cx},{BOX["A"][1]}" fill="none" stroke="#8f2b02" stroke-width="1.6" marker-end="url(#mg)"/>')
+svg.append(f'<text x="{cx+6}" y="{(BOX["C"][1]+BOX["C"][3]+BOX["A"][1])/2+4}" class="nota">cualquiera de los cuatro, con la cita</text>')
 # volver al menu (1.5 -> 1), punteada
 svg.append(f'<path d="M{BOX["1.5"][0]},{fila_y("1.5",1)} C 300,{fila_y("1.5",1)} 300,{BOX["1"][1]+BOX["1"][3]+10} {BOX["1"][0]+BOX["1"][2]-40},{BOX["1"][1]+BOX["1"][3]}" fill="none" stroke="{GRIS}" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#m)"/>')
 for k in BOX:
@@ -115,14 +115,14 @@ def fila(n, dice, botones, va):
 
 TABLA = '\n'.join([
  fila('1 · Bienvenida', 'Saluda y pregunta: “Cuéntanos cómo te podemos ayudar”.', 'Info cursos · Precios · Horarios y modalidades · Quiero inscribirme · Tengo otras preguntas', '1.1 · 1.2 · 1.3 · 1.4 · 1.5'),
- fila('1.1 · Info de cursos', 'Envía la información de los cursos y pregunta: “¿Te gustaría conocer sobre…?”', 'Conoce precios · Conoce horarios · Asesoría personalizada', '1.2 · 1.3 · C'),
- fila('1.2 · Info de precios', 'Envía los precios y pregunta: “¿Te gustaría saber más sobre…?”', 'Nuestros programas · Nuestros horarios y modalidades · Asesoría personalizada', '1.1 · 1.3 · C'),
- fila('1.3 · Info de horarios', 'Envía horarios y modalidades y pregunta: “¿Te gustaría saber más sobre…?”', 'Nuestros programas · Nuestros precios · Asesoría personalizada', '1.1 · 1.2 · C'),
- fila('1.4 · Quiero inscribirme', 'Mensaje motivador (“¡Increíble!”) y ofrece dos caminos.', 'Matricularme con un asesor · Quiero información de pago', 'C · C'),
- fila('1.5 · Otras preguntas', 'Deja escribir libre. Responde y SIEMPRE cierra invitando a hablar con un asesor.', 'Hablar con un asesor · Volver al menú principal', 'C · 1'),
- fila('C · Modo de contacto', 'Pregunta cómo prefiere que lo contactemos.', 'Continuar por chat · Agendar una videollamada · Agendar llamada telefónica', 'Q (los tres)'),
- fila('Q · Investigación', 'En UN solo mensaje pide: perfil del estudiante (quién va a estudiar), disponibilidad horaria para estudiar, motivaciones e intereses.', '(respuesta libre)', 'Asesora'),
- fila('Asesora', 'Recibe el modo de contacto elegido y las respuestas de Q. Si pidió videollamada o llamada, con la cita agendada.', '—', 'fin del bot'),
+ fila('1.1 · Info de cursos', 'Envía la información de los cursos y pregunta: “¿Te gustaría conocer sobre…?”', 'Conoce precios · Conoce horarios · Asesoría personalizada', '1.2 · 1.3 · Q'),
+ fila('1.2 · Info de precios', 'Envía los precios y pregunta: “¿Te gustaría saber más sobre…?”', 'Nuestros programas · Nuestros horarios y modalidades · Asesoría personalizada', '1.1 · 1.3 · Q'),
+ fila('1.3 · Info de horarios', 'Envía horarios y modalidades y pregunta: “¿Te gustaría saber más sobre…?”', 'Nuestros programas · Nuestros precios · Asesoría personalizada', '1.1 · 1.2 · Q'),
+ fila('1.4 · Quiero inscribirme', 'Mensaje motivador (“¡Increíble!”) y ofrece dos caminos.', 'Matricularme con un asesor · Quiero información de pago', 'Q · Q'),
+ fila('1.5 · Otras preguntas', 'Deja escribir libre. Responde y SIEMPRE cierra invitando a hablar con un asesor.', 'Hablar con un asesor · Volver al menú principal', 'Q · 1'),
+ fila('Q · Perfilar', 'En un solo mensaje hace dos preguntas: (1) ¿para quién es el inglés? (quién va a estudiar) y (2) ¿para qué quiere aprender inglés? (intención o motivo). Espera la respuesta.', '(respuesta libre)', 'C'),
+ fila('C · Contacto y cita', 'Pregunta cómo quiere que lo contacte el asesor y agenda día y hora.', 'Continuar por chat · Agendar una videollamada · Agendar llamada telefónica · Agendar cita en la sede', 'Asesora (los cuatro)'),
+ fila('Asesora', 'Recibe las dos respuestas de Q y el modo de contacto con la cita. Cierra la venta.', '—', 'fin del bot'),
 ])
 
 HTML = f'''<!doctype html>
@@ -161,7 +161,7 @@ HTML = f'''<!doctype html>
 <header><div class="logo">heiiu<small>· ENGLISH ACADEMY ·</small></div>
 <h1>FLUJO DEL BOT DE WHATSAPP<small>Para construir en la plataforma · versión del 16 de diciembre de 2026 · hoja 1: el mapa · hoja 2: qué hace cada paso</small></h1></header>
 {SVG}
-<div class="leyenda"><span><b>→ 1.2</b> a dónde lleva cada botón</span><span><b>Línea café</b> todo lo que pide asesor o asesoría entra a C</span><span><b>Punteada</b> vuelve al inicio</span><span>Las cajas 1.1, 1.2 y 1.3 se cruzan entre sí: desde cualquiera se llega a las otras dos o a la asesoría.</span></div>
+<div class="leyenda"><span><b>→ 1.2</b> a dónde lleva cada botón</span><span><b>Línea café</b> todo lo que pide asesor o asesoría entra a Q, y de Q pasa a C</span><span><b>Punteada</b> vuelve al inicio</span><span>Las cajas 1.1, 1.2 y 1.3 se cruzan entre sí: desde cualquiera se llega a las otras dos o a la asesoría.</span></div>
 <footer>{PIE}</footer>
 
 <div class="pb"></div>
@@ -175,13 +175,13 @@ HTML = f'''<!doctype html>
   <div class="box">
     <p><b>Reglas del flujo</b></p>
     <p>1. Todo camino termina en la asesora: cada caja tiene un botón de asesoría o asesor, y la pregunta abierta (1.5) siempre cierra invitando a hablar con uno.</p>
-    <p>2. Los tres modos de contacto (chat, videollamada, llamada) pasan por Q antes de llegar a la asesora. Q es UN solo mensaje con las tres preguntas, no tres mensajes.</p>
+    <p>2. Primero perfila, después contacta: toda “asesoría” o “asesor” pasa por Q (dos preguntas en un solo mensaje) y solo después el bot pregunta cómo quiere que lo contacte el asesor y agenda la cita (C). La asesora cierra.</p>
     <p>3. Las cajas de información (1.1, 1.2, 1.3) se enlazan entre sí: el cliente puede ir de cursos a precios, de precios a horarios y de horarios a cursos sin volver al inicio.</p>
     <p>4. “Volver al menú principal” existe solo en 1.5.</p>
   </div>
   <div class="box">
     <p><b>Lo que la asesora recibe del bot</b></p>
-    <p>Modo de contacto elegido (y la cita, si agendó videollamada o llamada) + las tres respuestas de Q: quién va a estudiar, en qué horario puede estudiar y qué lo motiva.</p>
+    <p>Las dos respuestas de Q (quién va a estudiar y para qué quiere el inglés) + el modo de contacto elegido con la cita: chat, videollamada, llamada o cita en la sede.</p>
     <p><b>Textos</b></p>
     <p>Los textos de cada mensaje (información de cursos, precios, horarios, mensaje motivador, mensaje Q) los entrega gerencia aparte; este documento define la estructura y los botones.</p>
   </div>
